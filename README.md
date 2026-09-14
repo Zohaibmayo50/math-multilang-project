@@ -204,11 +204,11 @@ Work is organized into phases:
   1-20 existed) and filled two accidentally-skipped entries
   (`mistakes[3]`, `strategies[3]`) in the reference English content file.
 
-- [ ] **Phase 2 — Ukrainian & Indonesian `realLifeExamples`/`funFacts`**
-  These two locales have complete core content (meaning/importance/
-  patterns/mistakes/strategies, 100/100) but lag well behind the other
-  complete locales on real-life examples and fun facts (~269 entries
-  needed combined to reach parity).
+- [x] **Phase 2 — Ukrainian & Indonesian `realLifeExamples`/`funFacts`** *(done 2026-09-14)*
+  Backfilled 26 `realLifeExamples` + 76 `funFacts` entries for Ukrainian
+  and 32 `realLifeExamples` + 72 `funFacts` entries for Indonesian.
+  Both locales now match the shared 67/100 realLifeExamples pattern and
+  100/100 funFacts, same as the other complete locales.
 
 - [ ] **Phase 3 — Czech core content**
   `importance`/`patterns`/`mistakes`/`strategies` exist for only numbers

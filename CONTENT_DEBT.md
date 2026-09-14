@@ -19,8 +19,8 @@ for the order this is being worked in.
 | tr | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 67/100 (by design) | 100/100 ✅ | No known issues |
 | de | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 67/100 (by design) | 100/100 ✅ | Rewritten after Spanish contamination (2026-07-30). NEEDS NATIVE-SPEAKER SPOT-CHECK. |
 | fr | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 67/100 (by design) | 100/100 ✅ | Rewritten after Spanish contamination (2026-07-30). NEEDS NATIVE-SPEAKER SPOT-CHECK. |
-| uk | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 41/100 ⚠️ | 24/97 ⚠️ | Core fields rewritten/completed 2026-07-30 to 2026-09-14. NEEDS NATIVE-SPEAKER REVIEW. realLifeExamples/funFacts lag behind. |
-| id | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 35/100 ⚠️ | 28/97 ⚠️ | Full content added 2026-07-30. Native review recommended. realLifeExamples/funFacts lag behind. |
+| uk | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 67/100 (by design) | 100/100 ✅ | Core fields rewritten/completed 2026-07-30 to 2026-09-14; realLifeExamples/funFacts backfilled 2026-09-14. NEEDS NATIVE-SPEAKER REVIEW. |
+| id | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 100/100 ✅ | 67/100 (by design) | 100/100 ✅ | Full content added 2026-07-30; realLifeExamples/funFacts backfilled 2026-09-14. Native review recommended. |
 | cs | 20/100 ❌ | 3/100 ❌ | 3/100 ❌ | 2/100 ❌ | 2/100 ❌ | 67/100 (by design) | 100/100 ✅ | Core content is a stub — only numbers 1-3 written, rest marked "Pattern established for translation." |
 | fi | 20/100 ❌ | 3/100 ❌ | 3/100 ❌ | 2/100 ❌ | 2/100 ❌ | 67/100 (by design) | 100/100 ✅ | Same stub state as cs. |
 | pl | 12/100 ❌ | 3/100 ❌ | 3/100 ❌ | 2/100 ❌ | 2/100 ❌ | 67/100 (by design) | 100/100 ✅ | Same stub state as cs/fi; meanings even thinner (only 1-12). |
@@ -38,8 +38,9 @@ consistent, shared pattern, not a gap to fix.
 1. **cs/fi/pl/pt/sv core content** (Phase 3-7) — importance/patterns/
    mistakes/strategies essentially unwritten past numbers 1-3, meanings
    incomplete. ~2,000 entries needed across 5 languages.
-2. **uk/id realLifeExamples + funFacts** (Phase 2) — needs ~269 entries
-   combined to reach parity with the other 7 complete languages.
+2. ~~**uk/id realLifeExamples + funFacts** (Phase 2)~~ — done 2026-09-14.
+   Both locales now match the shared 67/100 realLifeExamples pattern and
+   100/100 funFacts, same as the other complete languages.
 3. **Native-speaker review** — outstanding for de, fr, uk, id. Content is
    AI-authored; no native speaker has signed off yet.
 4. **Native-speaker review for cs/fi/pl/pt/sv** will also be needed once

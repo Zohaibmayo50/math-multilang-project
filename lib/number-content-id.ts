@@ -1638,8 +1638,37 @@ export function getPracticeStrategies(n: number): string[] {
 }
 
 const realLifeExamples: { [key: number]: RealLifeItem[] } = {
+      1: [
+        { context: "Menjadi 'nomor satu'", detail: "Di banyak bahasa dan budaya, menjadi nomor satu berarti menempati posisi teratas atau peringkat tertinggi — dari podium olahraga hingga peringkat sekolah." },
+        { context: "Satu benda tunggal", detail: "Setiap kali menghitung satu benda — satu apel, satu kursi — itu menerapkan gagasan bahwa 1 kelompok sesuatu hanyalah benda itu sendiri." },
+        { context: "Posisi pertama dalam urutan", detail: "Halaman 1, Hari 1, Babak 1 — angka 1 menandai titik awal dari banyak sistem penomoran." },
+      ],
+      2: [
+        { context: "Sepasang sepatu, kaus kaki, dan sarung tangan", detail: "Sebagian besar pasangan sehari-hari terdiri dari 2 buah — contoh nyata dari konsep penggandaan." },
+        { context: "Mata dan telinga", detail: "Manusia memiliki 2 mata dan 2 telinga, di antara banyak organ berpasangan lainnya." },
+        { context: "Roda sepeda", detail: "Sepeda standar memiliki 2 roda, berbeda dari sepeda roda tiga (3) atau roda satu (1)." },
+        { context: "Kode biner dalam komputer", detail: "Komputer menyimpan dan memproses informasi menggunakan sistem biner (basis 2), yang hanya terdiri dari dua angka: 0 dan 1." },
+      ],
+      3: [
+        { context: "Lampu lalu lintas", detail: "Lampu lalu lintas standar menggunakan 3 warna: merah, kuning, dan hijau." },
+        { context: "Segitiga", detail: "Setiap segitiga memiliki tepat 3 sisi dan 3 sudut — bangun datar paling sederhana." },
+        { context: "Podium medali", detail: "Olimpiade dan banyak kompetisi lain memberikan 3 medali: emas, perak, dan perunggu." },
+        { context: "Warna primer", detail: "Dalam teori warna tradisional yang diajarkan di sekolah, merah, kuning, dan biru dianggap sebagai 3 warna primer." },
+      ],
+      4: [
+        { context: "Empat musim", detail: "Banyak wilayah di dunia menggambarkan satu tahun terdiri dari 4 musim: semi, panas, gugur, dan dingin." },
+        { context: "Arah mata angin utama", detail: "Kompas memiliki 4 arah utama: utara, selatan, timur, dan barat." },
+        { context: "Kaki meja", detail: "Kebanyakan meja dan kursi dibuat dengan 4 kaki agar stabil." },
+        { context: "Jenis kartu remi", detail: "Satu set kartu remi berisi 52 kartu yang terbagi menjadi 4 jenis: hati, wajik, keriting, dan sekop." },
+      ],
       5: [
         { context: "5 sila Pancasila", detail: "Pancasila, dasar negara Indonesia, terdiri dari 5 sila yang menjadi pedoman hidup berbangsa dan bernegara." },
+      ],
+      6: [
+        { context: "Sisi dadu", detail: "Dadu standar berbentuk kubus memiliki tepat 6 sisi." },
+        { context: "Kaki serangga", detail: "Semua serangga, menurut definisinya, memiliki 6 kaki — salah satu ciri yang membedakannya dari laba-laba, yang memiliki 8 kaki." },
+        { context: "Senar gitar", detail: "Gitar akustik atau elektrik standar memiliki 6 senar." },
+        { context: "Setengah lusin", detail: "Telur dan kue sering dijual per setengah lusin — kelompok berisi 6 buah." },
       ],
       7: [
         { context: "7 hari dalam seminggu", detail: "Digunakan di hampir semua sistem kalender di dunia saat ini." },
@@ -1656,9 +1685,18 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Sistem bilangan desimal", detail: "Hampir semua sistem hitung modern berbasis 10, dibangun sepenuhnya dari kelompok sepuluh." },
         { context: "10 jari tangan dan kaki", detail: "Kebanyakan orang memiliki 10 jari tangan dan 10 jari kaki, salah satu alasan sistem desimal begitu tersebar luas secara historis." },
       ],
+      11: [
+        { context: "Pemain sepak bola", detail: "Setiap tim dalam pertandingan sepak bola standar menurunkan 11 pemain." },
+        { context: "Bilangan berulang dua digit", detail: "11 adalah bilangan dua digit terkecil yang terdiri dari satu angka yang berulang, pola yang langsung terlihat pada tabel perkaliannya." },
+      ],
       12: [
         { context: "12 bulan dalam setahun", detail: "Kalender terbagi menjadi 12 bulan." },
         { context: "Selusin telur", detail: "Telur dan kue sering dijual per lusin — kelompok berisi 12." },
+      ],
+      13: [
+        { context: "Angka sial di budaya Barat", detail: "13 dikaitkan dengan ketidakberuntungan dalam budaya Barat; ketakutan terhadapnya bahkan memiliki nama sendiri, triskaidekaphobia." },
+        { context: "Kartu per jenis", detail: "Satu set kartu remi standar berisi 13 kartu di setiap 4 jenisnya." },
+        { context: "'Selusin tukang roti'", detail: "Istilah 'baker's dozen' secara tradisional berarti 13 barang, bukan 12." },
       ],
       14: [
         { context: "14 hari = dua minggu", detail: "Perencanaan dua mingguan sering digunakan dalam jadwal kerja dan sekolah." },
@@ -1666,8 +1704,19 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       15: [
         { context: "15 menit = seperempat jam", detail: "Konsep ini sering digunakan saat membaca jam dan mengatur jadwal." },
       ],
+      16: [
+        { context: "Ons dalam satu pon", detail: "Dalam sistem imperial, 1 pon sama dengan 16 ons." },
+        { context: "Sistem heksadesimal di komputer", detail: "Ilmuwan komputer menggunakan basis 16 (heksadesimal) sebagai cara ringkas untuk merepresentasikan data biner." },
+        { context: "Bidak catur", detail: "Satu set catur memiliki total 16 bidak pion — 8 untuk setiap pemain." },
+      ],
+      17: [
+        { context: "Angka yang terasa paling 'acak'", detail: "Dalam survei informal, ketika orang diminta memilih angka 'acak' dalam rentang kecil, 17 lebih sering dipilih daripada yang diperkirakan secara kebetulan — keunikan psikologi manusia, bukan keacakan sesungguhnya." },
+      ],
       18: [
         { context: "Usia dewasa di Indonesia", detail: "18 tahun adalah usia dewasa secara hukum di Indonesia." },
+      ],
+      19: [
+        { context: "Akhir masa remaja", detail: "Dalam bahasa Inggris, tahun-tahun 'teen' berlangsung dari 13 hingga 19 — 19 adalah yang terakhir sebelum usia 20." },
       ],
       20: [
         { context: "Penglihatan 20/20", detail: "Penglihatan 20/20 dianggap sebagai standar penglihatan normal dalam tes mata." },
@@ -1679,6 +1728,9 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       22: [
         { context: "Pemain di lapangan sepak bola", detail: "Dalam pertandingan sepak bola, ada 22 pemain di lapangan sekaligus — 11 dari tiap tim." },
       ],
+      23: [
+        { context: "Pasangan kromosom manusia", detail: "Sel manusia pada umumnya mengandung 23 pasang kromosom — total 46." },
+      ],
       24: [
         { context: "Jam dalam sehari", detail: "Sehari terdiri dari 24 jam — salah satu patokan sehari-hari yang paling sering digunakan." },
         { context: "Emas 24 karat", detail: "24 karat menandakan emas murni tanpa campuran — kadar tertinggi logam mulia." },
@@ -1689,27 +1741,63 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       26: [
         { context: "26 huruf alfabet Latin", detail: "Alfabet Latin yang digunakan dalam bahasa Indonesia dan banyak bahasa lain terdiri dari 26 huruf." },
       ],
+      27: [
+        { context: "Pangkat tiga dari 3", detail: "27 = 3×3×3 — bilangan pangkat tiga dua digit pertama setelah 8." },
+      ],
       28: [
         { context: "Februari 28 hari", detail: "Pada tahun biasa (bukan kabisat), bulan Februari memiliki 28 hari." },
+      ],
+      29: [
+        { context: "Februari di tahun kabisat", detail: "Pada tahun kabisat, bulan Februari memiliki 29 hari, bukan 28 seperti biasanya." },
       ],
       30: [
         { context: "Bulan dengan 30 hari", detail: "April, Juni, September, dan November memiliki 30 hari." },
       ],
+      31: [
+        { context: "Bulan dengan 31 hari", detail: "Januari, Maret, Mei, Juli, Agustus, Oktober, dan Desember masing-masing memiliki 31 hari." },
+      ],
       32: [
         { context: "Titik beku air dalam Fahrenheit", detail: "Dalam skala Fahrenheit, air membeku tepat pada suhu 32 derajat." },
+      ],
+      33: [
+        { context: "Ruas tulang belakang manusia", detail: "Tulang belakang manusia umumnya digambarkan memiliki 33 ruas, meski beberapa di antaranya menyatu menjadi tulang sakrum dan tulang ekor saat dewasa." },
+      ],
+      35: [
+        { context: "Film 35 mm", detail: "35 mm telah lama menjadi format standar dalam fotografi maupun perfilman." },
       ],
       36: [
         { context: "36 inci = 1 yard", detail: "Dalam sistem imperial, 36 inci sama dengan tepat 1 yard." },
       ],
+      38: [
+        { context: "Paralel ke-38", detail: "Garis lintang ini erat kaitannya dengan pembagian wilayah antara Korea Utara dan Korea Selatan." },
+      ],
+      39: [
+        { context: "The 39 Steps", detail: "'The 39 Steps' adalah film thriller klasik tahun 1935 karya sutradara Alfred Hitchcock, diadaptasi dari novel tahun 1915 berjudul sama." },
+      ],
       40: [
         { context: "Empat puluh hari empat puluh malam", detail: "Ungkapan ini muncul dalam banyak kisah, termasuk kisah banjir besar dalam tradisi keagamaan." },
+      ],
+      42: [
+        { context: "'Jawaban atas Kehidupan, Alam Semesta, dan Segalanya'", detail: "Dalam novel Douglas Adams, The Hitchhiker's Guide to the Galaxy, sebuah superkomputer menghitung jawaban dari pertanyaan terbesar sebagai angka 42." },
+      ],
+      44: [
+        { context: "Presiden ke-44 Amerika Serikat", detail: "Barack Obama menjabat sebagai presiden ke-44 Amerika Serikat." },
       ],
       45: [
         { context: "Sudut 45 derajat", detail: "45° adalah setengah dari sudut siku-siku (90°), salah satu sudut yang paling sering digunakan dalam geometri dan menggambar." },
         { context: "Kemerdekaan Indonesia 1945", detail: "Indonesia memproklamasikan kemerdekaannya pada 17 Agustus 1945 — tahun 45 memiliki makna sejarah yang sangat penting." },
       ],
+      46: [
+        { context: "Kromosom dalam sel manusia", detail: "Sel manusia pada umumnya mengandung 46 kromosom, tersusun dalam 23 pasang." },
+      ],
+      48: [
+        { context: "48 jam", detail: "48 jam sama dengan tepat dua hari penuh." },
+      ],
       50: [
         { context: "Setengah abad", detail: "50 tahun disebut setengah abad." },
+      ],
+      51: [
+        { context: "Area 51", detail: "Area 51 adalah fasilitas militer Angkatan Udara AS di Nevada yang lama dirahasiakan dan sering muncul dalam budaya populer." },
       ],
       52: [
         { context: "Minggu dalam setahun", detail: "Dalam satu tahun biasa ada 52 minggu." },
@@ -1718,11 +1806,26 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       54: [
         { context: "Kotak kubus Rubik", detail: "Kubus Rubik 3×3 klasik memiliki 54 kotak kecil berwarna — 9 pada setiap 6 sisinya." },
       ],
+      55: [
+        { context: "Batas kecepatan nasional AS terdahulu", detail: "Dari tahun 1974 hingga 1995, 55 mil per jam adalah batas kecepatan maksimum di jalan raya Amerika Serikat menurut hukum federal." },
+      ],
+      57: [
+        { context: "Heinz '57 Varieties'", detail: "Perusahaan H.J. Heinz telah menggunakan slogan '57 Varieties' sejak tahun 1896, jauh setelah mereka sebenarnya menjual lebih dari 57 produk." },
+      ],
+      59: [
+        { context: "Satu detik sebelum satu menit", detail: "Satu menit terdiri dari 60 detik, sehingga 59 adalah detik terakhir sebelum menit baru dimulai." },
+      ],
       60: [
         { context: "Detik dan menit", detail: "Dalam satu menit ada 60 detik, dan dalam satu jam ada 60 menit." },
       ],
       64: [
         { context: "Kotak papan catur", detail: "Papan catur standar memiliki 64 kotak — susunan 8×8." },
+      ],
+      65: [
+        { context: "Usia pensiun tradisional", detail: "65 tahun telah lama digunakan sebagai usia pensiun standar di banyak negara." },
+      ],
+      66: [
+        { context: "Route 66", detail: "Route 66 adalah salah satu jalan raya pertama di AS, membentang dari Chicago hingga Santa Monica, dan menjadi simbol budaya perjalanan darat Amerika." },
       ],
       70: [
         { context: "Ungkapan usia harapan hidup", detail: "Angka 70 tahun sering disebut sebagai perkiraan usia harapan hidup manusia dalam berbagai teks budaya." },
@@ -1733,8 +1836,17 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       75: [
         { context: "Tiga perempat dari 100", detail: "75% berarti tiga perempat dari keseluruhan — pecahan yang sering dipakai dalam perhitungan persen." },
       ],
+      76: [
+        { context: "'76 Trombones'", detail: "'Seventy-Six Trombones' adalah lagu terkenal dari musikal tahun 1957, The Music Man." },
+      ],
+      78: [
+        { context: "Piringan hitam 78 RPM", detail: "78 putaran per menit adalah kecepatan putar standar pertama untuk piringan hitam, sebelum format 33⅓ dan 45 RPM menjadi umum." },
+      ],
       80: [
         { context: "Keliling Dunia dalam 80 Hari", detail: "Novel klasik karya Jules Verne mengisahkan perjalanan keliling dunia dalam waktu tepat 80 hari." },
+      ],
+      86: [
+        { context: "Istilah restoran '86'", detail: "Dalam bahasa gaul restoran dan bar, meng-'86' suatu barang berarti membuangnya atau menghapusnya dari menu." },
       ],
       88: [
         { context: "Tuts piano", detail: "Piano standar memiliki 88 tuts — 52 putih dan 36 hitam." },
@@ -1746,6 +1858,9 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       92: [
         { context: "Unsur kimia alami", detail: "Di alam terdapat 92 unsur kimia, dari hidrogen sampai uranium." },
+      ],
+      95: [
+        { context: "Windows 95", detail: "Windows 95 adalah sistem operasi Microsoft yang bersejarah, dirilis tahun 1995, yang membantu mempopulerkan komputer pribadi." },
       ],
       99: [
         { context: "Psikologi penetapan harga", detail: "Harga seperti Rp9.990 dibanding Rp10.000 adalah trik pemasaran terkenal yang memanfaatkan persepsi kedekatan dengan bilangan bulat." },
@@ -1798,14 +1913,35 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       13: [
         { fact: "13 sering dianggap angka sial di banyak budaya Barat, ketakutan formalnya disebut triskaidekafobia." },
       ],
+      14: [
+        { fact: "14 = 2 × 7, sehingga setiap fakta tabel perkalian 14 adalah dua kali lipat fakta tabel perkalian 7 yang sepadan." },
+      ],
       15: [
         { fact: "15 adalah bilangan segitiga: 15 = 1+2+3+4+5, jumlah lima bilangan asli pertama." },
       ],
       16: [
         { fact: "16 = 2⁴, sekaligus juga bilangan kuadrat sempurna karena 16 = 4×4." },
       ],
+      17: [
+        { fact: "17 adalah bilangan prima yang tidak bisa diperoleh dengan menggandakan atau melipattigakan tabel perkalian yang lebih kecil." },
+      ],
+      18: [
+        { fact: "18 = 2 × 9 = 3 × 6, sehingga memiliki lebih dari satu cara valid melalui penggandaan atau pelipatan tiga." },
+      ],
+      19: [
+        { fact: "19 adalah bilangan prima, sekaligus yang terakhir dari bilangan 'belasan' (13 hingga 19)." },
+      ],
+      20: [
+        { fact: "Kata 'score' dalam bahasa Inggris kuno berarti 20, seperti dalam ungkapan terkenal 'four score and seven years ago'." },
+      ],
       21: [
         { fact: "21 = 3 × 7, hasil kali dua tabel perkalian yang lebih kecil yang mungkin sudah dikuasai siswa." },
+      ],
+      22: [
+        { fact: "22 = 2 × 11, sehingga tabel perkaliannya adalah penggandaan langsung dari pola cermin tabel perkalian 11." },
+      ],
+      23: [
+        { fact: "23 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
       ],
       24: [
         { fact: "24 = 4! (faktorial empat) = 1×2×3×4 — banyaknya cara menyusun 4 benda berbeda dalam satu baris." },
@@ -1813,11 +1949,35 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       25: [
         { fact: "25 = 5² — bilangan kuadrat sempurna, sehingga akarnya (5) adalah bilangan bulat." },
       ],
+      26: [
+        { fact: "26 = 2 × 13, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 13." },
+      ],
       27: [
         { fact: "'Klub 27' adalah sebutan terkenal untuk para musisi yang meninggal di usia 27 tahun, termasuk Jimi Hendrix dan Amy Winehouse." },
       ],
       28: [
         { fact: "28 adalah bilangan sempurna: jumlah pembagi selain dirinya sendiri (1+2+4+7+14) sama dengan 28." },
+      ],
+      29: [
+        { fact: "29 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      30: [
+        { fact: "30 = 2 × 3 × 5 — hasil kali tiga bilangan prima terkecil." },
+      ],
+      31: [
+        { fact: "31 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      32: [
+        { fact: "32 = 2⁵ — pangkat lima dari dua." },
+      ],
+      33: [
+        { fact: "33 = 3 × 11, sehingga tabel perkaliannya adalah pelipatan tiga langsung dari pola cermin tabel perkalian 11." },
+      ],
+      34: [
+        { fact: "34 adalah bilangan Fibonacci — sama dengan jumlah dua bilangan Fibonacci sebelumnya, 13 dan 21." },
+      ],
+      35: [
+        { fact: "35 = 5 × 7 — hasil kali dua tabel perkalian yang lebih kecil yang biasanya sudah dikuasai siswa lebih dulu." },
       ],
       36: [
         { fact: "36 = 6² — kuadrat sempurna, sekaligus 36 = 1+2+3+...+8, bilangan segitiga kedelapan." },
@@ -1825,23 +1985,194 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       37: [
         { fact: "37×3=111, 37×6=222, 37×9=333 — setiap kelipatan tiga menghasilkan bilangan dengan tiga digit yang sama." },
       ],
+      38: [
+        { fact: "38 = 2 × 19, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 19." },
+      ],
+      39: [
+        { fact: "39 = 3 × 13 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      40: [
+        { fact: "40 = 2³ × 5 — gabungan pangkat dua dengan faktor 5." },
+      ],
+      41: [
+        { fact: "41 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri. Bersama 43, keduanya membentuk pasangan bilangan prima kembar yang hanya berselisih 2." },
+      ],
+      42: [
+        { fact: "42 = 2 × 3 × 7 — gabungan tiga bilangan prima terkecil dari tabel perkalian standar." },
+      ],
+      43: [
+        { fact: "43 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri, dan merupakan pasangan prima kembar dari 41." },
+      ],
+      44: [
+        { fact: "44 = 4 × 11, sehingga tabel perkaliannya adalah perempat-lipatan langsung dari tabel perkalian 11." },
+      ],
       45: [
         { fact: "45 = 1+2+3+...+9 — bilangan segitiga kesembilan." },
+      ],
+      46: [
+        { fact: "46 = 2 × 23, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 23." },
+      ],
+      47: [
+        { fact: "47 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      48: [
+        { fact: "48 adalah bilangan sangat komposit: pembaginya (1, 2, 3, 4, 6, 8, 12, 16, 24, 48) lebih banyak dibandingkan bilangan positif lebih kecil mana pun." },
+      ],
+      49: [
+        { fact: "49 adalah bilangan kuadrat sempurna: 49 = 7 × 7, salah satu fakta yang paling sering dihafal dalam seluruh tabel perkalian." },
+      ],
+      50: [
+        { fact: "50 = 2 × 5² — gabungan satu faktor 2 dengan kuadrat dari 5." },
+      ],
+      51: [
+        { fact: "51 = 3 × 17 — hasil kali dua bilangan prima yang lebih kecil." },
+      ],
+      52: [
+        { fact: "52 = 4 × 13, sehingga tabel perkaliannya adalah perempat-lipatan langsung dari tabel perkalian 13." },
+      ],
+      53: [
+        { fact: "53 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      54: [
+        { fact: "54 = 2 × 3³ — gabungan satu faktor 2 dengan pangkat tiga dari 3." },
       ],
       55: [
         { fact: "55 = 1+2+3+...+10 — bilangan segitiga kesepuluh." },
       ],
+      56: [
+        { fact: "56 = 2³ × 7 — gabungan pangkat dua dengan faktor 7. Fakta 7×8=56 termasuk salah satu yang paling sering tertukar dalam seluruh tabel perkalian standar." },
+      ],
+      57: [
+        { fact: "57 = 3 × 19 — hasil kali dua bilangan prima yang lebih kecil." },
+      ],
+      58: [
+        { fact: "58 = 2 × 29, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 29." },
+      ],
+      59: [
+        { fact: "59 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      60: [
+        { fact: "60 adalah bilangan sangat komposit: pembaginya (1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60) lebih banyak dibandingkan bilangan positif lebih kecil mana pun." },
+      ],
+      61: [
+        { fact: "61 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      62: [
+        { fact: "62 = 2 × 31, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 31." },
+      ],
+      63: [
+        { fact: "63 = 3² × 7 — gabungan kuadrat dari 3 dengan faktor 7." },
+      ],
       64: [
         { fact: "64 = 2⁶, sekaligus juga 8² — bilangan yang merupakan pangkat dua sekaligus bilangan kuadrat sempurna." },
+      ],
+      65: [
+        { fact: "65 = 5 × 13 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      66: [
+        { fact: "66 = 2 × 3 × 11 — gabungan tiga tabel perkalian yang lebih kecil." },
+      ],
+      67: [
+        { fact: "67 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      68: [
+        { fact: "68 = 4 × 17, sehingga tabel perkaliannya adalah perempat-lipatan langsung dari tabel perkalian 17." },
+      ],
+      69: [
+        { fact: "69 = 3 × 23 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      70: [
+        { fact: "70 = 2 × 5 × 7 — gabungan tiga bilangan prima terkecil dari tabel perkalian standar." },
+      ],
+      71: [
+        { fact: "71 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      72: [
+        { fact: "72 = 2³ × 3² — gabungan pangkat dua dengan kuadrat dari 3." },
+      ],
+      73: [
+        { fact: "73 adalah bilangan prima, sekaligus bilangan prima ke-21 dalam urutan yang dimulai dari 2." },
+      ],
+      74: [
+        { fact: "74 = 2 × 37, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 37." },
+      ],
+      75: [
+        { fact: "75 = 3 × 5² — gabungan faktor 3 dengan kuadrat dari 5." },
+      ],
+      76: [
+        { fact: "76 = 4 × 19, sehingga tabel perkaliannya adalah perempat-lipatan langsung dari tabel perkalian 19." },
+      ],
+      77: [
+        { fact: "77 = 7 × 11 — hasil kali dua tabel perkalian yang lebih kecil, dan merupakan palindrom numerik yang terbaca sama dari kedua arah." },
+      ],
+      78: [
+        { fact: "78 = 2 × 3 × 13 — gabungan tiga tabel perkalian yang lebih kecil." },
+      ],
+      79: [
+        { fact: "79 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      80: [
+        { fact: "80 = 2⁴ × 5 — gabungan pangkat dua dengan faktor 5." },
       ],
       81: [
         { fact: "81 = 9² = 3⁴ — bilangan yang merupakan kuadrat dari sembilan sekaligus pangkat empat dari tiga." },
       ],
+      82: [
+        { fact: "82 = 2 × 41, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 41." },
+      ],
+      83: [
+        { fact: "83 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
+      ],
+      84: [
+        { fact: "84 = 2² × 3 × 7 — gabungan pangkat dua dengan faktor 3 dan 7." },
+      ],
+      85: [
+        { fact: "85 = 5 × 17 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      86: [
+        { fact: "86 = 2 × 43, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 43." },
+      ],
+      87: [
+        { fact: "87 = 3 × 29 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      88: [
+        { fact: "88 = 8 × 11 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      89: [
+        { fact: "89 adalah bilangan prima, sekaligus bilangan Fibonacci — sama dengan jumlah dua bilangan Fibonacci sebelumnya, 34 dan 55." },
+      ],
+      90: [
+        { fact: "90 = 2 × 3² × 5 — gabungan pangkat dua, kuadrat dari 3, dan faktor 5." },
+      ],
       91: [
         { fact: "91 = 7×13 — sering dikira bilangan prima, padahal sebenarnya bilangan komposit." },
       ],
+      92: [
+        { fact: "92 = 4 × 23, sehingga tabel perkaliannya adalah perempat-lipatan langsung dari tabel perkalian 23." },
+      ],
+      93: [
+        { fact: "93 = 3 × 31 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      94: [
+        { fact: "94 = 2 × 47, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 47." },
+      ],
+      95: [
+        { fact: "95 = 5 × 19 — hasil kali dua tabel perkalian yang lebih kecil." },
+      ],
+      96: [
+        { fact: "96 = 2⁵ × 3 — gabungan pangkat dua dengan satu faktor 3." },
+      ],
       97: [
         { fact: "97 adalah bilangan prima terbesar yang lebih kecil dari 100." },
+      ],
+      98: [
+        { fact: "98 = 2 × 7² — gabungan satu faktor 2 dengan kuadrat dari 7." },
+      ],
+      99: [
+        { fact: "99 = 9 × 11 — hasil kali dua tabel perkalian yang lebih kecil. Karena 99 adalah kelipatan 9, digit dari kelipatan 99 mana pun selalu berjumlah kelipatan 9." },
+      ],
+      100: [
+        { fact: "100 = 10² — kuadrat dari 10, sekaligus sama dengan 4 × 25." },
       ],
     }
 
