@@ -186,7 +186,7 @@ const nextConfig = {
     ];
   },
   async headers() {
-    // Google hosts used by AdSense (app/components/shared/AdSenseScript.tsx)
+    // Google hosts used by AdSense (app/components/shared/AdSenseHead.tsx)
     const adHosts = [
       'https://*.googlesyndication.com',
       'https://*.doubleclick.net',
