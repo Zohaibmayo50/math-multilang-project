@@ -3,7 +3,7 @@
 import type { PatternItem, MistakeItem, RealLifeItem, FunFactItem } from './number-content-types'
 
 const meanings: { [key: number]: string } = {
-      1: "1 ile çarpmak, matematikte özel bir durumdur. Herhangi bir sayıyı 1 ile çarptığınızda, sonuç her zaman aynı sayıdır. Buna çarpmanın özdeşlik özelliği denir. Bunu 'bir şeyden kaç grubum var?' diye sormak gibi düşünün. Sadece 1 grubunuz olduğunda, tam olarak başladığınız şeye sahipsiniz.",
+      1: "1 ile çarpmak, matematikte özel bir durumdur. Herhangi bir sayıyı 1 ile çarptığınızda, sonuç her zaman aynı sayıdır. Buna çarpmanın etkisiz eleman özelliği denir. Bunu 'bir şeyden kaç grubum var?' diye sormak gibi düşünün. Sadece 1 grubunuz olduğunda, tam olarak başladığınız şeye sahipsiniz.",
       2: "2 ile çarpmak, bir sayıyı ikiye katlamak demektir. Bir şeyi 2 ile çarptığınızda, onu kendi üzerine ekliyorsunuz. Bu, en pratik çarpma işlemlerinden biridir çünkü gerçek hayatta sıklıkla şeyleri ikiye katlamaya ihtiyaç duyarız—ayakkabı çiftlerini saymak, bisiklet tekerlekleri ya da bir şeyi iki kişi arasında eşit olarak bölmek gibi.",
       3: "3 ile çarpmak, bir sayıyı üç kez almak demektir. Bunu aynı sayıyı üç kez toplamak olarak düşünebilirsiniz. Bu tablo, üçgenler, üçlüler ve üçerli gelen her şeyi anlamak için gereklidir.",
       4: "4 ile çarpmak, iki kez ikiye katlamak gibidir. 4 = 2 × 2 olduğundan, bir sayıyı ikiye katlayabilir ve sonra sonucu tekrar ikiye katlayabilirsiniz. Bu, 2'leri zaten biliyorsanız 4 çarpım tablosunu öğrenmeyi kolaylaştırır. 4 sayısı geometride (karelerin 4 kenarı vardır) ve zamanı ölçmede (bir saatte 4 çeyrek) sıklıkla görülür.",
@@ -391,7 +391,7 @@ const patterns: { [key: number]: PatternItem[] } = {
       ],
       37: [
         { title: "40-3 Stratejisi", description: "37=40-3. 37×n = (40×n) - (3×n). Örnek: 37×6 = 240 - 18 = 222." },
-        { title: "Sihirli 111 İlişkisi", description: "37×3=111. Bu özel ilişki: 37×6=222, 37×9=333. Her 3'ün katında repdigit sonuç!" },
+        { title: "Sihirli 111 İlişkisi", description: "37×3=111. Bu özel ilişki: 37×6=222, 37×9=333. 3'ün katlarında sonucun rakamları aynıdır (37×27=999'a kadar)." },
         { title: "Asal Sayı Benzersizliği", description: "37 asal olduğundan özel desenler vardır. 35+2 veya 40-3 stratejileri kullanışlıdır." },
       ],
       38: [
@@ -864,7 +864,7 @@ const mistakes: { [key: number]: MistakeItem[] } = {
       ],
       37: [
         { mistake: "37×5=175 sanmak (185 yerine)", solution: "37×5=185, 175 değil. 40×5=200, eksi 3×5=15: 185. 175 aslında 35×5." },
-        { mistake: "37×3=111 sonrasını yanlış hesaplamak", solution: "37×3=111, 37×6=222, 37×9=333. Her 3'ün katında repdigit! 37×7=259, 37×8=296." },
+        { mistake: "37×3=111 sonrasını yanlış hesaplamak", solution: "37×3=111, 37×6=222, 37×9=333. 3'ün katlarında sonucun rakamları aynıdır (37×27=999'a kadar). 37×7=259, 37×8=296." },
       ],
       38: [
         { mistake: "38×5=180 sanmak (190 yerine)", solution: "38×5=190, 180 değil. 19×5=95, ikiye katlayın: 190. 180 aslında 36×5." },
@@ -1012,7 +1012,7 @@ const mistakes: { [key: number]: MistakeItem[] } = {
       ],
       74: [
         { mistake: "74×5=360 sanmak (370 yerine)", solution: "74×5=370, 360 değil. 37×5=185, ×2=370. Veya 75×5=375, eksi 5: 370." },
-        { mistake: "74×9=656 ile 74×9=666'yı karıştırmak", solution: "74×9=666 doğrudur (37×9=333, ×2 veya 75×9=675, eksi 9). 666 repdigit sayı. 656 başka bir sonuçtur." },
+        { mistake: "74×9=656 ile 74×9=666'yı karıştırmak", solution: "74×9=666 doğrudur (37×9=333, ×2 veya 75×9=675, eksi 9). 666'nın tüm rakamları aynıdır. 656 başka bir sonuçtur." },
       ],
       75: [
         { mistake: "75×5=370 sanmak (375 yerine)", solution: "75×5=375, 370 değil. 15×5=75, ×5=375. Veya 25×5=125, ×3=375." },
@@ -1880,7 +1880,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       11: [
         { context: "Bir futbol takımındaki oyuncular", detail: "Standart bir futbol maçında her takım sahaya 11 oyuncu sürer." },
-        { context: "İki basamaklı repdigit'ler", detail: "11, tek bir rakamın tekrarından oluşan en küçük iki basamaklı sayıdır — bu desen doğrudan çarpım tablosunda da görülür." },
+        { context: "Aynı rakamdan oluşan iki basamaklı sayılar", detail: "11, tek bir rakamın tekrarından oluşan en küçük iki basamaklı sayıdır — bu desen doğrudan çarpım tablosunda da görülür." },
       ],
       12: [
         { context: "Yıldaki aylar", detail: "Takvim yılı 12 aya bölünmüştür." },
@@ -1891,9 +1891,9 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       13: [
         { context: "13 orijinal Amerikan kolonisi", detail: "Amerika Birleşik Devletleri, bağımsızlığını ilan etmeden önce Atlantik kıyısında 13 İngiliz kolonisi olarak kuruldu." },
-        { context: "Her bir seride 13 kart", detail: "Standart 52 kartlık bir iskambil destesinde her bir renkte (kupa, karo, sinek, maça) 13 kart bulunur." },
+        { context: "Her takımda 13 kart", detail: "Standart 52 kartlık bir iskambil destesinde her takımda (kupa, karo, sinek, maça) 13 kart bulunur." },
         { context: "Fırıncı düzinesi", detail: "Geleneksel olarak 'fırıncı düzinesi' 12 yerine 13 öğe anlamına gelir." },
-        { context: "Triskaidekaphobia", detail: "Batı kültüründe kötü şansla en çok ilişkilendirilen sayı 13'tür — bu korkunun kendine özgü bir adı bile vardır." },
+        { context: "Triskaidekafobi", detail: "Batı kültüründe kötü şansla en çok ilişkilendirilen sayı 13'tür — bu korkunun kendine özgü bir adı bile vardır." },
       ],
       14: [
         { context: "İki hafta (fortnight)", detail: "İngilizcede 14 gün anlamına gelen 'fortnight' kelimesi, İngiliz ve Commonwealth kültüründe yaygın kullanılır." },
@@ -1902,10 +1902,10 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       15: [
         { context: "Çeyrek saat", detail: "15 dakika bir saatin çeyreğidir, bu sayının en yaygın günlük kullanım alanlarından biridir." },
-        { context: "Ragbi birliği takım sayısı", detail: "Bir ragbi birliği (union) takımı sahaya 15 oyuncu sürer, ragbi ligindeki 13 oyuncudan farklı olarak." },
+        { context: "Rugby union takımındaki oyuncu sayısı", detail: "Bir rugby union takımı sahaya 15 oyuncu sürer. Rugby league takımında ise 13 oyuncu bulunur." },
       ],
       16: [
-        { context: "Bir librede kaç ons olduğu", detail: "ABD ölçü sisteminde 1 libre (pound), 16 ons'a eşittir." },
+        { context: "Bir libredeki ons sayısı", detail: "ABD ölçü sisteminde 1 libre (pound), 16 onsa eşittir." },
         { context: "Bilgisayarda onaltılık sistem", detail: "Bilgisayar bilimciler ikili veriyi kompakt göstermek için taban-16 (hexadecimal) sistemini kullanır." },
         { context: "Satranç tahtasındaki piyonlar", detail: "Bir satranç takımında toplam 16 piyon vardır — her oyuncu için 8'er tane." },
         { context: "'Tatlı on altı' kavramı", detail: "Birçok kültürde 16 yaşına girmek önemli bir doğum günü kabul edilir." },
@@ -1918,11 +1918,11 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Bir golf sahasındaki delik sayısı", detail: "Standart bir golf sahası 18 delikten oluşur." },
       ],
       19: [
-        { context: "Teenage yılların sonu", detail: "İngilizcede 'teen' ekiyle biten yaşlar 13'ten 19'a kadar sürer — 19, 20 yaşına girmeden önceki son 'teen' yaştır." },
+        { context: "'Teen' ekiyle biten yaşların sonu", detail: "İngilizcede 'teen' ekiyle biten yaşlar 13'ten 19'a kadar sürer — 19, 20 yaşına girmeden önceki son 'teen' yaştır." },
       ],
       20: [
         { context: "20/20 görme keskinliği", detail: "'20/20 görme', 20 fit mesafeden ölçülen normal görme netliğinin standart terimidir." },
-        { context: "Bir 'score' (yirmilik)", detail: "Eski İngilizcede 'score' kelimesi 20 anlamına gelir; Abraham Lincoln'ün ünlü 'four score and seven years ago' (4×20+7=87) ifadesinde olduğu gibi." },
+        { context: "Bir 'score' (yirmilik)", detail: "İngilizcedeki eski 'score' sözcüğü 20 anlamına gelir; Abraham Lincoln'ün ünlü 'four score and seven years ago' (4×20+7=87) ifadesinde olduğu gibi." },
         { context: "El ve ayak parmaklarının toplamı", detail: "Çoğu insanın 10 el parmağı ve 10 ayak parmağı vardır, toplamda 20 parmak eder." },
       ],
       21: [
@@ -1981,7 +1981,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "35mm film", detail: "35mm, hem fotoğrafçılıkta hem de sinemada uzun süredir standart film formatı olmuştur." },
       ],
       36: [
-        { context: "Bir yardadaki inç sayısı", detail: "ABD ölçü sisteminde 1 yarda, 36 inç'e eşittir." },
+        { context: "Bir yardadaki inç sayısı", detail: "ABD ölçü sisteminde 1 yarda, 36 inçe eşittir." },
       ],
       38: [
         { context: "38. paralel", detail: "Bu enlem çizgisi, tarihsel olarak Kuzey ve Güney Kore arasındaki sınırla özdeşleşmiştir." },
@@ -1990,7 +1990,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Otuz Dokuz Basamak", detail: "'The 39 Steps', Alfred Hitchcock'un yönettiği, 1915 tarihli aynı adlı romana dayanan klasik bir 1935 gerilim filmidir." },
       ],
       40: [
-        { context: "'Kırk gün kırk gece'", detail: "40 sayısı İncil'de defalarca geçer, Tekvin'deki tufan hikâyesi de dahil." },
+        { context: "'Kırk gün kırk gece'", detail: "40 sayısı Kutsal Kitap'ta defalarca geçer. Tekvin'deki tufan hikâyesi de bunlardan biridir." },
         { context: "Standart çalışma haftası", detail: "Birçok ülkede 40 saatlik bir çalışma haftası yaygın bir standarttır." },
         { context: "'Karantina' kelimesinin kökeni", detail: "'Karantina' kelimesi, veba salgınları sırasında gemilere tarihsel olarak uygulanan izolasyon süresini ifade eden İtalyanca 'quaranta giorni' (kırk gün) ifadesinden gelir." },
       ],
@@ -2040,7 +2040,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       64: [
         { context: "Satranç tahtasındaki kare sayısı", detail: "Standart bir satranç tahtası 8×8'lik bir ızgaradır ve tam olarak 64 kare içerir." },
-        { context: "Klasik bir Crayola kutusu", detail: "İkonik Crayola 'Büyük Kutu', uzun yıllardır 64 farklı kalem rengi içerir." },
+        { context: "Klasik bir Crayola kutusu", detail: "İkonik Crayola 'Büyük Kutu', uzun yıllardır 64 farklı renkte mum boya içerir." },
         { context: "Nintendo 64", detail: "Nintendo 64, adını 64 bitlik işlemcisinden alan, 1990'larda çıkan efsanevi bir oyun konsoluydu." },
       ],
       65: [
@@ -2051,7 +2051,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Route 66", detail: "Route 66, Chicago'dan Santa Monica'ya uzanan ve Amerikan karayolu seyahatinin kültürel bir simgesi haline gelen orijinal ABD otoyollarından biridir." },
       ],
       70: [
-        { context: "'Yetmiş yıl' - geleneksel bir ömür ifadesi", detail: "Bir insan ömrünü 70 yıl olarak niteleyen bu geleneksel ifade, İncil'den (Mezmur 90:10) gelir." },
+        { context: "'Yetmiş yıl' - geleneksel bir ömür ifadesi", detail: "Bir insan ömrünü 70 yıl olarak niteleyen bu geleneksel ifade, Kutsal Kitap'tan (Mezmur 90:10) gelir." },
         { context: "İngiltere'de otoyol hız sınırı", detail: "Saatte 70 mil, Birleşik Krallık otoyollarındaki standart hız sınırıdır." },
       ],
       72: [
@@ -2069,7 +2069,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "78 RPM'lik plaklar", detail: "78 RPM, 33⅓ ve 45 RPM formatları yaygınlaşmadan önce gramofon plakları için kullanılan ilk standart çalma hızıydı." },
       ],
       80: [
-        { context: "Seksen Günde Devriâlem", detail: "Jules Verne'nin 1873 tarihli klasik romanı, dünyayı 80 günde dolaşma yarışını konu alır." },
+        { context: "Seksen Günde Devriâlem", detail: "Jules Verne'in 1873 tarihli klasik romanı, dünyayı 80 günde dolaşma yarışını konu alır." },
       ],
       86: [
         { context: "Restoran argosunda '86'", detail: "Restoran ve bar argosunda bir ürünü '86 etmek', onu menüden kaldırmak anlamına gelir; huzursuzluk çıkaran bir müşteriyi dışarı çıkarmak için de kullanılabilir." },
@@ -2089,7 +2089,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Windows 95", detail: "Windows 95, 1995'te piyasaya çıkan ve kişisel bilgisayarların yaygınlaşmasına büyük katkı sağlayan çığır açıcı bir Microsoft işletim sistemiydi." },
       ],
       99: [
-        { context: "'.99' fiyatlandırma psikolojisi", detail: "Perakendeciler genellikle ürünleri .99 ile biten fiyatlarla (19,99 TL gibi) etiketler, çünkü bu fiyat bir sonraki yuvarlak sayıdan belirgin şekilde daha düşük algılanır." },
+        { context: "',99' fiyatlandırma psikolojisi", detail: "Perakendeciler genellikle ürünleri ,99 ile biten fiyatlarla (19,99 TL gibi) etiketler, çünkü bu fiyat bir sonraki yuvarlak sayıdan belirgin şekilde daha düşük algılanır." },
       ],
       100: [
         { context: "Bir yüzyıl", detail: "100 yıllık süreye yüzyıl (asır) denir." },
@@ -2103,7 +2103,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
 const funFacts: { [key: number]: FunFactItem[] } = {
       1: [
         { fact: "1, ne asal ne de bileşik sayıdır — asal sayı tanımı gereği tam olarak iki farklı pozitif bölene sahip olmalıdır, 1'in ise sadece bir böleni (kendisi) vardır." },
-        { fact: "Herhangi bir şeyi 1 ile çarpmaya çarpmanın özdeşlik özelliği denir; öğrencilerin aritmetikte öğrendiği ilk resmi kurallardan biridir." },
+        { fact: "Bir sayı 1 ile çarpılınca değişmez. Buna çarpmanın etkisiz eleman özelliği denir; öğrencilerin aritmetikte öğrendiği ilk resmi kurallardan biridir." },
         { fact: "Roma rakamlarında 1, tek bir çizgiyle yazılır: I — tüm rakam sisteminin en basit sembolü." },
       ],
       2: [
@@ -2139,7 +2139,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³ olduğundan, 1'den büyük ilk küp sayıdır (2 × 2 × 2 = 8)." },
-        { fact: "'Ahtapot' (octopus) kelimesi ile müzikteki 'oktav' terimi aynı kökten gelir ve sekiz anlamına gelir." },
+        { fact: "'Ahtapot' kelimesi, Yunancada 'sekiz ayaklı' anlamına gelen bir sözcükten gelir." },
         { fact: "1'den başlayıp üç kez ikiye katlarsanız 8'e ulaşırsınız: 1 → 2 → 4 → 8." },
       ],
       9: [
@@ -2158,13 +2158,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "Ayna basamak deseni (11×4=44, 11×7=77) sadece tek basamaklı çarpanlar için işe yarar — çarpım tablolarında yerleşik bir sınırı olan bir desenin en net örneklerinden biridir." },
       ],
       12: [
-        { fact: "12, oldukça bileşik bir sayıdır — kendisinden küçük herhangi bir pozitif sayıdan daha fazla bölene (1, 2, 3, 4, 6, 12) sahiptir." },
-        { fact: "'Düzine' kelimesi, on iki grubu anlamına gelen eski Fransızca 'douzaine'den gelir." },
+        { fact: "12, yüksek bileşik bir sayıdır — kendisinden küçük herhangi bir pozitif sayıdan daha fazla bölene (1, 2, 3, 4, 6, 12) sahiptir." },
+        { fact: "'Düzine' kelimesi Türkçeye İtalyanca 'dozzina' sözcüğünden geçmiştir." },
         { fact: "144 öğeden oluşan bir grup — 12 düzine — geleneksel olarak 'gros' (gross) olarak adlandırılır." },
       ],
       13: [
         { fact: "13 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
-        { fact: "13 sayısından korkmanın resmi bir adı vardır: triskaidekaphobia." },
+        { fact: "13 sayısından korkmaya triskaidekafobi denir." },
         { fact: "Birçok bina, bu sayının etrafındaki batıl inanç yüzünden 13. katı numaralandırmaz." },
       ],
       14: [
@@ -2193,7 +2193,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "19 = 20 − 1 olduğundan, 19 ile çarpmak genellikle önce 20 ile çarpıp sonra bir eksiltmekle daha kolay hesaplanır." },
       ],
       20: [
-        { fact: "'Score' kelimesi eski İngilizcede 20 anlamına gelir ve bugün en çok 'four score and seven years ago' gibi ifadelerde hatırlanır." },
+        { fact: "İngilizcedeki 'score' kelimesinin eski anlamlarından biri 20'dir ve bu anlam bugün en çok 'four score and seven years ago' gibi ifadelerde hatırlanır." },
         { fact: "20 = 4 × 5 = 2 × 10 olduğundan, tabloyu oluşturmak için birden fazla çarpan çifti kullanılabilir." },
       ],
       21: [
@@ -2234,7 +2234,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       30: [
         { fact: "30 = 2 × 3 × 5 olduğundan, en küçük üç asal sayının çarpımıdır." },
-        { fact: "30'un boyutuna göre alışılmadık derecede çok küçük çarpanı vardır, bu da onun günlük ölçümlere bu kadar sık tam bölünebilmesinin nedenlerinden biridir." },
+        { fact: "30'un sekiz pozitif böleni vardır: 1, 2, 3, 5, 6, 10, 15 ve 30. Bu yüzden 30 nesne pek çok farklı biçimde eşit gruplara ayrılabilir." },
       ],
       31: [
         { fact: "31 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
@@ -2259,7 +2259,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       37: [
         { fact: "37 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
-        { fact: "37 × 3 = 111 olduğundan, 37 her üç basamaklı 'repdigit' sayıyı (111, 222, 333... 999'a kadar) tam böler." },
+        { fact: "37 × 3 = 111 olduğundan, 37 rakamları aynı olan her üç basamaklı sayıyı (111, 222, 333... 999'a kadar) tam böler." },
       ],
       38: [
         { fact: "38 = 2 × 19 olduğundan, 19 tablosunun doğrudan ikiye katlanmış halidir." },
@@ -2300,7 +2300,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       49: [
         { fact: "49 tam karedir: 49 = 7 × 7." },
-        { fact: "7×7=49, tüm standart çarpım tablosunda en sık ezberlenen tek gerçeklerden biridir." },
+        { fact: "49'un yalnızca üç pozitif böleni vardır: 1, 7 ve 49." },
       ],
       50: [
         { fact: "50 = 2 × 5² olduğundan, bir 2 çarpanını 5'in karesiyle birleştirir." },
@@ -2322,7 +2322,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       56: [
         { fact: "56 = 2³ × 7 olduğundan, bir ikinin kuvvetini bir 7 çarpanıyla birleştirir." },
-        { fact: "7×8=56, tüm standart çarpım tablosunda en sık karıştırılan tek gerçeklerden biridir." },
+        { fact: "56, ardışık iki sayının çarpımıdır: 7 × 8 = 56." },
       ],
       57: [
         { fact: "57 = 3 × 19 olduğundan, iki küçük asal sayının çarpımıdır." },

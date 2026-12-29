@@ -54,7 +54,7 @@ const meanings: { [key: number]: string } = {
       49: "El 49 es el cuadrado de 7 (49=7×7=7²). Esta relación especial requiere conocer perfectamente la tabla del 7. Pensar en 49 como 50-1 facilita muchísimo el cálculo mental. Como es un número cuadrado, el 49 es importante en geometría y cálculos de área.",
       50: "La tabla del 50 usa la relación 5×10 y es una de las tablas más fáciles. Para multiplicar un número por 50, puedes multiplicarlo por 5 y agregar un cero al final. O pensar en ello como la mitad de 100. El 50 se usa frecuentemente: medio siglo, y en cálculos de porcentaje (50%=1/2).",
       51: "Multiplicar por 51 usa la estrategia 50+1. Para multiplicar un número por 51, multiplícalo por 50 y agrégale el número mismo. La relación 51=3×17 ofrece un método alternativo. Aprender la tabla del 51 desarrolla la habilidad de calcular con números cercanos a 50.",
-      52: "Multiplicar por 52 usa la relación 4×13. Es el número de semanas en un año (52 semanas) y el número de cartas en una baraja estándar (52 cartas). Como 52=2×26, duplicar la tabla del 26 también funciona. Pensar en 52 como 50+2 facilita el cálculo mental. Esta tabla es muy útil en cálculos de tiempo y calendario.",
+      52: "Multiplicar por 52 usa la relación 4×13. Es el número de semanas en un año (52 semanas) y el número de cartas en una baraja francesa (52 cartas). Como 52=2×26, duplicar la tabla del 26 también funciona. Pensar en 52 como 50+2 facilita el cálculo mental. Esta tabla es muy útil en cálculos de tiempo y calendario.",
       53: "Multiplicar por 53 desarrolla estrategias de matemática mental debido a sus propiedades de número primo. Los métodos más prácticos son pensar en 53 como 50+3 o 55-2. El 53 es un número primo y solo es divisible por 1 y 53. Aprender la tabla del 53 aumenta la capacidad de trabajar con números primos grandes y profundiza el pensamiento matemático.",
       54: "La tabla del 54 es una de las tablas más versátiles. Como 54=6×9=2×27=3×18, se puede calcular de muchas maneras diferentes. El 54 es 1 menos que la suma de los números del 1 al 10 (1+2+...+10=55). Como combina las tablas del 6 y del 9, refuerza ambas. El 54 tiene muchos divisores, por lo que es útil en cálculos de fracciones.",
       55: "Multiplicar por 55 usa la relación 5×11. Si ambas tablas son conocidas, multiplicar por 55 es fácil. La estrategia 55=50+5 también es muy práctica. El 55 es la suma de los números del 1 al 10 (1+2+3+...+10=55), esta relación matemática especial lo hace interesante. El patrón del 5 (termina en 5 o 0) facilita el cálculo.",
@@ -1840,7 +1840,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Las cuatro estaciones", detail: "En muchas regiones del mundo, el año se describe con 4 estaciones: primavera, verano, otoño e invierno." },
         { context: "Puntos cardinales", detail: "Una brújula tiene 4 direcciones principales: norte, sur, este y oeste." },
         { context: "Patas de una mesa", detail: "La mayoría de las mesas y sillas se construyen con 4 patas para mayor estabilidad." },
-        { context: "Palos de la baraja", detail: "Una baraja estándar de 52 cartas se divide en 4 palos: corazones, diamantes, tréboles y picas." },
+        { context: "Palos de la baraja", detail: "La baraja francesa de 52 cartas se divide en 4 palos: corazones, diamantes, tréboles y picas." },
       ],
       5: [
         { context: "Dedos de una mano", detail: "La mayoría de las personas tiene 5 dedos por mano, lo que hace del 5 uno de los números más naturales para aprender a contar desde pequeños." },
@@ -1856,14 +1856,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       7: [
         { context: "Los 7 días de la semana", detail: "Se usan en prácticamente todos los sistemas de calendario del mundo actual." },
-        { context: "Los 7 continentes", detail: "África, Antártida, Asia, Oceanía, Europa, América del Norte y América del Sur — según el modelo que más se enseña en las escuelas." },
+        { context: "Los 7 continentes", detail: "África, Antártida, Asia, Oceanía, Europa, América del Norte y América del Sur, según el modelo de siete continentes. En España y América Latina se suele enseñar América como un solo continente." },
         { context: "Las 7 notas de una escala musical", detail: "Do, Re, Mi, Fa, Sol, La, Si — antes de que el patrón se repita una octava más arriba." },
         { context: "Los 7 colores del arcoíris", detail: "Rojo, naranja, amarillo, verde, azul, añil y violeta — una división popularizada por primera vez por Isaac Newton." },
         { context: "Las Siete Maravillas del Mundo Antiguo", detail: "Incluida la Gran Pirámide de Guiza, la única que sigue en pie hoy en día." },
       ],
       8: [
         { context: "Patas de las arañas", detail: "Las arañas y otros arácnidos tienen 8 patas, a diferencia de los insectos, que tienen 6." },
-        { context: "Brazos de un pulpo", detail: "Un pulpo tiene 8 brazos, de ahí proviene su nombre en griego, 'okto', que significa ocho." },
+        { context: "Brazos de un pulpo", detail: "Un pulpo tiene 8 brazos. Un calamar tiene 8 brazos y, además, 2 tentáculos." },
         { context: "Un byte en informática", detail: "En informática, 8 bits forman 1 byte, la unidad básica para medir el almacenamiento y la memoria digital." },
         { context: "Una octava musical", detail: "En la música occidental, una octava abarca 8 notas (por ejemplo, de Do al siguiente Do: Do, Re, Mi, Fa, Sol, La, Si, Do)." },
       ],
@@ -1891,7 +1891,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       13: [
         { context: "Las 13 colonias originales de EE. UU.", detail: "Estados Unidos comenzó como 13 colonias británicas a lo largo de la costa atlántica antes de declarar su independencia." },
-        { context: "Cartas por palo", detail: "Una baraja estándar de 52 cartas tiene 13 cartas en cada uno de sus cuatro palos." },
+        { context: "Cartas por palo", detail: "La baraja francesa de 52 cartas tiene 13 cartas en cada uno de sus cuatro palos." },
         { context: "La docena del panadero", detail: "Tradicionalmente, una 'docena del panadero' significa 13 artículos en lugar de 12." },
         { context: "Triscaidecafobia", detail: "El 13 es el número más asociado con la mala suerte en la cultura occidental — el miedo a este número tiene incluso su propio nombre." },
       ],
@@ -1912,7 +1912,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Los 'dulces dieciséis'", detail: "Cumplir 16 años se considera un cumpleaños destacado en varias culturas." },
       ],
       17: [
-        { context: "El número que 'se siente' más aleatorio", detail: "En encuestas informales donde se pide a la gente elegir un número 'al azar' entre un rango pequeño, el 17 se elige con más frecuencia de la que predeciría el azar puro — una curiosidad de la psicología humana, no de la aleatoriedad real." },
+        { context: "El número que 'se siente' más aleatorio", detail: "En encuestas informales donde se pide a la gente elegir un número 'al azar' dentro de un rango pequeño, el 17 se elige con más frecuencia de la que predeciría el azar puro — una curiosidad de la psicología humana, no de la aleatoriedad real." },
       ],
       18: [
         { context: "La mayoría de edad", detail: "En España y en muchos países de habla hispana, los 18 años marcan la mayoría de edad legal." },
@@ -2018,7 +2018,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       52: [
         { context: "Semanas en un año", detail: "Un año tiene 52 semanas y 1 día, o 52 semanas y 2 días si es bisiesto." },
-        { context: "Cartas en una baraja", detail: "Una baraja de cartas estándar tiene 52 cartas, sin contar los comodines." },
+        { context: "Cartas en una baraja", detail: "La baraja francesa tiene 52 cartas, sin contar los comodines." },
       ],
       54: [
         { context: "Cuadrados en el cubo de Rubik", detail: "El clásico cubo de Rubik de 3×3 tiene 9 cuadrados de color por cara, y con 6 caras suma 54 cuadrados en total." },
@@ -2027,7 +2027,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "El antiguo límite de velocidad en EE. UU.", detail: "El límite nacional de 55 millas por hora en las autopistas de EE. UU. empezó en 1974. Desde 1987, los estados podían permitir 65 millas por hora en autopistas interestatales rurales, y el límite nacional terminó en 1995." },
       ],
       57: [
-        { context: "El eslogan '57 Variedades' de Heinz", detail: "La empresa H.J. Heinz usa el eslogan '57 Variedades' desde 1896, mucho después de vender ya más de 57 productos." },
+        { context: "El eslogan '57 Variedades' de Heinz", detail: "La empresa H.J. Heinz usa el eslogan '57 Variedades' desde 1896, aunque ya entonces vendía más de 57 productos." },
       ],
       59: [
         { context: "Un segundo antes de que termine el minuto", detail: "Un minuto tiene 60 segundos, así que el 59 es el último segundo antes de que comience un nuevo minuto." },
@@ -2038,7 +2038,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       64: [
         { context: "Casillas en un tablero de ajedrez", detail: "Un tablero de ajedrez estándar es una cuadrícula de 8×8 y contiene exactamente 64 casillas." },
-        { context: "Una caja clásica de Crayola", detail: "La icónica 'Big Box' de Crayola incluye desde hace mucho tiempo 64 colores de lápices." },
+        { context: "Una caja clásica de Crayola", detail: "La icónica 'Big Box' de Crayola incluye desde hace mucho tiempo 64 crayones de distintos colores." },
         { context: "Nintendo 64", detail: "La Nintendo 64 fue una consola de videojuegos histórica de los años 90, llamada así por su procesador de 64 bits." },
       ],
       65: [
@@ -2085,7 +2085,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Windows 95", detail: "Windows 95 fue un sistema operativo histórico de Microsoft lanzado en 1995 que ayudó a popularizar la informática personal." },
       ],
       99: [
-        { context: "La psicología de los precios en '.99'", detail: "Los comercios suelen marcar los precios terminados en .99 (como 19,99€) porque se perciben como notablemente más bajos que la siguiente cifra redonda." },
+        { context: "La psicología de los precios en ',99'", detail: "Los comercios suelen marcar los precios terminados en ,99 (como 19,99 €) porque se perciben como notablemente más bajos que la siguiente cifra redonda." },
       ],
       100: [
         { context: "Un siglo", detail: "A un período de 100 años se le llama siglo." },
@@ -2154,12 +2154,12 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       12: [
         { fact: "El 12 es un número altamente compuesto — tiene más divisores (1, 2, 3, 4, 6, 12) que cualquier número positivo menor." },
-        { fact: "La palabra 'docena' proviene del francés antiguo 'douzaine', que significa un grupo de doce." },
+        { fact: "La palabra 'docena' viene de 'doce'." },
         { fact: "Un grupo de 144 artículos — 12 docenas — se conoce tradicionalmente como una 'gruesa'." },
       ],
       13: [
         { fact: "El 13 es un número primo — sus únicos divisores son 1 y él mismo." },
-        { fact: "El miedo al número 13 tiene un nombre formal: triscaidecafobia." },
+        { fact: "El miedo al número 13 se llama triscaidecafobia." },
         { fact: "Muchos edificios omiten el piso 13 en su numeración debido a la superstición que rodea a este número." },
       ],
       14: [
@@ -2295,7 +2295,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       49: [
         { fact: "49 es un cuadrado perfecto: 49 = 7 × 7." },
-        { fact: "7×7=49 es uno de los datos más memorizados de toda la tabla de multiplicar estándar." },
+        { fact: "El 49 solo tiene tres divisores positivos: 1, 7 y 49." },
       ],
       50: [
         { fact: "50 = 2 × 5², combinando un solo factor de 2 con el cuadrado de 5." },
@@ -2317,7 +2317,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       56: [
         { fact: "56 = 2³ × 7, combinando una potencia de 2 con un factor de 7." },
-        { fact: "7×8=56 es uno de los datos individuales que más se confunden en toda la tabla de multiplicar estándar." },
+        { fact: "El 56 es el producto de dos números consecutivos: 7 × 8 = 56." },
       ],
       57: [
         { fact: "57 = 3 × 19, el producto de dos números primos pequeños." },
