@@ -410,8 +410,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, o que o torna o primeiro número cúbico maior que 1 (2 × 2 × 2 = 8)." },
-        { fact: "A palavra 'polvo' (octopus em inglês) e o termo musical 'oitava' vêm da mesma raiz grega, que significa oito." },
-        { fact: "O 8 é o único número entre 1 e 12 que exige três rodadas de duplicação a partir do 2 (2 → 4 → 8)." },
+        { fact: "A palavra inglesa 'octopus' (polvo) vem de duas palavras gregas que significam 'oito' e 'pé'." },
+        { fact: "Começando em 1, três duplicações chegam a 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "O 9 é um quadrado perfeito: 9 = 3 × 3, ou 3²." },
@@ -420,7 +420,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "A palavra 'decatlo' vem de raízes gregas que significam 'dez provas'." },
-        { fact: "Multiplicar por 10 é a única tabuada de um único algarismo em que cada resultado segue uma regra exata e sem exceções: acrescentar um zero." },
+        { fact: "Ao multiplicar um número inteiro por 10, acrescenta-se um zero no final: 7 × 10 = 70." },
         { fact: "Como a maioria das pessoas tem 10 dedos, acredita-se que a contagem em base 10 (decimal) seja um dos sistemas numéricos mais comuns ao longo da história humana." },
       ],
       11: [
@@ -501,7 +501,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "O 29 é um número primo — seus únicos divisores são 1 e ele mesmo." },
-        { fact: "O 29 só aparece como data no calendário em anos bissextos, quando fevereiro ganha um dia a mais." },
+        { fact: "Fevereiro só tem o dia 29 em anos bissextos." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, o produto dos três primeiros números primos." },
@@ -550,7 +550,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       43: [
         { fact: "O 43 é um número primo — seus únicos divisores são 1 e ele mesmo." },
-        { fact: "O 43, assim como o 41, forma o maior valor de um par de primos gêmeos separados por exatamente um número par, o 42." },
+        { fact: "O 43 é o maior dos dois primos gêmeos 41 e 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, então sua tabuada é diretamente o quádruplo da tabuada do 11." },

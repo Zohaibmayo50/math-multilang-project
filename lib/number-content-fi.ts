@@ -415,8 +415,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, mikä tekee siitä ensimmäisen 1:tä suuremman kuutioluvun (2 × 2 × 2 = 8)." },
-        { fact: "Sana 'mustekala' (octopus) ja musiikin termi 'oktaavi' juontuvat molemmat samasta kreikkalaisesta kahdeksaa tarkoittavasta sanasta." },
-        { fact: "8 on ainoa luku 1:n ja 12:n välillä, joka vaatii kolme peräkkäistä kaksinkertaistamista 2:sta lähtien (2 → 4 → 8)." },
+        { fact: "Englannin sana 'octopus' (mustekala) tulee kahdesta kreikan sanasta, jotka tarkoittavat 'kahdeksan' ja 'jalka'." },
+        { fact: "Kun aloitat luvusta 1 ja kaksinkertaistat kolme kertaa, saat luvun 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 on neliöluku: 9 = 3 × 3, eli 3²." },
@@ -424,8 +424,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "9 on suurin yksinumeroinen luku, aivan ennen kuin paikkajärjestelmä alkaa 10:stä." },
       ],
       10: [
-        { fact: "Sana 'kymmenottelu' juontaa kreikkalaisista sanoista, jotka tarkoittavat 'kymmentä kilpailua'." },
-        { fact: "10:llä kertominen on ainoa yksinumeroinen kertotaulu, jossa jokainen tulos noudattaa yhtä poikkeuksetonta sääntöä: lisää nolla loppuun." },
+        { fact: "Kymmenottelun englanninkielinen nimi 'decathlon' tulee kreikan sanoista, jotka tarkoittavat 'kymmenen' ja 'kilpailu'." },
+        { fact: "Kun kokonaisluku kerrotaan luvulla 10, sen loppuun tulee yksi nolla: 7 × 10 = 70." },
         { fact: "Koska useimmilla ihmisillä on 10 sormea, kymmenjärjestelmän (desimaalijärjestelmän) uskotaan olevan yksi ihmiskunnan historian yleisimmistä lukujärjestelmistä." },
       ],
       11: [
@@ -506,7 +506,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 on alkuluku — sen ainoat tekijät ovat 1 ja se itse." },
-        { fact: "29 esiintyy kalenterissa päivämääränä vain karkausvuosina, jolloin helmikuu saa ylimääräisen päivän." },
+        { fact: "Helmikuussa on 29. päivä vain karkausvuosina." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, kolmen pienimmän alkuluvun tulo." },
@@ -551,11 +551,11 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "41 ja 43 ovat kaksosalkulukuja — niiden erotus on täsmälleen 2." },
       ],
       42: [
-        { fact: "42 = 2 × 3 × 7, yhdistää kolme pienintä vakiokertotauluissa käytettyä alkulukua." },
+        { fact: "42 = 2 × 3 × 7 — tulo, jossa on kolme neljästä pienimmästä alkuluvusta (2, 3, 5, 7)." },
       ],
       43: [
         { fact: "43 on alkuluku — sen ainoat tekijät ovat 1 ja se itse." },
-        { fact: "43 muodostaa, kuten 41, kaksosalkulukuparin suuremman arvon, jonka erottaa täsmälleen yksi parillinen luku, 42." },
+        { fact: "43 on suurempi kaksosalkuluvuista 41 ja 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, joten sen taulu on suoraan 11-taulun nelinkertainen." },
@@ -642,7 +642,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "69 = 3 × 23, kahden pienemmän taulun tulo." },
       ],
       70: [
-        { fact: "70 = 2 × 5 × 7, yhdistää kolme pienintä vakiokertotauluissa käytettyä alkulukua." },
+        { fact: "70 = 2 × 5 × 7 — tulo, jossa on kolme neljästä pienimmästä alkuluvusta (2, 3, 5, 7)." },
       ],
       71: [
         { fact: "71 on alkuluku — sen ainoat tekijät ovat 1 ja se itse." },

@@ -417,8 +417,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, čímž je prvním krychlovým číslem větším než 1 (2 × 2 × 2 = 8)." },
-        { fact: "Slovo 'chobotnice' (octopus) a hudební pojem 'oktáva' mají společný řecký kořen znamenající osm." },
-        { fact: "8 je jediné číslo mezi 1 a 12, k němuž se od čísla 2 dostanete třemi po sobě jdoucími zdvojnásobeními (2 → 4 → 8)." },
+        { fact: "Anglické slovo 'octopus' (chobotnice) pochází ze dvou řeckých slov, která znamenají 'osm' a 'noha'." },
+        { fact: "Když začnete číslem 1 a třikrát zdvojnásobíte, dostanete 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 je druhá mocnina: 9 = 3 × 3, tedy 3²." },
@@ -426,8 +426,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "9 je největší jednociferné číslo, těsně před tím, než u čísla 10 začíná hodnota podle pozice (řádu)." },
       ],
       10: [
-        { fact: "Slovo 'desetiboj' vychází z řeckých kořenů znamenajících 'deset soutěží'." },
-        { fact: "Násobení 10 je jediná jednociferná násobilka, kde každý výsledek podléhá jednomu jedinému pravidlu bez výjimek: připojit nulu." },
+        { fact: "Mezinárodní název desetiboje, 'dekatlon', pochází z řeckých slov pro 'deset' a 'soutěž'." },
+        { fact: "Když celé číslo vynásobíte 10, přibude na konci jedna nula: 7 × 10 = 70." },
         { fact: "Protože má většina lidí 10 prstů, počítání v desítkové soustavě je považováno za jeden z nejrozšířenějších číselných systémů v dějinách lidstva." },
       ],
       11: [
@@ -508,7 +508,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 je prvočíslo — jeho jedinými děliteli jsou 1 a ono samo." },
-        { fact: "29 se v kalendáři objevuje jako datum jen v přestupných letech, kdy únor získá navíc jeden den." },
+        { fact: "Únor má 29. den jen v přestupných letech." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, součin prvních tří prvočísel." },
@@ -553,11 +553,11 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "41 a 43 jsou dvojčata prvočísel — liší se přesně o 2." },
       ],
       42: [
-        { fact: "42 = 2 × 3 × 7, kombinuje tři nejmenší prvočísla používaná ve standardních násobilkách." },
+        { fact: "42 = 2 × 3 × 7 — součin tří ze čtyř nejmenších prvočísel (2, 3, 5, 7)." },
       ],
       43: [
         { fact: "43 je prvočíslo — jeho jedinými děliteli jsou 1 a ono samo." },
-        { fact: "43, stejně jako 41, tvoří větší hodnotu dvojice prvočíselných dvojčat oddělených přesně jedním sudým číslem, 42." },
+        { fact: "43 je větší z dvojice prvočíselných dvojčat 41 a 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, takže jeho násobilka je přímo čtyřnásobek násobilky 11." },
@@ -644,7 +644,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "69 = 3 × 23, součin dvou menších násobilek." },
       ],
       70: [
-        { fact: "70 = 2 × 5 × 7, kombinuje tři nejmenší prvočísla používaná ve standardních násobilkách." },
+        { fact: "70 = 2 × 5 × 7 — součin tří ze čtyř nejmenších prvočísel (2, 3, 5, 7)." },
       ],
       71: [
         { fact: "71 je prvočíslo — jeho jedinými děliteli jsou 1 a ono samo." },

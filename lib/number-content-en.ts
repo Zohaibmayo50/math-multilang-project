@@ -1959,7 +1959,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       8: [
         { fact: "8 = 2³, making it the first cube number greater than 1 (2 × 2 × 2 = 8)." },
         { fact: "The word 'octopus' and the musical term 'octave' both come from the same root meaning eight." },
-        { fact: "8 is the only number from 1 to 12 that takes three rounds of doubling to reach from 2 (2 → 4 → 8)." },
+        { fact: "Starting from 1, three doublings reach 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 is a perfect square: 9 = 3 × 3, or 3²." },
@@ -1968,7 +1968,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "The word 'decathlon' comes from Greek roots meaning 'ten contests.'" },
-        { fact: "Multiplying by 10 is the only single-digit times table where every result follows one exact, exception-free rule: append a zero." },
+        { fact: "Multiplying a whole number by 10 adds one zero at the end: 7 × 10 = 70." },
         { fact: "Because most people have 10 fingers, base-10 (decimal) counting is thought to be one of the most common numeral systems throughout human history." },
       ],
       11: [
@@ -2049,7 +2049,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 is a prime number — its only factors are 1 and itself." },
-        { fact: "29 only appears as a date on the calendar during leap years, when February gains an extra day." },
+        { fact: "February has a 29th day only in leap years." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, the product of the three smallest prime numbers." },

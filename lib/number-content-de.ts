@@ -2262,7 +2262,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       8: [
         { fact: "8 = 2³, damit ist sie die erste Kubikzahl größer als 1 (2 × 2 × 2 = 8)." },
         { fact: "Das Wort 'Oktopus' und der Musikbegriff 'Oktave' haben beide dieselbe griechische Wurzel, die acht bedeutet." },
-        { fact: "Die 8 ist die einzige Zahl zwischen 1 und 12, die von der 2 aus drei Verdopplungsrunden benötigt (2 → 4 → 8)." },
+        { fact: "Von der 1 aus führen drei Verdopplungen zur 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "Die 9 ist eine Quadratzahl: 9 = 3 × 3, also 3²." },
@@ -2271,7 +2271,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "Das Wort 'Dekathlon' kommt aus dem Griechischen und bedeutet 'zehn Wettkämpfe'." },
-        { fact: "Multiplizieren mit 10 ist das einzige einstellige Einmaleins, bei dem jedes Ergebnis einer einzigen, ausnahmslosen Regel folgt: eine Null anhängen." },
+        { fact: "Multipliziert man eine ganze Zahl mit 10, kommt am Ende eine Null hinzu: 7 × 10 = 70." },
         { fact: "Da die meisten Menschen 10 Finger haben, gilt das Zehnersystem (Dezimalsystem) als eines der am weitesten verbreiteten Zahlensysteme der Menschheitsgeschichte." },
       ],
       11: [
@@ -2352,7 +2352,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 ist eine Primzahl — ihre einzigen Teiler sind 1 und sie selbst." },
-        { fact: "Die 29 erscheint im Kalender nur in Schaltjahren, wenn der Februar einen zusätzlichen Tag erhält." },
+        { fact: "Der Februar hat nur in Schaltjahren einen 29. Tag." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, das Produkt der drei kleinsten Primzahlen." },
@@ -2401,7 +2401,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       43: [
         { fact: "43 ist eine Primzahl — ihre einzigen Teiler sind 1 und sie selbst." },
-        { fact: "43 bildet, wie 41, die größere Zahl eines Primzahlzwillingspaars, das durch genau eine gerade Zahl, die 42, getrennt ist." },
+        { fact: "43 ist die größere Zahl des Primzahlzwillings 41 und 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, also ist ihre Reihe direkt die vervierfachte 11er-Reihe." },
