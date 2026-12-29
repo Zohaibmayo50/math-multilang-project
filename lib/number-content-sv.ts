@@ -558,14 +558,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Område 51", detail: "Område 51 är en berömd, länge hemligstämplad amerikansk flygvapenbas i Nevada, ofta refererad till i populärkulturen." },
       ],
       52: [
-        { context: "Veckor på ett år", detail: "Ett vanligt år har 52 veckor." },
+        { context: "Veckor på ett år", detail: "Ett år har 52 veckor och 1 dag, ett skottår 52 veckor och 2 dagar." },
         { context: "Kort i en kortlek", detail: "En vanlig kortlek har 52 kort, jokrar oräknade." },
       ],
       54: [
         { context: "Rutor på en Rubiks kub", detail: "Den klassiska 3×3 Rubiks kub har 9 färgade rutor per sida, vilket ger totalt 54 rutor över dess 6 sidor." },
       ],
       55: [
-        { context: "Den forna amerikanska hastighetsgränsen", detail: "Från 1974 till 1995 var 55 miles i timmen den högsta tillåtna hastigheten på amerikanska motorvägar enligt federal lag." },
+        { context: "Den forna amerikanska hastighetsgränsen", detail: "Den nationella hastighetsgränsen på 55 miles i timmen på amerikanska motorvägar infördes 1974. Från 1987 fick delstaterna tillåta 65 miles i timmen på motorvägar på landsbygden. Den nationella gränsen togs bort 1995." },
       ],
       57: [
         { context: "Heinz slogan '57 sorter'", detail: "Företaget H.J. Heinz har använt slogan '57 sorter' sedan 1896, långt efter att man redan sålde fler än 57 produkter." },
@@ -597,7 +597,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 timmar", detail: "72 timmar motsvarar exakt tre hela dygn." },
       ],
       75: [
-        { context: "Diamantbröllop", detail: "I vissa traditioner kallas den 75:e bröllopsdagen 'diamantbröllop', även om termen oftare förknippas med 60 år, som vid drottning Elizabeth II:s diamantjubileum 2012." },
+        { context: "75 procent", detail: "75 % är tre fjärdedelar av en helhet. Till exempel är 75 % av 200 lika med 150." },
       ],
       76: [
         { context: "'76 tromboner'", detail: "'Seventy-Six Trombones' är den berömda blåsorkestersången från 1957 års musikal The Music Man." },
@@ -785,13 +785,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 är ett Fibonaccital — det är summan av de två föregående Fibonaccitalen, 13 och 21." },
-        { fact: "I en magisk 4×4-kvadrat summerar varje rad, kolumn och diagonal till 34 — den minsta möjliga magiska konstanten för ett 4×4-rutnät." },
+        { fact: "I en magisk 4×4-kvadrat med talen 1 till 16 är summan av varje rad, kolumn och diagonal 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, produkten av två mindre tabeller som eleverna redan kan." },
       ],
       36: [
-        { fact: "36 är både en kvadrat (6×6) och ett triangeltal (1+2+...+8) — en kombination som mycket få tal delar." },
+        { fact: "36 är både ett kvadrattal (6×6) och ett triangeltal (1+2+...+8). Från 1 till 100 är det bara 1 och 36 som är båda." },
       ],
       37: [
         { fact: "37 är ett primtal — dess enda delare är 1 och talet självt." },
@@ -884,7 +884,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 minus 1), alltså precis ett steg under nästa tvåpotens." },
       ],
       64: [
-        { fact: "64 är både en kvadrat (8²) och en kub (4³) — ett av få tal som förenar båda dessa egenskaper." },
+        { fact: "64 är både ett kvadrattal (8²) och ett kubiktal (4³). Från 1 till 100 är det bara 1 och 64 som är båda." },
       ],
       65: [
         { fact: "65 = 5 × 13, produkten av två mindre tabeller." },

@@ -567,14 +567,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Alue 51", detail: "Alue 51 on kuuluisa, pitkään salainen Yhdysvaltain ilmavoimien tukikohta Nevadassa, johon viitataan usein populaarikulttuurissa." },
       ],
       52: [
-        { context: "Viikot vuodessa", detail: "Tavallisessa vuodessa on 52 viikkoa." },
+        { context: "Viikot vuodessa", detail: "Vuodessa on 52 viikkoa ja 1 päivä, karkausvuodessa 52 viikkoa ja 2 päivää." },
         { context: "Kortit korttipakassa", detail: "Tavallisessa korttipakassa on 52 korttia, jokerit pois lukien." },
       ],
       54: [
         { context: "Ruudut Rubikin kuutiossa", detail: "Klassisessa 3×3 Rubikin kuutiossa on 9 värillistä ruutua kutakin sivua kohti, mikä tekee 6 sivulla yhteensä 54 ruutua." },
       ],
       55: [
-        { context: "Entinen Yhdysvaltain nopeusrajoitus", detail: "Vuosina 1974–1995 55 mailia tunnissa oli Yhdysvaltain moottoriteiden liittovaltion lailla säädetty enimmäisnopeus." },
+        { context: "Entinen Yhdysvaltain nopeusrajoitus", detail: "Yhdysvaltain valtakunnallinen 55 mailin tuntinopeusrajoitus tuli voimaan vuonna 1974. Vuodesta 1987 alkaen osavaltiot saivat sallia 65 mailia tunnissa maaseudun moottoriteillä. Valtakunnallinen rajoitus päättyi vuonna 1995." },
       ],
       57: [
         { context: "Heinzin '57 lajitelmaa' -iskulause", detail: "H.J. Heinz -yhtiö on käyttänyt iskulausetta '57 lajitelmaa' vuodesta 1896, kauan sen jälkeen kun tuotteita on ollut jo yli 57." },
@@ -606,7 +606,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 tuntia", detail: "72 tuntia vastaa täsmälleen kolmea täyttä vuorokautta." },
       ],
       75: [
-        { context: "Timanttihäät", detail: "Joissakin perinteissä 75-vuotishäitä kutsutaan 'timanttihäiksi', vaikka termi liitetään useammin 60 vuoteen, kuten kuningatar Elisabet II:n timanttijuhlavuoteen 2012." },
+        { context: "75 prosenttia", detail: "75 % on kolme neljäsosaa kokonaisuudesta. Esimerkiksi 75 % luvusta 200 on 150." },
       ],
       76: [
         { context: "'76 pasuunaa'", detail: "'Seventy-Six Trombones' on kuuluisa soittokuntalaulu vuoden 1957 musikaalista The Music Man." },
@@ -794,13 +794,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 on Fibonaccin luku — se on kahden edellisen Fibonaccin luvun summa, 13 ja 21." },
-        { fact: "4×4-taikaneliössä jokainen rivi, sarake ja lävistäjä summautuu lukuun 34 — pienin mahdollinen taikavakio 4×4-ruudukolle." },
+        { fact: "Luvuista 1–16 tehdyssä 4×4-taikaneliössä jokaisen rivin, sarakkeen ja lävistäjän summa on 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, kahden pienemmän taulun tulo, jotka oppilaat jo osaavat." },
       ],
       36: [
-        { fact: "36 on sekä neliöluku (6×6) että kolmioluku (1+2+...+8) — yhdistelmä, joka on vain hyvin harvalla luvulla." },
+        { fact: "36 on sekä neliöluku (6×6) että kolmioluku (1+2+...+8). Luvuista 1–100 vain 1 ja 36 ovat molempia." },
       ],
       37: [
         { fact: "37 on alkuluku — sen ainoat tekijät ovat 1 ja se itse." },
@@ -893,7 +893,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 miinus 1), eli täsmälleen yhden verran seuraavan kakkosen potenssin alapuolella." },
       ],
       64: [
-        { fact: "64 on sekä neliöluku (8²) että kuutioluku (4³) — yksi harvoista luvuista, joilla on molemmat ominaisuudet." },
+        { fact: "64 on sekä neliöluku (8²) että kuutioluku (4³). Luvuista 1–100 vain 1 ja 64 ovat molempia." },
       ],
       65: [
         { fact: "65 = 5 × 13, kahden pienemmän taulun tulo." },

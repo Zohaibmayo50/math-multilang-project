@@ -2363,14 +2363,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "La Zone 51", detail: "La Zone 51 est une célèbre base de l'armée de l'air américaine dans le Nevada, longtemps classifiée et très référencée dans la culture populaire." },
       ],
       52: [
-        { context: "Le nombre de semaines dans une année", detail: "Une année standard compte 52 semaines." },
+        { context: "Le nombre de semaines dans une année", detail: "Une année compte 52 semaines et 1 jour, ou 52 semaines et 2 jours si elle est bissextile." },
         { context: "Les cartes d'un jeu de cartes", detail: "Un jeu de cartes standard compte 52 cartes, sans les jokers." },
       ],
       54: [
         { context: "Les carrés d'un Rubik's Cube", detail: "Le Rubik's Cube classique 3×3 compte 9 carrés de couleur par face, soit 54 carrés au total sur ses 6 faces." },
       ],
       55: [
-        { context: "L'ancienne limite de vitesse américaine", detail: "De 1974 à 1995, 55 miles à l'heure était la limite de vitesse maximale sur les autoroutes américaines, imposée par une loi fédérale." },
+        { context: "L'ancienne limite de vitesse américaine", detail: "La limite nationale de 55 miles à l'heure sur les autoroutes américaines a débuté en 1974. À partir de 1987, les États pouvaient autoriser 65 miles à l'heure sur les autoroutes inter-États rurales. La limite nationale a pris fin en 1995." },
       ],
       57: [
         { context: "Le slogan '57 Varieties' de Heinz", detail: "L'entreprise H.J. Heinz utilise le slogan '57 Varieties' depuis 1896, bien après avoir dépassé les 57 produits." },
@@ -2402,7 +2402,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 heures", detail: "72 heures équivalent exactement à trois journées complètes." },
       ],
       75: [
-        { context: "Les noces de diamant", detail: "Dans certaines traditions commémoratives, le 75e anniversaire est appelé 'noces de diamant', bien que ce terme soit plus souvent associé aux 60 ans, comme lors du jubilé de diamant de la reine Élisabeth II en 2012." },
+        { context: "75 pour cent", detail: "75 % représentent les trois quarts d'un tout. Par exemple, 75 % de 200 font 150." },
       ],
       76: [
         { context: "'76 trombones'", detail: "'Seventy-Six Trombones' est la célèbre chanson de fanfare de la comédie musicale The Music Man, créée en 1957." },
@@ -2590,13 +2590,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 est un nombre de Fibonacci — il est la somme des deux nombres de Fibonacci précédents, 13 et 21." },
-        { fact: "Dans un carré magique de 4×4, chaque ligne, colonne et diagonale totalise 34 — la plus petite constante magique possible pour une grille 4×4." },
+        { fact: "Dans un carré magique 4×4 formé des nombres de 1 à 16, la somme de chaque ligne, colonne et diagonale est 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, le produit de deux tables plus petites que les élèves connaissent déjà." },
       ],
       36: [
-        { fact: "36 est à la fois un carré parfait (6×6) et un nombre triangulaire (1+2+...+8) — une combinaison que très peu de nombres partagent." },
+        { fact: "36 est à la fois un carré parfait (6×6) et un nombre triangulaire (1+2+...+8). De 1 à 100, seuls 1 et 36 sont les deux à la fois." },
       ],
       37: [
         { fact: "37 est un nombre premier — ses seuls diviseurs sont 1 et lui-même." },
@@ -2689,7 +2689,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 moins 1), soit juste un cran en dessous de la puissance de 2 suivante." },
       ],
       64: [
-        { fact: "64 est à la fois un carré parfait (8²) et un cube parfait (4³) — l'un des rares nombres à réunir ces deux propriétés." },
+        { fact: "64 est à la fois un carré parfait (8²) et un cube parfait (4³). De 1 à 100, seuls 1 et 64 sont les deux à la fois." },
       ],
       65: [
         { fact: "65 = 5 × 13, le produit de deux tables plus petites." },

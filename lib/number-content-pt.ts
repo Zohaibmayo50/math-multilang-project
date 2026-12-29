@@ -293,14 +293,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "A Área 51", detail: "A Área 51 é uma famosa instalação da Força Aérea dos EUA em Nevada, mantida em sigilo por muito tempo e bastante referenciada na cultura pop." },
       ],
       52: [
-        { context: "Semanas em um ano", detail: "Um ano padrão tem 52 semanas." },
+        { context: "Semanas em um ano", detail: "Um ano tem 52 semanas e 1 dia, ou 52 semanas e 2 dias se for bissexto." },
         { context: "Cartas em um baralho", detail: "Um baralho padrão tem 52 cartas, sem contar os coringas." },
       ],
       54: [
         { context: "Quadrados em um cubo mágico", detail: "O clássico cubo mágico 3×3 tem 9 quadrados coloridos por face, somando 54 quadrados no total em suas 6 faces." },
       ],
       55: [
-        { context: "O antigo limite de velocidade nos EUA", detail: "Entre 1974 e 1995, 55 milhas por hora foi o limite máximo de velocidade nas rodovias dos EUA por lei federal." },
+        { context: "O antigo limite de velocidade nos EUA", detail: "O limite nacional de 55 milhas por hora nas rodovias dos EUA começou em 1974. A partir de 1987, os estados podiam permitir 65 milhas por hora em rodovias interestaduais rurais. O limite nacional terminou em 1995." },
       ],
       57: [
         { context: "O slogan '57 Variedades' da Heinz", detail: "A empresa H.J. Heinz usa o slogan '57 Variedades' desde 1896, muito depois de já vender mais de 57 produtos." },
@@ -332,7 +332,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 horas", detail: "72 horas equivalem exatamente a três dias completos." },
       ],
       75: [
-        { context: "As bodas de diamante", detail: "Em algumas tradições comemorativas, o 75º aniversário é chamado de 'bodas de diamante', embora o termo seja mais associado aos 60 anos, como no Jubileu de Diamante da rainha Elizabeth II em 2012." },
+        { context: "75 por cento", detail: "75% são três quartos de um total. Por exemplo, 75% de 200 são 150." },
       ],
       76: [
         { context: "'76 Trombones'", detail: "'Seventy-Six Trombones' é a famosa canção de banda marcial do musical de 1957 The Music Man." },
@@ -520,13 +520,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 é um número de Fibonacci — é a soma dos dois números de Fibonacci anteriores, 13 e 21." },
-        { fact: "Em um quadrado mágico 4×4, cada linha, coluna e diagonal soma 34 — a menor constante mágica possível para uma grade 4×4." },
+        { fact: "Em um quadrado mágico 4×4 feito com os números de 1 a 16, cada linha, coluna e diagonal soma 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, o produto de duas tabuadas menores que os alunos já conhecem." },
       ],
       36: [
-        { fact: "36 é ao mesmo tempo um quadrado perfeito (6×6) e um número triangular (1+2+...+8) — combinação que pouquíssimos números compartilham." },
+        { fact: "36 é ao mesmo tempo um quadrado perfeito (6×6) e um número triangular (1+2+...+8). De 1 a 100, só o 1 e o 36 são as duas coisas." },
       ],
       37: [
         { fact: "O 37 é um número primo — seus únicos divisores são 1 e ele mesmo." },
@@ -619,7 +619,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 menos 1), ficando exatamente um número abaixo da próxima potência de 2." },
       ],
       64: [
-        { fact: "64 é ao mesmo tempo um quadrado perfeito (8²) e um cubo perfeito (4³) — uma das poucas cifras com ambas as propriedades." },
+        { fact: "64 é ao mesmo tempo um quadrado perfeito (8²) e um cubo perfeito (4³). De 1 a 100, só o 1 e o 64 são as duas coisas." },
       ],
       65: [
         { fact: "65 = 5 × 13, o produto de duas tabuadas menores." },

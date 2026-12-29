@@ -285,14 +285,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Strefa 51", detail: "Strefa 51 to słynna, przez długi czas tajna baza amerykańskich sił powietrznych w Newadzie, często przywoływana w kulturze popularnej." },
       ],
       52: [
-        { context: "Tygodnie w roku", detail: "Standardowy rok ma 52 tygodnie." },
+        { context: "Tygodnie w roku", detail: "Rok ma 52 tygodnie i 1 dzień, a rok przestępny 52 tygodnie i 2 dni." },
         { context: "Karty w talii", detail: "Standardowa talia kart ma 52 karty, nie licząc jokerów." },
       ],
       54: [
         { context: "Kwadraty na kostce Rubika", detail: "Klasyczna kostka Rubika 3×3 ma 9 kolorowych kwadratów na każdej ściance, co przy 6 ściankach daje łącznie 54 kwadraty." },
       ],
       55: [
-        { context: "Dawny amerykański limit prędkości", detail: "Od 1974 do 1995 roku 55 mil na godzinę było maksymalnym limitem prędkości na amerykańskich autostradach na mocy prawa federalnego." },
+        { context: "Dawny amerykański limit prędkości", detail: "Ogólnokrajowe ograniczenie do 55 mil na godzinę na amerykańskich autostradach wprowadzono w 1974 roku. Od 1987 roku stany mogły zezwalać na 65 mil na godzinę na autostradach międzystanowych poza miastami. Ogólnokrajowe ograniczenie zniesiono w 1995 roku." },
       ],
       57: [
         { context: "Slogan Heinza '57 odmian'", detail: "Firma H.J. Heinz używa sloganu '57 odmian' od 1896 roku, mimo że dawno sprzedaje więcej niż 57 produktów." },
@@ -324,7 +324,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 godziny", detail: "72 godziny to dokładnie trzy pełne doby." },
       ],
       75: [
-        { context: "Diamentowe wesele", detail: "W niektórych tradycjach 75. rocznicę nazywa się 'diamentowym weselem', choć termin ten częściej kojarzy się z 60. rocznicą, jak Diamentowy Jubileusz królowej Elżbiety II w 2012 roku." },
+        { context: "75 procent", detail: "75% to trzy czwarte całości. Na przykład 75% z 200 to 150." },
       ],
       76: [
         { context: "'76 puzonów'", detail: "'Seventy-Six Trombones' to słynna piosenka orkiestry dętej z musicalu The Music Man z 1957 roku." },
@@ -512,13 +512,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 to liczba Fibonacciego — jest sumą dwóch poprzednich liczb Fibonacciego, 13 i 21." },
-        { fact: "W magicznym kwadracie 4×4 każdy wiersz, kolumna i przekątna sumują się do 34 — to najmniejsza możliwa stała magiczna dla siatki 4×4." },
+        { fact: "W kwadracie magicznym 4×4 z liczb od 1 do 16 suma każdego wiersza, kolumny i przekątnej wynosi 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, iloczyn dwóch mniejszych tabliczek, które uczniowie już znają." },
       ],
       36: [
-        { fact: "36 to jednocześnie liczba kwadratowa (6×6) i liczba trójkątna (1+2+...+8) — kombinacja, którą dzieli bardzo niewiele liczb." },
+        { fact: "36 to jednocześnie liczba kwadratowa (6×6) i liczba trójkątna (1+2+...+8). Od 1 do 100 obie własności mają tylko liczby 1 i 36." },
       ],
       37: [
         { fact: "37 jest liczbą pierwszą — jej jedynymi dzielnikami są 1 i ona sama." },
@@ -611,7 +611,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 minus 1), czyli dokładnie jedno mniej niż kolejna potęga 2." },
       ],
       64: [
-        { fact: "64 to jednocześnie liczba kwadratowa (8²) i liczba sześcienna (4³) — jedna z niewielu liczb łączących obie te własności." },
+        { fact: "64 to jednocześnie liczba kwadratowa (8²) i liczba sześcienna (4³). Od 1 do 100 obie własności mają tylko liczby 1 i 64." },
       ],
       65: [
         { fact: "65 = 5 × 13, iloczyn dwóch mniejszych tabliczek." },

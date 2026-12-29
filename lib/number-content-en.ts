@@ -1838,14 +1838,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Area 51", detail: "Area 51 is a famous, long-classified U.S. Air Force facility in Nevada, widely referenced in popular culture." },
       ],
       52: [
-        { context: "Weeks in a year", detail: "A standard year has 52 weeks." },
+        { context: "Weeks in a year", detail: "A year has 52 weeks and 1 day, or 52 weeks and 2 days in a leap year." },
         { context: "Cards in a deck", detail: "A standard playing card deck has 52 cards, not counting jokers." },
       ],
       54: [
         { context: "Squares on a Rubik's Cube", detail: "A classic 3×3 Rubik's Cube has 9 colored squares per face across 6 faces, for 54 squares total." },
       ],
       55: [
-        { context: "The former U.S. national speed limit", detail: "From 1974 to 1995, 55 miles per hour was the maximum speed limit on U.S. highways under federal law." },
+        { context: "The former U.S. national speed limit", detail: "The national 55 mph limit on U.S. highways began in 1974. From 1987, states could allow 65 mph on rural interstates, and the national limit ended in 1995." },
       ],
       57: [
         { context: "Heinz '57 Varieties'", detail: "The H.J. Heinz Company has used '57 Varieties' as a marketing slogan since 1896, long after actually selling more than 57 products." },
@@ -1921,7 +1921,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
 
 const funFacts: { [key: number]: FunFactItem[] } = {
       1: [
-        { fact: "1 is the only number that is neither prime nor composite — by definition, a prime number must have exactly two distinct positive divisors, and 1 has only one (itself)." },
+        { fact: "1 is the only positive whole number that is neither prime nor composite — by definition, a prime number must have exactly two distinct positive divisors, and 1 has only one (itself)." },
         { fact: "Multiplying anything by 1 is called the identity property of multiplication, one of the first formal rules students learn in arithmetic." },
         { fact: "In Roman numerals, 1 is written as a single stroke: I — the simplest symbol in the entire numeral system." },
       ],
@@ -2068,13 +2068,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 is a Fibonacci number — it equals the sum of the two Fibonacci numbers before it, 13 and 21." },
-        { fact: "In a 4×4 magic square, every row, column, and diagonal adds up to 34 — the smallest possible magic constant for a 4×4 grid." },
+        { fact: "In a 4×4 magic square made from the numbers 1 to 16, every row, column, and diagonal adds up to 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, the product of two of the smaller times tables students learn earlier." },
       ],
       36: [
-        { fact: "36 is both a perfect square (6×6) and a triangular number (1+2+...+8), a combination only a handful of numbers share." },
+        { fact: "36 is both a perfect square (6×6) and a triangular number (1+2+...+8). From 1 to 100, only 1 and 36 are both." },
       ],
       37: [
         { fact: "37 is a prime number — its only factors are 1 and itself." },
@@ -2167,7 +2167,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 minus 1), sitting exactly one below the power of 2 that follows it." },
       ],
       64: [
-        { fact: "64 is both a perfect square (8²) and a perfect cube (4³) — one of the few numbers with both properties." },
+        { fact: "64 is both a perfect square (8²) and a perfect cube (4³). From 1 to 100, only 1 and 64 are both." },
       ],
       65: [
         { fact: "65 = 5 × 13, the product of two smaller times tables." },

@@ -2144,14 +2144,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Area 51", detail: "Area 51 ist eine berühmte, lange geheime US-Luftwaffenbasis in Nevada, die in der Popkultur häufig referenziert wird." },
       ],
       52: [
-        { context: "Wochen im Jahr", detail: "Ein normales Jahr hat 52 Wochen." },
+        { context: "Wochen im Jahr", detail: "Ein Jahr hat 52 Wochen und 1 Tag, ein Schaltjahr 52 Wochen und 2 Tage." },
         { context: "Karten in einem Kartenspiel", detail: "Ein normales Kartenspiel hat 52 Karten, ohne die Joker." },
       ],
       54: [
         { context: "Felder auf einem Rubik's Cube", detail: "Der klassische 3×3-Zauberwürfel hat 9 farbige Felder pro Seite — bei 6 Seiten macht das insgesamt 54 Felder." },
       ],
       55: [
-        { context: "Das frühere US-Tempolimit", detail: "Von 1974 bis 1995 galt in den USA per Bundesgesetz ein Höchsttempo von 55 Meilen pro Stunde auf Highways." },
+        { context: "Das frühere US-Tempolimit", detail: "Das landesweite Tempolimit von 55 Meilen pro Stunde auf US-Highways begann 1974. Ab 1987 durften Bundesstaaten auf ländlichen Interstates 65 Meilen pro Stunde erlauben. 1995 endete das landesweite Limit." },
       ],
       57: [
         { context: "Heinz' '57 Varieties'-Slogan", detail: "Die Firma H.J. Heinz nutzt seit 1896 den Slogan '57 Varieties' — obwohl sie längst mehr als 57 Produkte verkauft." },
@@ -2183,7 +2183,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 Stunden", detail: "72 Stunden entsprechen genau drei vollen Tagen." },
       ],
       75: [
-        { context: "Die diamantene Hochzeit", detail: "In manchen Traditionen wird der 75. Hochzeitstag 'diamanten' genannt, wobei dieser Begriff meist eher mit dem 60. Jahrestag assoziiert wird, etwa bei Königin Elisabeths II. Diamantenem Thronjubiläum 2012." },
+        { context: "75 Prozent", detail: "75 % sind drei Viertel eines Ganzen. Zum Beispiel sind 75 % von 200 genau 150." },
       ],
       76: [
         { context: "'76 Posaunen'", detail: "'Seventy-Six Trombones' ist der berühmte Marschkapellen-Song aus dem Musical The Music Man von 1957." },
@@ -2371,13 +2371,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 ist eine Fibonacci-Zahl — sie ist die Summe der beiden vorhergehenden Fibonacci-Zahlen, 13 und 21." },
-        { fact: "In einem magischen 4×4-Quadrat ergibt jede Zeile, Spalte und Diagonale die Summe 34 — die kleinstmögliche magische Konstante für ein 4×4-Raster." },
+        { fact: "In einem magischen 4×4-Quadrat aus den Zahlen 1 bis 16 ergibt jede Zeile, Spalte und Diagonale die Summe 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, das Produkt zweier kleinerer Reihen, die Schüler bereits kennen." },
       ],
       36: [
-        { fact: "36 ist zugleich eine Quadratzahl (6×6) und eine Dreieckszahl (1+2+...+8) — eine Kombination, die nur sehr wenige Zahlen teilen." },
+        { fact: "36 ist zugleich eine Quadratzahl (6×6) und eine Dreieckszahl (1+2+...+8). Von 1 bis 100 trifft beides nur auf 1 und 36 zu." },
       ],
       37: [
         { fact: "37 ist eine Primzahl — ihre einzigen Teiler sind 1 und sie selbst." },
@@ -2470,7 +2470,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 minus 1), liegt also genau eine Einheit unter der nächsten Zweierpotenz." },
       ],
       64: [
-        { fact: "64 ist zugleich eine Quadratzahl (8²) und eine Kubikzahl (4³) — eine der wenigen Zahlen mit beiden Eigenschaften." },
+        { fact: "64 ist zugleich eine Quadratzahl (8²) und eine Kubikzahl (4³). Von 1 bis 100 trifft beides nur auf 1 und 64 zu." },
       ],
       65: [
         { fact: "65 = 5 × 13, das Produkt zweier kleinerer Reihen." },
