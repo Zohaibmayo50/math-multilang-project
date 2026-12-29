@@ -1713,7 +1713,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Angka yang terasa paling 'acak'", detail: "Dalam survei informal, ketika orang diminta memilih angka 'acak' dalam rentang kecil, 17 lebih sering dipilih daripada yang diperkirakan secara kebetulan — keunikan psikologi manusia, bukan keacakan sesungguhnya." },
       ],
       18: [
-        { context: "Usia dewasa di Indonesia", detail: "18 tahun adalah usia dewasa secara hukum di Indonesia." },
+        { context: "Usia dewasa di Indonesia", detail: "Batas usia dewasa di Indonesia bergantung pada undang-undangnya: 18 tahun dalam UU Perlindungan Anak, 21 tahun dalam KUHPerdata." },
       ],
       19: [
         { context: "Akhir masa remaja", detail: "Dalam bahasa Inggris, tahun-tahun 'teen' berlangsung dari 13 hingga 19 — 19 adalah yang terakhir sebelum usia 20." },
@@ -1800,14 +1800,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Area 51", detail: "Area 51 adalah fasilitas militer Angkatan Udara AS di Nevada yang lama dirahasiakan dan sering muncul dalam budaya populer." },
       ],
       52: [
-        { context: "Minggu dalam setahun", detail: "Dalam satu tahun biasa ada 52 minggu." },
+        { context: "Minggu dalam setahun", detail: "Satu tahun terdiri dari 52 minggu dan 1 hari, atau 52 minggu dan 2 hari pada tahun kabisat." },
         { context: "Kartu dalam satu set", detail: "Satu set kartu remi standar berisi 52 kartu." },
       ],
       54: [
         { context: "Kotak kubus Rubik", detail: "Kubus Rubik 3×3 klasik memiliki 54 kotak kecil berwarna — 9 pada setiap 6 sisinya." },
       ],
       55: [
-        { context: "Batas kecepatan nasional AS terdahulu", detail: "Dari tahun 1974 hingga 1995, 55 mil per jam adalah batas kecepatan maksimum di jalan raya Amerika Serikat menurut hukum federal." },
+        { context: "Batas kecepatan nasional AS terdahulu", detail: "Batas kecepatan nasional 55 mil per jam di jalan raya Amerika Serikat dimulai pada tahun 1974. Sejak 1987, negara bagian boleh mengizinkan 65 mil per jam di jalan raya antarnegara bagian di daerah pedesaan. Batas nasional itu berakhir pada tahun 1995." },
       ],
       57: [
         { context: "Heinz '57 Varieties'", detail: "Perusahaan H.J. Heinz telah menggunakan slogan '57 Varieties' sejak tahun 1896, jauh setelah mereka sebenarnya menjual lebih dari 57 produk." },
@@ -1857,7 +1857,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Durasi pertandingan sepak bola", detail: "Pertandingan sepak bola standar berlangsung 90 menit (dua babak masing-masing 45 menit)." },
       ],
       92: [
-        { context: "Unsur kimia alami", detail: "Di alam terdapat 92 unsur kimia, dari hidrogen sampai uranium." },
+        { context: "Unsur kimia alami", detail: "Uranium memiliki nomor atom 92. Unsur yang lebih berat, neptunium dan plutonium, juga ada di alam, tetapi hanya dalam jumlah sangat kecil." },
       ],
       95: [
         { context: "Windows 95", detail: "Windows 95 adalah sistem operasi Microsoft yang bersejarah, dirilis tahun 1995, yang membantu mempopulerkan komputer pribadi." },
@@ -1983,7 +1983,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "36 = 6² — kuadrat sempurna, sekaligus 36 = 1+2+3+...+8, bilangan segitiga kedelapan." },
       ],
       37: [
-        { fact: "37×3=111, 37×6=222, 37×9=333 — setiap kelipatan tiga menghasilkan bilangan dengan tiga digit yang sama." },
+        { fact: "37×3=111, 37×6=222, 37×9=333 — tiga digit yang sama. Pola ini berlanjut sampai 37×27=999." },
       ],
       38: [
         { fact: "38 = 2 × 19, sehingga tabel perkaliannya adalah penggandaan langsung dari tabel perkalian 19." },

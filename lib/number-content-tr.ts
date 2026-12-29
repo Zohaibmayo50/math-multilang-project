@@ -2019,14 +2019,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Bölge 51 (Area 51)", detail: "Bölge 51, Nevada'da bulunan ve uzun süre gizli tutulan ünlü bir ABD Hava Kuvvetleri tesisidir, popüler kültürde sıkça referans gösterilir." },
       ],
       52: [
-        { context: "Yılda kaç hafta olduğu", detail: "Standart bir yıl 52 haftadan oluşur." },
+        { context: "Yılda kaç hafta olduğu", detail: "Bir yıl 52 hafta ve 1 gündür; artık yıl ise 52 hafta ve 2 gündür." },
         { context: "Bir iskambil destesindeki kart sayısı", detail: "Standart bir iskambil destesinde, jokerler hariç 52 kart bulunur." },
       ],
       54: [
         { context: "Bir Rubik Küpündeki kare sayısı", detail: "Klasik 3×3'lük Rubik Küpü'nün her yüzünde 9 renkli kare bulunur, 6 yüzde toplamda tam 54 kare eder." },
       ],
       55: [
-        { context: "Eski ABD hız sınırı", detail: "1974'ten 1995'e kadar, federal yasa gereği ABD otoyollarındaki azami hız sınırı saatte 55 mildi." },
+        { context: "Eski ABD hız sınırı", detail: "ABD otoyollarında saatte 55 millik ulusal hız sınırı 1974'te başladı. 1987'den itibaren eyaletler kırsal eyaletlerarası otoyollarda saatte 65 mile izin verebildi. Ulusal sınır 1995'te sona erdi." },
       ],
       57: [
         { context: "Heinz'in '57 Çeşit' sloganı", detail: "H.J. Heinz şirketi 1896'dan bu yana '57 Çeşit' sloganını kullanır — şirket çoktan 57'den fazla ürün satmasına rağmen." },
@@ -2060,7 +2060,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Golfte par", detail: "Birçok golf sahası, standart 18 delikli bir tur için 72 par kullanır." },
       ],
       75: [
-        { context: "75. yıldönümü", detail: "Bazı kutlama geleneklerinde 75. yıldönümü 'elmas' yıldönümü olarak anılır, ancak bu terim en çok Kraliçe II. Elizabeth'in 2012'deki Elmas Jübilesi gibi 60. yıl kutlamalarıyla ilişkilendirilir." },
+        { context: "Yüzde 75", detail: "%75, bir bütünün dörtte üçüdür. Örneğin 200'ün %75'i 150'dir." },
       ],
       76: [
         { context: "'76 Trombon'", detail: "'Seventy-Six Trombones', 1957 müzikali The Music Man'deki ünlü bando marşı şarkısıdır." },
@@ -2249,13 +2249,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 bir Fibonacci sayısıdır — kendinden önceki iki Fibonacci sayısının toplamına eşittir: 13 ve 21." },
-        { fact: "4×4'lük bir sihirli karede her satır, sütun ve köşegen toplamı 34 eder — bu, 4×4'lük bir ızgara için mümkün olan en küçük sihirli sabittir." },
+        { fact: "1'den 16'ya kadar olan sayılarla kurulan 4×4'lük bir sihirli karede her satır, sütun ve köşegenin toplamı 34'tür." },
       ],
       35: [
         { fact: "35 = 5 × 7 olduğundan, öğrencilerin daha önce öğrendiği iki küçük çarpım tablosunun çarpımıdır." },
       ],
       36: [
-        { fact: "36 hem tam kare (6×6) hem de üçgensel sayıdır (1+2+...+8) — bu kombinasyona sahip sayılar oldukça azdır." },
+        { fact: "36 hem tam kare (6×6) hem de üçgensel sayıdır (1+2+...+8). 1'den 100'e kadar yalnızca 1 ve 36 her iki özelliğe de sahiptir." },
       ],
       37: [
         { fact: "37 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
@@ -2348,7 +2348,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 eksi 1) olduğundan, kendisinden hemen sonra gelen ikinin kuvvetinin tam bir altında yer alır." },
       ],
       64: [
-        { fact: "64 hem tam kare (8²) hem de tam küptür (4³) — hem de bu iki özelliğe birden sahip az sayıdaki sayıdan biridir." },
+        { fact: "64 hem tam kare (8²) hem de tam küptür (4³). 1'den 100'e kadar yalnızca 1 ve 64 her iki özelliğe de sahiptir." },
       ],
       65: [
         { fact: "65 = 5 × 13 olduğundan, iki küçük çarpım tablosunun çarpımıdır." },

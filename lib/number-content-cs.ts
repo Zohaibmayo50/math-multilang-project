@@ -570,14 +570,14 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Oblast 51", detail: "Oblast 51 je slavná, dlouho tajná základna amerického letectva v Nevadě, na kterou se často odkazuje v popkultuře." },
       ],
       52: [
-        { context: "Týdny v roce", detail: "Standardní rok má 52 týdnů." },
+        { context: "Týdny v roce", detail: "Rok má 52 týdnů a 1 den, přestupný rok 52 týdnů a 2 dny." },
         { context: "Karty v balíčku", detail: "Standardní balíček karet má 52 karet, bez žolíků." },
       ],
       54: [
         { context: "Čtverečky na Rubikově kostce", detail: "Klasická Rubikova kostka 3×3 má 9 barevných čtverečků na každé straně, což při 6 stranách dává celkem 54 čtverečků." },
       ],
       55: [
-        { context: "Bývalý americký rychlostní limit", detail: "Od roku 1974 do roku 1995 platil na amerických dálnicích federálním zákonem stanovený maximální limit 55 mil za hodinu." },
+        { context: "Bývalý americký rychlostní limit", detail: "Celostátní limit 55 mil za hodinu na amerických dálnicích začal platit v roce 1974. Od roku 1987 mohly státy povolit 65 mil za hodinu na mezistátních dálnicích mimo města. Celostátní limit skončil v roce 1995." },
       ],
       57: [
         { context: "Heinzův slogan '57 druhů'", detail: "Firma H.J. Heinz používá slogan '57 druhů' od roku 1896, dávno poté, co prodává více než 57 produktů." },
@@ -609,7 +609,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "72 hodin", detail: "72 hodin odpovídá přesně třem celým dnům." },
       ],
       75: [
-        { context: "Diamantová svatba", detail: "V některých tradicích se 75. výročí nazývá 'diamantová svatba', ačkoli tento termín se častěji spojuje s 60. výročím, jako u diamantového jubilea královny Alžběty II. v roce 2012." },
+        { context: "75 procent", detail: "75 % jsou tři čtvrtiny celku. Například 75 % z 200 je 150." },
       ],
       76: [
         { context: "'76 pozounů'", detail: "'Seventy-Six Trombones' je slavná píseň dechové kapely z muzikálu The Music Man z roku 1957." },
@@ -797,13 +797,13 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       34: [
         { fact: "34 je Fibonacciho číslo — je součtem dvou předchozích Fibonacciho čísel, 13 a 21." },
-        { fact: "V magickém čtverci 4×4 se každý řádek, sloupec a úhlopříčka sečtou na 34 — nejmenší možnou magickou konstantu pro mřížku 4×4." },
+        { fact: "V magickém čtverci 4×4 z čísel 1 až 16 je součet každého řádku, sloupce i úhlopříčky 34." },
       ],
       35: [
         { fact: "35 = 5 × 7, součin dvou menších násobilek, které studenti už znají." },
       ],
       36: [
-        { fact: "36 je zároveň druhá mocnina (6×6) i trojúhelníkové číslo (1+2+...+8) — kombinaci, kterou sdílí jen velmi málo čísel." },
+        { fact: "36 je zároveň druhá mocnina (6×6) i trojúhelníkové číslo (1+2+...+8). Od 1 do 100 to platí jen pro čísla 1 a 36." },
       ],
       37: [
         { fact: "37 je prvočíslo — jeho jedinými děliteli jsou 1 a ono samo." },
@@ -896,7 +896,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "63 = 2⁶ − 1 (64 minus 1), leží tedy přesně o jednu jednotku pod následující mocninou dvou." },
       ],
       64: [
-        { fact: "64 je zároveň druhá mocnina (8²) i třetí mocnina (4³) — jedno z mála čísel s oběma těmito vlastnostmi." },
+        { fact: "64 je zároveň druhá mocnina (8²) i třetí mocnina (4³). Od 1 do 100 to platí jen pro čísla 1 a 64." },
       ],
       65: [
         { fact: "65 = 5 × 13, součin dvou menších násobilek." },
