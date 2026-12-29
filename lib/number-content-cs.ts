@@ -23,6 +23,26 @@ const meanings: { [key: number]: string } = {
       18: "Násobení 18 obsahuje mnoho vztahů. Protože 18 = 2 × 9 = 3 × 6, můžete se tuto řadu naučit několika způsoby. Zdvojnásobení 9 řady nebo ztrojnásobení 6 řady dává 18 řadu. 18 je důležité jako věk plnoletosti v mnoha zemích.",
       19: "Násobení 19 nelze odvodit z jiných řad, protože 19 je prvočíslo. Je však velmi praktické myslet na 19 jako 20-1: vynásobte číslo 20 a odečtěte samotné číslo. Tato strategie velmi usnadňuje mentální počítání 19 řady.",
       20: "Násobení 20 je přirozené rozšíření 10 řady. Když násobíte jakékoli číslo 20, můžete je vynásobit 10 a zdvojnásobit výsledek. Nebo jednoduše připojte nulu na konec a zdvojnásobte. 20 řada se neustále používá v peněžních výpočtech (20 eur) a měřeních (20 metrů, 20 kilogramů).",
+      21: "Číslo 21 je 20 + 1. Vynásobte tedy číslem 20 a jednou přičtěte činitele. Příklad 21 × 6 je 120 + 6 = 126.",
+      29: "Výsledek násobení číslem 29 je vždy těsně pod násobkem 30: 29 × 4 = 116 je o 4 méně než 120.",
+      35: "Dvě skupiny po 35 dají 70, a proto lze násobilku 35 počítat po dvojicích.",
+      38: "Číslo 38 je dvakrát 19, a proto je každý výsledek dvojnásobkem výsledku z násobilky 19: 19 × 3 = 57 a 38 × 3 = 114.",
+      42: "Číslo 42 je dvakrát 21, a proto je 42 × 4 dvojnásobek 21 × 4: 84 + 84 = 168.",
+      43: "Příklad 43 × 7 = 301 je snadný opěrný bod, protože je jen o 1 větší než 300.",
+      45: "Dvě skupiny po 45 dají 90, a proto je 45 × 6 totéž jako 90 × 3 = 270.",
+      46: "Číslo 46 je o 1 větší než 45, a proto je 46 × 8 o 8 větší než 45 × 8: 360 + 8 = 368.",
+      47: "Příklad 47 × 3 = 141 pomáhá i u větších činitelů, protože 47 × 6 je dvakrát 141 a 47 × 9 je třikrát 141.",
+      52: "Dvě skupiny po 52 dají 104, a proto platí 52 × 4 = 208 a 52 × 6 = 312.",
+      58: "Číslo 58 je dvakrát 29, a proto je 58 × 4 dvojnásobek 29 × 4: 116 + 116 = 232.",
+      66: "Tři skupiny po 66 dají 198, tedy skoro 200.",
+      70: "Číslo 70 je 7 desítek. Příklad 70 × 8 je 56 desítek, tedy 560.",
+      74: "Tři skupiny po 74 dají 222, a to je dobrý začátek pro další výsledky.",
+      76: "Číslo 76 je o 1 větší než 75. Protože 75 × 4 = 300, platí 76 × 4 = 304.",
+      79: "Výsledek násobení číslem 79 je vždy těsně pod násobkem 80: 79 × 5 = 395 je o 5 méně než 400.",
+      81: "Číslo 81 je 80 + 1. Vynásobte tedy číslem 80 a jednou přičtěte činitele. Příklad 81 × 7 je 560 + 7 = 567.",
+      86: "Číslo 86 je dvakrát 43, a proto se výsledky násobilky 86 objevují i v násobilce 43: 86 × 4 = 43 × 8 = 344.",
+      89: "Výsledek násobení číslem 89 je vždy těsně pod násobkem 90: 89 × 3 = 267 je o 3 méně než 270.",
+      98: "Výsledek násobení číslem 98 je vždy těsně pod celými stovkami: 98 × 6 = 588 je o 12 méně než 600.",
       // Continues for numbers 21-100...
       // Note: Adding all meanings would exceed response length, but pattern is established
     }
@@ -31,6 +51,16 @@ const importance: { [key: number]: string } = {
       1: "Násobilka 1 je základem všech násobících operací. Učí studenty, že čísla mají identitu: při násobení 1 zůstávají beze změny. Tento koncept je zásadní pro pochopení pozdějších algebraických vlastností. Ačkoli se zdá jednoduché, učení této tabulky vytváří důvěru a stanovuje vzor, že násobení je uspořádané a předvídatelné.",
       2: "Násobilka 2 je obvykle první skutečná násobilková tabulka, kterou se studenti učí, a to z dobrého důvodu. Zdvojnásobování je přirozený koncept, se kterým se děti setkávají každý den. Učení této tabulky činí mentální počítání mnohem rychlejším a připravuje studenty na sudá čísla, zlomky (poloviny) a základní dělení. Mnoho studentů ji považuje za nejjednodušší tabulku, což vytváří důvěru pro obtížnější tabulky.",
       3: "Násobilka 3 překlenuje mezeru mezi jednoduchými a náročnými tabulkami. Vyžaduje, aby studenti šli nad rámec jednoduchého zdvojnásobování a rozpoznali nové vzory. Tato tabulka se neustále objevuje v reálných kontextech, jako je počítání ve skupinách po třech, pochopení trojúhelníkových tvarů a práce s časem (tři periody za den). Studenti, kteří se učí 3 tabulku, ukazují, že zvládli abstraktní počítání.",
+      21: "Tři týdny mají 21 dní. Pomocí násobilky 21 proto převedete třítýdenní období na dny: čtyři taková období mají 21 × 4 = 84 dní.",
+      29: "Násobilka 29 se hodí při počítání cen. Stojí-li jeden kus 29 Kč, pět kusů stojí 29 × 5 = 145 Kč.",
+      35: "Pět týdnů má 35 dní. Pomocí násobilky 35 převedete pětitýdenní období na dny: dvě taková období mají 70 dní a tři mají 105 dní.",
+      42: "Šest týdnů má 42 dní. Pomocí násobilky 42 převedete šestitýdenní období na dny: tři taková období mají 42 × 3 = 126 dní.",
+      45: "Vyučovací hodina trvá 45 minut a poločas fotbalového zápasu také. Pomocí násobilky 45 spočítáte celkový čas: čtyři vyučovací hodiny mají 45 × 4 = 180 minut, tedy 3 hodiny bez přestávek.",
+      52: "Rok má 52 týdnů a jeden den, přestupný rok má o den více. Pomocí násobilky 52 převedete týdenní částky na roční: kdo ušetří každý týden 10 Kč, má za 52 týdnů 520 Kč.",
+      70: "Deset týdnů má 70 dní. Násobilka 70 pomáhá i s minutami: šest úseků po 70 minutách je 420 minut, tedy 7 hodin.",
+      79: "Násobilka 79 se hodí při počítání cen. Stojí-li jeden kus 79 Kč, tři kusy stojí 79 × 3 = 237 Kč.",
+      81: "Klasické sudoku má 9 řádků po 9 políčkách, tedy 81 políček. Pět takových sudoku má dohromady 81 × 5 = 405 políček.",
+      89: "Násobilka 89 se hodí při počítání cen. Stojí-li jeden kus 89 Kč, čtyři kusy stojí 89 × 4 = 356 Kč.",
       // Additional importance entries for other numbers...
       // Pattern established for translation
     }
@@ -51,6 +81,86 @@ const patterns: { [key: number]: PatternItem[] } = {
         { title: "Počítání Po Třech", description: "Každá odpověď se zvyšuje o 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30." },
         { title: "Střídání Liché-Sudé", description: "Výsledky střídají: liché (3), sudé (6), liché (9), sudé (12), což vytváří předvídatelný rytmus." },
       ],
+      21: [
+        { title: "Poslední číslice prozradí činitele", description: "Od 21 × 1 do 21 × 9 končí výsledek číslicí, kterou násobíte: 21 × 4 = 84, 21 × 7 = 147, 21 × 9 = 189." },
+        { title: "Před poslední číslicí je násobilka 2", description: "U výsledku 147 stojí před sedmičkou číslo 14, tedy 2 × 7. U výsledku 168 stojí před osmičkou číslo 16, tedy 2 × 8." },
+      ],
+      29: [
+        { title: "Desítky rostou o 3, jednotky klesají o 1", description: "Výsledky 29, 58, 87, 116 a 145 mají 2, 5, 8, 11 a 14 desítek. Jednotky jsou 9, 8, 7, 6 a 5." },
+        { title: "Poslední číslice a činitel dají dohromady 10", description: "Příklad 29 × 3 = 87 končí číslicí 7 a 7 + 3 = 10. Příklad 29 × 8 = 232 končí číslicí 2 a 2 + 8 = 10. Platí to od 29 × 1 do 29 × 9." },
+      ],
+      35: [
+        { title: "Sudý činitel vede k násobilce 70", description: "Příklad 35 × 6 je totéž jako 70 × 3 = 210. Příklad 35 × 8 je totéž jako 70 × 4 = 280." },
+        { title: "Poslední číslice prozradí, zda je činitel sudý", description: "Po násobení sudým číslem končí výsledek číslicí 0. Po násobení lichým číslem končí číslicí 5: 35 × 4 = 140, 35 × 7 = 245." },
+      ],
+      38: [
+        { title: "Desítky rostou o 4, jednotky klesají o 2", description: "Výsledky 38, 76, 114, 152 a 190 mají 3, 7, 11, 15 a 19 desítek. Jednotky jsou 8, 6, 4, 2 a 0." },
+        { title: "Druhých pět výsledků získáte přičtením 190", description: "Protože 38 × 5 = 190, platí 38 × 6 = 190 + 38 = 228 a 38 × 8 = 190 + 114 = 304." },
+      ],
+      42: [
+        { title: "Desítky jsou dvojnásobek jednotek", description: "U prvních čtyř výsledků je počet desítek dvakrát větší než počet jednotek: 42, 84, 126 a 168 mají 4, 8, 12 a 16 desítek." },
+        { title: "Druhých pět výsledků získáte přičtením 210", description: "Protože 42 × 5 = 210, platí 42 × 6 = 210 + 42 = 252 a 42 × 9 = 210 + 168 = 378." },
+      ],
+      43: [
+        { title: "Výsledek těsně nad 300", description: "Výsledek 43 × 7 = 301 leží těsně nad 300. Proto 43 × 8 = 301 + 43 = 344 a 43 × 6 = 301 − 43 = 258." },
+        { title: "Součet dvou výsledků dá 430", description: "Když mají dva činitelé součet 10, dají jejich výsledky dohromady 43 × 10: 43 × 3 + 43 × 7 = 129 + 301 = 430." },
+      ],
+      45: [
+        { title: "Sudý činitel vede k násobilce 90", description: "Výsledky 45 × 2, 45 × 4, 45 × 6 a 45 × 8 jsou 90, 180, 270 a 360." },
+        { title: "Osm úhlů po 45° tvoří plný úhel", description: "Příklad 45 × 8 = 360 odpovídá plnému úhlu 360°. Příklad 45 × 4 = 180 odpovídá přímému úhlu." },
+      ],
+      46: [
+        { title: "Násobilka 45 plus činitel", description: "Příklad 45 × 6 = 270 a 46 × 6 = 276. Příklad 45 × 9 = 405 a 46 × 9 = 414." },
+        { title: "Dvojnásobek násobilky 23", description: "Příklad 23 × 4 = 92 a 46 × 4 = 184. Příklad 23 × 7 = 161 a 46 × 7 = 322." },
+      ],
+      47: [
+        { title: "Desítky rostou o 5, jednotky klesají o 3", description: "Výsledky 47, 94 a 141 mají 4, 9 a 14 desítek. Jednotky jsou 7, 4 a 1." },
+        { title: "Násobky čísla 141", description: "Příklady 47 × 3 = 141, 47 × 6 = 282 a 47 × 9 = 423 tvoří řadu s rozdílem 141." },
+      ],
+      52: [
+        { title: "Stovky a jejich čtyřnásobek", description: "Výsledky 104, 208, 312 a 416 mají 1, 2, 3 a 4 stovky. Zbytek je 4, 8, 12 a 16." },
+        { title: "Sedm dní po 52 týdnů", description: "V 52 týdnech je 52 × 7 = 364 dní. Běžný rok má 365 dní, tedy o jeden den více." },
+      ],
+      58: [
+        { title: "Desítky rostou o 6, jednotky klesají o 2", description: "Výsledky 58, 116, 174, 232 a 290 mají 5, 11, 17, 23 a 29 desítek. Jednotky jsou 8, 6, 4, 2 a 0." },
+        { title: "Druhých pět výsledků získáte přičtením 290", description: "Protože 58 × 5 = 290, platí 58 × 6 = 290 + 58 = 348 a 58 × 8 = 290 + 174 = 464." },
+      ],
+      66: [
+        { title: "Každý třetí výsledek je těsně pod celými stovkami", description: "Příklad 66 × 3 = 198 je o 2 méně než 200. Příklad 66 × 6 = 396 je o 4 méně než 400. Příklad 66 × 9 = 594 je o 6 méně než 600." },
+        { title: "Dvojnásobek násobilky 33", description: "Příklad 33 × 4 = 132 a 66 × 4 = 264. Příklad 33 × 8 = 264 a 66 × 8 = 528." },
+      ],
+      70: [
+        { title: "Nulu lze přesunout k druhému činiteli", description: "Příklad 70 × 6 má stejný výsledek jako 60 × 7, protože obojí je 420. Příklad 70 × 9 má stejný výsledek jako 90 × 7, tedy 630." },
+        { title: "Součet dvou výsledků dá 700", description: "Když mají dva činitelé součet 10, dají jejich výsledky dohromady 70 × 10: 70 × 4 + 70 × 6 = 280 + 420 = 700." },
+      ],
+      74: [
+        { title: "Výsledky ze stejných číslic", description: "Příklady 74 × 3 = 222, 74 × 6 = 444 a 74 × 9 = 666 mají vždy tři stejné číslice." },
+        { title: "Proč to vychází", description: "Číslo 74 je dvakrát 37 a 37 × 3 = 111. Proto je 74 × 3 dvakrát 111." },
+      ],
+      76: [
+        { title: "Násobilka 75 plus činitel", description: "Příklad 75 × 2 = 150 a 76 × 2 = 152. Příklad 75 × 8 = 600 a 76 × 8 = 608." },
+        { title: "Čtyřnásobek násobilky 19", description: "Příklad 19 × 3 = 57. Dvojnásobek je 114 a další dvojnásobek je 228, tedy 76 × 3." },
+      ],
+      79: [
+        { title: "Desítky rostou o 8, jednotky klesají o 1", description: "Výsledky 79, 158, 237, 316 a 395 mají 7, 15, 23, 31 a 39 desítek. Jednotky jsou 9, 8, 7, 6 a 5." },
+        { title: "Poslední číslice a činitel dají dohromady 10", description: "Příklad 79 × 4 = 316 končí číslicí 6 a 6 + 4 = 10. Příklad 79 × 7 = 553 končí číslicí 3 a 3 + 7 = 10. Platí to od 79 × 1 do 79 × 9." },
+      ],
+      81: [
+        { title: "Poslední číslice prozradí činitele", description: "Od 81 × 1 do 81 × 9 končí výsledek číslicí, kterou násobíte: 81 × 3 = 243, 81 × 6 = 486, 81 × 8 = 648." },
+        { title: "Před poslední číslicí je násobilka 8", description: "U výsledku 243 stojí před trojkou číslo 24, tedy 8 × 3. U výsledku 648 stojí před osmičkou číslo 64, tedy 8 × 8." },
+      ],
+      86: [
+        { title: "Každý druhý výsledek násobilky 43", description: "Násobilka 43 má výsledky 43, 86, 129, 172, 215 a 258. Výsledky 86, 172 a 258 jsou 86 × 1, 86 × 2 a 86 × 3." },
+        { title: "Druhých pět výsledků získáte přičtením 430", description: "Protože 86 × 5 = 430, platí 86 × 7 = 430 + 172 = 602 a 86 × 9 = 430 + 344 = 774." },
+      ],
+      89: [
+        { title: "Desítky rostou o 9, jednotky klesají o 1", description: "Výsledky 89, 178, 267, 356 a 445 mají 8, 17, 26, 35 a 44 desítek. Jednotky jsou 9, 8, 7, 6 a 5." },
+        { title: "Poslední číslice a činitel dají dohromady 10", description: "Příklad 89 × 2 = 178 končí číslicí 8 a 8 + 2 = 10. Příklad 89 × 6 = 534 končí číslicí 4 a 4 + 6 = 10. Platí to od 89 × 1 do 89 × 9." },
+      ],
+      98: [
+        { title: "První číslice je o 1 menší než činitel", description: "Příklad 98 × 4 = 392 začíná číslicí 3. Příklad 98 × 7 = 686 začíná číslicí 6. Platí to od 98 × 2 do 98 × 10." },
+        { title: "Poslední dvojčíslí klesá o 2", description: "Výsledky 98, 196, 294, 392 a 490 končí na 98, 96, 94, 92 a 90. Výsledky 588, 686, 784, 882 a 980 pokračují 88, 86, 84, 82 a 80." },
+      ],
       // Additional patterns for other numbers follow the same structure...
     }
 
@@ -62,6 +172,86 @@ const mistakes: { [key: number]: MistakeItem[] } = {
       2: [
         { mistake: "Zaměnění 2×6=12 s 2×7=14", solution: "Použijte počítání po dvou: 2, 4, 6, 8, 10, 12, 14. Počítejte opatrně bez přeskakování." },
         { mistake: "Záměny s velkými čísly", solution: "Rozložte: 2×8 je JEN 8+8. Zdvojnásobení je jednoduché sčítání." },
+      ],
+      21: [
+        { mistake: "Napsat 21 × 6 = 162", solution: "Výsledek musí končit číslicí 6. Správně je 21 × 6 = 126." },
+        { mistake: "Vypočítat 21 × 8 jako 160 + 1", solution: "K číslu 160 se přičítá celá osmička, ne jednička: 160 + 8 = 168." },
+      ],
+      29: [
+        { mistake: "Napsat 29 × 7 = 209", solution: "Číslo 209 vznikne, když od 210 odečtete jen 1. Odečíst se musí 7: 210 − 7 = 203." },
+        { mistake: "Napsat 29 × 6 = 186", solution: "Číslo 186 je 180 + 6. Číslo 29 je menší než 30, proto se odečítá: 180 − 6 = 174." },
+      ],
+      35: [
+        { mistake: "Zaměnit 35 × 7 = 245 a 35 × 8 = 280", solution: "Osmička je sudá, a proto výsledek 35 × 8 končí nulou. Výsledek s číslicí 5 na konci patří k sedmičce." },
+        { mistake: "Napsat 35 × 9 = 305", solution: "Od 35 × 10 = 350 odečtěte celých 35: 350 − 35 = 315." },
+      ],
+      38: [
+        { mistake: "Napsat 38 × 8 = 34", solution: "Ve výsledku chybí nula na místě desítek. Číslo 304 má 3 stovky, 0 desítek a 4 jednotky." },
+        { mistake: "Napsat 38 × 7 = 273", solution: "Od 280 se odečítá dvakrát 7, tedy 14, a ne jen 7: 280 − 14 = 266." },
+      ],
+      42: [
+        { mistake: "Napsat 42 × 9 = 387", solution: "Číslo 387 je výsledek 43 × 9. Správně je 42 × 9 = 420 − 42 = 378." },
+        { mistake: "Zaměnit 42 × 6 = 252 a 42 × 7 = 294", solution: "Výsledek 252 je 240 + 12. Výsledek 294 je 280 + 14 a chybí mu jen 6 do 300." },
+      ],
+      43: [
+        { mistake: "Napsat 43 × 9 = 378", solution: "Číslo 378 je výsledek 42 × 9. Správně je 43 × 9 = 430 − 43 = 387." },
+        { mistake: "Napsat 43 × 7 = 281", solution: "K číslu 280 se přičítá 3 × 7 = 21, ne jen 1: 280 + 21 = 301." },
+      ],
+      45: [
+        { mistake: "Zaměnit 45 × 7 = 315 a 45 × 8 = 360", solution: "Osmička je sudá, a proto výsledek 45 × 8 končí nulou. Výsledek 315 patří k liché sedmičce." },
+        { mistake: "Napsat 45 × 9 = 415", solution: "Od 450 se odečítá celých 45: 450 − 45 = 405." },
+      ],
+      46: [
+        { mistake: "Zaměnit 46 × 7 = 322 a 46 × 8 = 368", solution: "Odhad pomůže: 45 × 7 = 315 a 45 × 8 = 360. Výsledek 322 je blízko 315, výsledek 368 je blízko 360." },
+        { mistake: "Napsat 46 × 9 = 404", solution: "Od 460 se odečítá 46. Rozdíl je 460 − 46 = 414." },
+      ],
+      47: [
+        { mistake: "Napsat 47 × 8 = 367", solution: "Číslo 47 je o 3 menší než 50. Od 400 se odečítá 3 × 8 = 24: 400 − 24 = 376." },
+        { mistake: "Zaměnit 47 × 6 = 282 a 47 × 7 = 329", solution: "Porovnejte je s násobky 50. Výsledek 282 je pod 300 a výsledek 329 je pod 350." },
+      ],
+      52: [
+        { mistake: "Napsat 52 × 7 = 365", solution: "Číslo 365 je počet dní v běžném roce. Dvaapadesát celých týdnů má 364 dní." },
+        { mistake: "Napsat 52 × 8 = 461", solution: "Výsledek 52 × 8 je dvakrát 208, tedy 416." },
+      ],
+      58: [
+        { mistake: "Napsat 58 × 7 = 46", solution: "Ve výsledku chybí nula na místě desítek. Číslo 406 má 4 stovky, 0 desítek a 6 jednotek." },
+        { mistake: "Napsat 58 × 9 = 531", solution: "Od 540 se odečítá dvakrát 9, tedy 18: 540 − 18 = 522. Číslo 531 je výsledek 59 × 9." },
+      ],
+      66: [
+        { mistake: "Napsat 66 × 6 = 369", solution: "Výsledek leží těsně pod 400: 360 + 36 = 396." },
+        { mistake: "Zaměnit 66 × 7 = 462 a 66 × 8 = 528", solution: "Vyjděte z 66 × 6 = 396. Po prvním přičtení 66 dostanete 462, po druhém 528." },
+      ],
+      70: [
+        { mistake: "Napsat 70 × 8 = 56", solution: "Číslo 56 je počet desítek. Výsledek je 560." },
+        { mistake: "Napsat 70 × 10 = 7000", solution: "Číslo 70 má jednu nulu a číslo 10 také jednu. Výsledek má za sedmičkou dvě nuly: 700." },
+      ],
+      74: [
+        { mistake: "Zaměnit 74 × 7 = 518 a 74 × 8 = 592", solution: "Vyjděte z 74 × 6 = 444. Po prvním přičtení 74 dostanete 518, po druhém 592." },
+        { mistake: "Napsat 74 × 4 = 286", solution: "Součet 280 + 16 je 296. Výsledek je jen o 4 menší než 300." },
+      ],
+      76: [
+        { mistake: "Napsat 76 × 8 = 68", solution: "Ve výsledku chybí nula na místě desítek. Číslo 608 má 6 stovek, 0 desítek a 8 jednotek." },
+        { mistake: "Zaměnit 76 × 6 = 456 a 76 × 7 = 532", solution: "Porovnejte je s násobky 75: 75 × 6 = 450 a 75 × 7 = 525." },
+      ],
+      79: [
+        { mistake: "Napsat 79 × 6 = 479", solution: "Číslo 479 vznikne, když od 480 odečtete jen 1. Odečíst se musí 6: 480 − 6 = 474." },
+        { mistake: "Napsat 79 × 9 = 720", solution: "Číslo 720 je výsledek 80 × 9. Ještě odečtěte 9: 720 − 9 = 711." },
+      ],
+      81: [
+        { mistake: "Napsat 81 × 7 = 576", solution: "Výsledek musí končit číslicí 7. Správně je 81 × 7 = 567." },
+        { mistake: "Napsat 81 × 5 = 45", solution: "Ve výsledku chybí nula na místě desítek. Příklad 80 × 5 je 400 a 400 + 5 = 405." },
+      ],
+      86: [
+        { mistake: "Napsat 86 × 7 = 620", solution: "Součet 560 + 42 je 602. Číslo má 0 desítek a 2 jednotky." },
+        { mistake: "Zaměnit 86 × 8 = 688 a 86 × 9 = 774", solution: "Příklad 86 × 9 je o 86 menší než 860, tedy 774. Příklad 86 × 8 je o dalších 86 menší, tedy 688." },
+      ],
+      89: [
+        { mistake: "Napsat 89 × 9 = 810", solution: "Číslo 810 je výsledek 90 × 9. Ještě odečtěte 9: 810 − 9 = 801." },
+        { mistake: "Napsat 89 × 6 = 546", solution: "Číslo 546 je 540 + 6. Číslo 89 je menší než 90, proto se odečítá: 540 − 6 = 534." },
+      ],
+      98: [
+        { mistake: "Napsat 98 × 6 = 594", solution: "Číslo 594 je výsledek 99 × 6. Od 600 se odečítá dvakrát 6, tedy 12: 600 − 12 = 588." },
+        { mistake: "Napsat 98 × 3 = 394", solution: "Výsledek musí být menší než 300: 300 − 6 = 294." },
       ],
       // Additional mistakes for other numbers follow the same pattern...
     }
@@ -78,6 +268,86 @@ const strategies: { [key: number]: string[] } = {
         "Používejte své prsty: držte prsty v párech a počítejte po dvou",
         "Procvičujte zdvojnásobování čísel v hlavě během dne",
         "Řekněte nahlas: '2 krát 5 je 5 plus 5, což je 10'",
+      ],
+      21: [
+        "Napište si násobilku 2 od 2 do 18 a za každý výsledek připište činitele: za 2 napište 1 a máte 21, za 4 napište 2 a máte 42, za 6 napište 3 a máte 63.",
+        "Převádějte třítýdenní období na dny a výsledek ověřte v kalendáři.",
+      ],
+      29: [
+        "Napište pod sebe násobky 30 od 30 do 300. Od prvního odečtěte 1, od druhého 2 a tak pokračujte až k 300 − 10 = 290.",
+        "Po každém výpočtu sečtěte poslední číslici a činitele. Když nevyjde 10, počítejte znovu.",
+      ],
+      35: [
+        "Naučte se nejprve výsledky pro sudé činitele: 70, 140, 210, 280, 350. Výsledky pro liché činitele získáte přičtením 35.",
+        "U každého příkladu nejdřív řekněte, zda výsledek skončí nulou, nebo pětkou. Teprve potom počítejte.",
+      ],
+      38: [
+        "Zapamatujte si prvních pět výsledků: 38, 76, 114, 152, 190. Dalších pět získáte přičtením 190.",
+        "Vypočítejte příklad s číslem 19 a výsledek zdvojnásobte: 19 × 9 = 171, 38 × 9 = 342.",
+      ],
+      42: [
+        "Převádějte šestitýdenní období na dny: jedno má 42 dní, dvě mají 84 dní a tři mají 126 dní.",
+        "Naučte se 42 × 5 = 210 jako opěrný bod. Od něj přičítejte nebo odečítejte 42.",
+      ],
+      43: [
+        "Naučte se nejprve 43 × 7 = 301. Příklady s činiteli 6 a 8 potom odvodíte jedním krokem.",
+        "Ověřujte výsledky ve dvojicích se součtem 430: 86 a 344, 129 a 301, 172 a 258.",
+      ],
+      45: [
+        "Počítejte minuty podle školního rozvrhu: 2 hodiny mají 90 minut, 5 hodin má 225 minut, 6 hodin má 270 minut.",
+        "Výsledky pro sudé činitele se naučte jako násobilku 90. Výsledky pro liché činitele získáte přičtením 45.",
+      ],
+      46: [
+        "Vypočítejte příklad s číslem 45 a přičtěte činitele: 45 × 3 = 135, 46 × 3 = 138.",
+        "Vypočítejte stejný příklad ještě přes číslo 23 a výsledky porovnejte.",
+      ],
+      47: [
+        "Naučte se trojici 141, 282, 423. Každý výsledek pro činitele 2 až 10 je od nejbližšího z těchto čísel vzdálený nejvýše o 47.",
+        "Před výpočtem odhadněte výsledek pomocí čísla 50. Příklad 47 × 4 musí vyjít o něco méně než 200.",
+      ],
+      52: [
+        "Naučte se výsledky pro sudé činitele: 104, 208, 312, 416, 520. Výsledky pro liché činitele získáte přičtením 52.",
+        "Převádějte týdenní částky na roční: 5 Kč týdně je 260 Kč za 52 týdnů, 8 Kč týdně je 416 Kč.",
+      ],
+      58: [
+        "Odhadněte výsledek pomocí čísla 60. Příklad 58 × 3 musí vyjít o 6 méně než 180, tedy 174.",
+        "Vypočítejte příklad s číslem 29 a výsledek zdvojnásobte: 29 × 7 = 203, 58 × 7 = 406.",
+      ],
+      66: [
+        "Naučte se nejprve 198, 396 a 594. Zbylé výsledky pro činitele 2 až 10 získáte jedním přičtením nebo odečtením 66.",
+        "Vynásobte činitele číslem 6 a výsledek číslem 11: 5 × 6 = 30, 30 × 11 = 330.",
+      ],
+      70: [
+        "Řekněte výsledek nejprve v desítkách a potom celý: 70 × 3 je 21 desítek, tedy 210.",
+        "Přesuňte nulu k druhému činiteli: místo 70 × 4 vypočítejte 40 × 7 a výsledky porovnejte.",
+      ],
+      74: [
+        "Naučte se nejprve 222, 444 a 666. Zbylé výsledky pro činitele 2 až 10 získáte jedním přičtením nebo odečtením 74.",
+        "Zkontrolujte 74 × 5 jako polovinu ze 740. Výsledek je 370.",
+      ],
+      76: [
+        "Vypočítejte příklad s číslem 75 a přičtěte činitele: 75 × 9 = 675, 76 × 9 = 684.",
+        "Opřete se o 76 × 4 = 304 a 76 × 8 = 608. Sousední výsledky získáte přičtením nebo odečtením 76.",
+      ],
+      79: [
+        "Počítejte cenu nákupu, když jeden kus stojí 79 Kč: dva kusy stojí 158 Kč, čtyři kusy 316 Kč, pět kusů 395 Kč.",
+        "Zakryjte výsledky a u každého příkladu nejprve řekněte poslední číslici. Je to vždy 10 minus činitel.",
+      ],
+      81: [
+        "Napište násobilku 8 od 8 do 72 a za každý výsledek připište činitele: za 8 napište 1 a máte 81, za 16 napište 2 a máte 162, za 24 napište 3 a máte 243.",
+        "Vypočítejte 81 × 4 ještě jako 9 × 36. Oba postupy dají 324.",
+      ],
+      86: [
+        "Vypočítejte příklad s číslem 43 a výsledek zdvojnásobte: 43 × 6 = 258, 86 × 6 = 516.",
+        "Naučte se 86 × 5 = 430 jako opěrný bod. Od něj přičítejte nebo odečítejte 86.",
+      ],
+      89: [
+        "Napište násobky 90: 90, 180, 270, 360 a tak dále až do 900. Od prvního čísla odečtěte 1, od druhého 2 a tak pokračujte.",
+        "Počítejte cenu nákupu, když jeden kus stojí 89 Kč: dva kusy stojí 178 Kč, pět kusů 445 Kč, sedm kusů 623 Kč.",
+      ],
+      98: [
+        "Odečtěte od činitele 1 a dostanete počet stovek. Od 100 odečtěte dvojnásobek činitele a dostanete poslední dvojčíslí: u 98 × 8 je to 7 a 84, tedy 784.",
+        "Porovnejte výsledky s násobilkou 100. Rozdíly jsou 2, 4, 6, 8 a tak dále až do 20.",
       ],
       // Additional strategies for other numbers...
     }
