@@ -2140,7 +2140,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       8: [
         { fact: "8 = 2³ olduğundan, 1'den büyük ilk küp sayıdır (2 × 2 × 2 = 8)." },
         { fact: "'Ahtapot' (octopus) kelimesi ile müzikteki 'oktav' terimi aynı kökten gelir ve sekiz anlamına gelir." },
-        { fact: "8, 1'den 12'ye kadar olan sayılar arasında, 2'den başlayarak üç kez ikiye katlama gerektiren tek sayıdır (2 → 4 → 8)." },
+        { fact: "1'den başlayıp üç kez ikiye katlarsanız 8'e ulaşırsınız: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 tam kare bir sayıdır: 9 = 3 × 3, ya da 3²." },
@@ -2149,7 +2149,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "'Dekatlon' kelimesi, Yunanca 'on yarışma' anlamına gelen köklerden gelir." },
-        { fact: "10 ile çarpma, her sonucun tek ve istisnasız bir kurala uyduğu tek basamaklı çarpım tablosudur: sonuna bir sıfır ekleyin." },
+        { fact: "Bir tam sayıyı 10 ile çarpınca sonuna bir sıfır eklenir: 7 × 10 = 70." },
         { fact: "Çoğu insanın 10 parmağı olduğu için, taban-10 (ondalık) sayma insanlık tarihindeki en yaygın rakam sistemlerinden biri kabul edilir." },
       ],
       11: [
@@ -2230,7 +2230,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
-        { fact: "29, takvimde yalnızca artık yıllarda bir tarih olarak görünür; bu yıllarda Şubat bir gün fazladan kazanır." },
+        { fact: "Şubat ayının 29. günü yalnızca artık yıllarda vardır." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5 olduğundan, en küçük üç asal sayının çarpımıdır." },
@@ -2279,7 +2279,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       43: [
         { fact: "43 bir asal sayıdır — sadece 1'e ve kendisine bölünebilir." },
-        { fact: "43, tıpkı 41 gibi, aralarında tam olarak bir çift sayı (42) bulunan ikiz asal çiftinin büyük olanıdır." },
+        { fact: "43, ikiz asal sayılar olan 41 ve 43 çiftinin büyük olanıdır." },
       ],
       44: [
         { fact: "44 = 4 × 11 olduğundan, 11 tablosunun doğrudan dört katına çıkarılmış halidir." },

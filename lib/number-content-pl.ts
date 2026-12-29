@@ -402,8 +402,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, co czyni ją pierwszą liczbą sześcienną większą od 1 (2 × 2 × 2 = 8)." },
-        { fact: "Słowo 'ośmiornica' (octopus) i muzyczny termin 'oktawa' pochodzą z tego samego greckiego rdzenia oznaczającego osiem." },
-        { fact: "8 to jedyna liczba między 1 a 12, do której trzeba dojść od 2 poprzez trzy kolejne podwojenia (2 → 4 → 8)." },
+        { fact: "Angielskie słowo 'octopus' (ośmiornica) pochodzi od dwóch greckich słów, które oznaczają 'osiem' i 'stopa'." },
+        { fact: "Zaczynając od 1, po trzech podwojeniach otrzymasz 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 to liczba kwadratowa: 9 = 3 × 3, czyli 3²." },
@@ -411,8 +411,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "9 to największa liczba jednocyfrowa, tuż przed tym, jak przy 10 zaczyna się wartość pozycyjna." },
       ],
       10: [
-        { fact: "Słowo 'dziesięciobój' pochodzi od greckich rdzeni oznaczających 'dziesięć zawodów'." },
-        { fact: "Mnożenie przez 10 to jedyna jednocyfrowa tabliczka mnożenia, w której każdy wynik podlega jednej, bezwyjątkowej regule: dopisz zero." },
+        { fact: "Angielska nazwa dziesięcioboju, 'decathlon', pochodzi od greckich słów oznaczających 'dziesięć' i 'zawody'." },
+        { fact: "Gdy pomnożysz liczbę całkowitą przez 10, na końcu pojawia się jedno zero: 7 × 10 = 70." },
         { fact: "Ponieważ większość ludzi ma 10 palców, system dziesiętny (bazujący na 10) uważany jest za jeden z najbardziej rozpowszechnionych systemów liczbowych w historii ludzkości." },
       ],
       11: [
@@ -493,7 +493,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 jest liczbą pierwszą — jej jedynymi dzielnikami są 1 i ona sama." },
-        { fact: "29 pojawia się w kalendarzu jako data tylko w latach przestępnych, gdy luty zyskuje dodatkowy dzień." },
+        { fact: "Luty ma 29. dzień tylko w latach przestępnych." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, iloczyn trzech pierwszych liczb pierwszych." },
@@ -538,11 +538,11 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "41 i 43 to liczby pierwsze bliźniacze — różnią się dokładnie o 2." },
       ],
       42: [
-        { fact: "42 = 2 × 3 × 7, łącząc trzy najmniejsze liczby pierwsze używane w standardowych tabliczkach mnożenia." },
+        { fact: "42 = 2 × 3 × 7 — iloczyn trzech z czterech najmniejszych liczb pierwszych (2, 3, 5, 7)." },
       ],
       43: [
         { fact: "43 jest liczbą pierwszą — jej jedynymi dzielnikami są 1 i ona sama." },
-        { fact: "43, podobnie jak 41, tworzy większą wartość pary liczb pierwszych bliźniaczych rozdzielonych dokładnie jedną liczbą parzystą, 42." },
+        { fact: "43 to większa z pary liczb pierwszych bliźniaczych 41 i 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, więc jej tabliczka to bezpośrednio poczwórna tabliczka przez 11." },
@@ -629,7 +629,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "69 = 3 × 23, iloczyn dwóch mniejszych tabliczek." },
       ],
       70: [
-        { fact: "70 = 2 × 5 × 7, łącząc trzy najmniejsze liczby pierwsze używane w standardowych tabliczkach mnożenia." },
+        { fact: "70 = 2 × 5 × 7 — iloczyn trzech z czterech najmniejszych liczb pierwszych (2, 3, 5, 7)." },
       ],
       71: [
         { fact: "71 jest liczbą pierwszą — jej jedynymi dzielnikami są 1 i ona sama." },

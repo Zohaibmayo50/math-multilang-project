@@ -2480,8 +2480,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, ce qui en fait le premier nombre cube supérieur à 1 (2 × 2 × 2 = 8)." },
-        { fact: "Le mot 'pieuvre' (octopus) et le terme musical 'octave' viennent tous deux de la même racine grecque signifiant huit." },
-        { fact: "Le 8 est le seul nombre entre 1 et 12 qui nécessite trois doublements successifs à partir de 2 (2 → 4 → 8)." },
+        { fact: "Le mot anglais 'octopus' (pieuvre) vient de deux mots grecs qui signifient 'huit' et 'pied'." },
+        { fact: "En partant de 1, trois doublements mènent à 8 : 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "Le 9 est un carré parfait : 9 = 3 × 3, soit 3²." },
@@ -2490,7 +2490,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "Le mot 'décathlon' vient de racines grecques signifiant 'dix épreuves'." },
-        { fact: "Multiplier par 10 est la seule table à un chiffre où chaque résultat suit une règle unique et sans exception : ajouter un zéro." },
+        { fact: "Multiplier un nombre entier par 10 ajoute un zéro à la fin : 7 × 10 = 70." },
         { fact: "Comme la plupart des gens ont 10 doigts, le comptage en base 10 (décimal) est considéré comme l'un des systèmes numériques les plus répandus de l'histoire humaine." },
       ],
       11: [
@@ -2571,7 +2571,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 est un nombre premier — ses seuls diviseurs sont 1 et lui-même." },
-        { fact: "Le 29 n'apparaît au calendrier que les années bissextiles, quand février gagne un jour supplémentaire." },
+        { fact: "Février n'a un 29e jour que les années bissextiles." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, le produit des trois plus petits nombres premiers." },
@@ -2620,7 +2620,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       43: [
         { fact: "43 est un nombre premier — ses seuls diviseurs sont 1 et lui-même." },
-        { fact: "43, tout comme 41, forme la plus grande valeur d'une paire de nombres premiers jumeaux séparés par exactement un nombre pair, le 42." },
+        { fact: "43 est le plus grand des deux nombres premiers jumeaux 41 et 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, donc sa table est directement le quadruple de la table du 11." },

@@ -409,8 +409,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, vilket gör det till det första kubiktalet större än 1 (2 × 2 × 2 = 8)." },
-        { fact: "Ordet 'bläckfisk' (octopus) och den musikaliska termen 'oktav' härstammar båda från samma grekiska rot som betyder åtta." },
-        { fact: "8 är det enda talet mellan 1 och 12 som kräver tre på varandra följande fördubblingar från 2 (2 → 4 → 8)." },
+        { fact: "Det engelska ordet 'octopus' (bläckfisk) kommer från två grekiska ord som betyder 'åtta' och 'fot'." },
+        { fact: "Om du börjar med 1 och dubblar tre gånger får du 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "9 är ett kvadrattal: 9 = 3 × 3, alltså 3²." },
@@ -418,8 +418,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "9 är det största ensiffriga talet, precis innan platsvärdet börjar med 10." },
       ],
       10: [
-        { fact: "Ordet 'tiokamp' kommer från grekiska rötter som betyder 'tio tävlingar'." },
-        { fact: "Multiplikation med 10 är den enda ensiffriga multiplikationstabellen där varje resultat följer en enda regel utan undantag: lägg till en nolla." },
+        { fact: "Det engelska namnet på tiokamp, 'decathlon', kommer från grekiska ord som betyder 'tio' och 'tävling'." },
+        { fact: "När du multiplicerar ett heltal med 10 läggs en nolla till i slutet: 7 × 10 = 70." },
         { fact: "Eftersom de flesta människor har 10 fingrar anses räkning i basen 10 (decimalsystemet) vara ett av de mest utbredda sifferssystemen i mänsklighetens historia." },
       ],
       11: [
@@ -500,7 +500,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 är ett primtal — dess enda delare är 1 och talet självt." },
-        { fact: "29 förekommer som datum i kalendern bara under skottår, när februari får en extra dag." },
+        { fact: "Februari har en 29:e dag bara under skottår." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, produkten av de tre minsta primtalen." },
@@ -549,7 +549,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       43: [
         { fact: "43 är ett primtal — dess enda delare är 1 och talet självt." },
-        { fact: "43 bildar, liksom 41, det större värdet i ett par tvillingprimtal separerade av exakt ett jämnt tal, 42." },
+        { fact: "43 är det större av tvillingprimtalen 41 och 43." },
       ],
       44: [
         { fact: "44 = 4 × 11, så dess tabell är direkt fyrdubbling av 11:ans tabell." },

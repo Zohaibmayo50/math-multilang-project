@@ -2134,8 +2134,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, lo que lo convierte en el primer número cúbico mayor que 1 (2 × 2 × 2 = 8)." },
-        { fact: "La palabra 'pulpo' (octopus en inglés) y el término musical 'octava' comparten la misma raíz griega que significa ocho." },
-        { fact: "El 8 es el único número entre el 1 y el 12 que requiere tres rondas de duplicación para alcanzarlo desde el 2 (2 → 4 → 8)." },
+        { fact: "La palabra inglesa 'octopus' (pulpo) viene de dos palabras griegas que significan 'ocho' y 'pie'." },
+        { fact: "Si empiezas en 1 y duplicas tres veces, llegas a 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "El 9 es un cuadrado perfecto: 9 = 3 × 3, o 3²." },
@@ -2144,7 +2144,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       10: [
         { fact: "La palabra 'decatlón' viene de raíces griegas que significan 'diez pruebas'." },
-        { fact: "Multiplicar por 10 es la única tabla de un solo dígito donde cada resultado sigue una regla exacta y sin excepciones: agregar un cero." },
+        { fact: "Al multiplicar un número entero por 10 se añade un cero al final: 7 × 10 = 70." },
         { fact: "Como la mayoría de las personas tiene 10 dedos, se cree que el conteo en base 10 (decimal) es uno de los sistemas numéricos más comunes a lo largo de la historia humana." },
       ],
       11: [
@@ -2225,7 +2225,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       29: [
         { fact: "29 es un número primo — sus únicos divisores son 1 y él mismo." },
-        { fact: "El 29 solo aparece como fecha en el calendario durante los años bisiestos, cuando febrero gana un día extra." },
+        { fact: "Febrero tiene un día 29 solo en los años bisiestos." },
       ],
       30: [
         { fact: "30 = 2 × 3 × 5, el producto de los tres primeros números primos." },

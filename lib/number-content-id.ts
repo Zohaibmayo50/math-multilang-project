@@ -1998,7 +1998,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "41 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri. Bersama 43, keduanya membentuk pasangan bilangan prima kembar yang hanya berselisih 2." },
       ],
       42: [
-        { fact: "42 = 2 × 3 × 7 — gabungan tiga bilangan prima terkecil dari tabel perkalian standar." },
+        { fact: "42 = 2 × 3 × 7 — hasil kali tiga dari empat bilangan prima terkecil (2, 3, 5, 7)." },
       ],
       43: [
         { fact: "43 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri, dan merupakan pasangan prima kembar dari 41." },
@@ -2082,7 +2082,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "69 = 3 × 23 — hasil kali dua tabel perkalian yang lebih kecil." },
       ],
       70: [
-        { fact: "70 = 2 × 5 × 7 — gabungan tiga bilangan prima terkecil dari tabel perkalian standar." },
+        { fact: "70 = 2 × 5 × 7 — hasil kali tiga dari empat bilangan prima terkecil (2, 3, 5, 7)." },
       ],
       71: [
         { fact: "71 adalah bilangan prima — satu-satunya faktornya adalah 1 dan dirinya sendiri." },
