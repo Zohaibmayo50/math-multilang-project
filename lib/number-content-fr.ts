@@ -135,7 +135,7 @@ const importance: { [key: number]: string } = {
       23: "La table de 23 développe des compétences pour travailler avec des nombres premiers. Comme elle ne peut pas être dérivée d'autres tables, les étudiants doivent développer de nouvelles stratégies. Le 23 est un nombre important en biologie (paires de chromosomes). Apprendre cette table augmente la flexibilité mentale et les capacités de résolution de problèmes.",
       24: "La table de 24 est l'une des plus utiles dans la vie quotidienne. Elle se trouve constamment en raison de la relation jour-heure (24 heures). Que le 24 ait de nombreux diviseurs (1,2,3,4,6,8,12,24) le rend idéal pour les fractions et les proportions. Cette table développe des compétences de gestion du temps et de planification.",
       25: "La table de 25 est fondamentale pour comprendre les nombres carrés (5²). Elle a un rôle central dans les systèmes monétaires (25 centimes). Le modèle régulier du 25 (25,50,75,00) facilite beaucoup les calculs. Cette table est utilisée fréquemment dans les calculs de pourcentage (25%=1/4) et les fractions.",
-      26: "La table de 26 aide à renforcer la table de 13. Elle est importante dans les systèmes alphabétiques (26 lettres). La relation 26=2×13 montre la connexion entre nombres premiers et pairs. Apprendre cette table développe la capacité de voir les relations mathématiques.",
+      26: "La table de 26 aide à renforcer la table de 13. La relation 26=2×13 montre la connexion entre nombres premiers et pairs. Apprendre cette table développe la capacité de voir les relations mathématiques.",
       27: "La table de 27 est critique pour comprendre les nombres exponentiels (3³). Elle est importante en géométrie (cube 3×3×3 dans l'espace 3D) et les calculs de volume. La relation 27=3×9 renforce la connexion entre les tables de 3 et 9. Cette table forme une base dans la pensée mathématique et les nombres exponentiels.",
       28: "La table de 28 est importante pour la connaissance du calendrier (mois de février). Que le 28 soit un nombre parfait (somme de diviseurs égale à lui-même) montre des propriétés mathématiques spéciales. La relation 28=4×7 approfondit la compréhension de la factorisation. Cette table est utilisée dans les calculs de temps et la planification hebdomadaire.",
       29: "La table de 29 est parfaite pour perfectionner les stratégies de nombres premiers. La relation 30-1 enseigne à utiliser des nombres complémentaires. Elle est nécessaire pour la connaissance du calendrier (février en année bissextile). Apprendre cette table maximise les compétences de calcul mental.",
@@ -2559,7 +2559,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, donc sa table est simplement le double de la table du 13." },
-        { fact: "Les 26 lettres de l'alphabet font du 26 l'un des nombres les plus fréquemment rencontrés dans le langage écrit quotidien." },
+        { fact: "26 se trouve entre le carré parfait 25 = 5² et le cube parfait 27 = 3³." },
       ],
       27: [
         { fact: "27 est un cube parfait : 27 = 3 × 3 × 3, soit 3³." },

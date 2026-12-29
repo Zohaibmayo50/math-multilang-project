@@ -481,7 +481,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, więc jej tabliczka to po prostu podwojona tabliczka przez 13." },
-        { fact: "26 liter alfabetu łacińskiego sprawia, że 26 to jedna z najczęściej spotykanych liczb w codziennym języku pisanym." },
+        { fact: "26 leży między kwadratem 25 = 5² a sześcianem 27 = 3³." },
       ],
       27: [
         { fact: "27 to liczba sześcienna: 27 = 3 × 3 × 3, czyli 3³." },

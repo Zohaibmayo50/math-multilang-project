@@ -766,7 +766,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, takže jeho násobilka je jednoduše zdvojnásobená násobilka 13." },
-        { fact: "26 písmen abecedy dělá z čísla 26 jedno z nejčastěji se vyskytujících čísel v každodenním psaném jazyce." },
+        { fact: "26 leží mezi druhou mocninou 25 = 5² a třetí mocninou 27 = 3³." },
       ],
       27: [
         { fact: "27 je třetí mocnina: 27 = 3 × 3 × 3, tedy 3³." },
