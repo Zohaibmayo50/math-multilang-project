@@ -1,4 +1,5 @@
 import { guides, i18n, siteConfig, type Locale } from './i18n-config'
+import { infoPages } from './site-owner'
 import { getAbsoluteUrl, getAllNumbers, getAllRanges } from './url-helpers'
 
 // One sitemap per language, so Search Console reports indexing for each language.
@@ -17,6 +18,7 @@ const HOME = 'home'
 // only when that content really changes: this tells Google a recrawl is worthwhile.
 const LAST_UPDATED = {
   home: '2026-07-30',
+  infoPages: '2026-12-29',
   languageHubs: '2026-12-29',
   topicPages: '2026-12-29',
   rangePages: '2026-07-30',
@@ -28,8 +30,13 @@ const LAST_UPDATED = {
 // starting from the given number.
 const NUMBER_PAGE_UPDATES: Partial<Record<Locale, { from: number; date: string }>> = {
   en: { from: 3, date: '2026-12-29' },
-  uk: { from: 13, date: '2026-12-29' },
+  uk: { from: 2, date: '2026-12-29' },
   id: { from: 1, date: '2026-12-29' },
+  cs: { from: 2, date: '2026-12-29' },
+  fi: { from: 2, date: '2026-12-29' },
+  pl: { from: 2, date: '2026-12-29' },
+  pt: { from: 2, date: '2026-12-29' },
+  sv: { from: 2, date: '2026-12-29' },
 }
 
 function getLanguageEntries(locale: Locale): SitemapEntry[] {
@@ -55,7 +62,10 @@ function getLanguageEntries(locale: Locale): SitemapEntry[] {
 
 function getEntries(id: string): SitemapEntry[] {
   return id === HOME
-    ? [{ url: BASE_URL, lastModified: LAST_UPDATED.home }]
+    ? [
+        { url: BASE_URL, lastModified: LAST_UPDATED.home },
+        ...infoPages.map(page => ({ url: `${BASE_URL}/${page}`, lastModified: LAST_UPDATED.infoPages })),
+      ]
     : getLanguageEntries(id as Locale)
 }
 

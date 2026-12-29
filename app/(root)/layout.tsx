@@ -1,4 +1,5 @@
 import { rootMetadata } from '@/lib/root-metadata'
+import AdSenseHead from '@/app/components/shared/AdSenseHead'
 import '../globals.css'
 
 export const metadata = rootMetadata
@@ -12,6 +13,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <AdSenseHead />
       <body className="antialiased bg-gray-50">
         {children}
       </body>

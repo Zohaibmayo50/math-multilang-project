@@ -1755,7 +1755,7 @@ const strategies: { [key: number]: string[] } = {
       ],
       92: [
         "90+2 veya 100-8 stratejisi kullanın",
-        "Örnek: 92×6 = 480+12 = 492 veya 600-48 = 552",
+        "Örnek: 92×6 = 540+12 = 552 veya 600-48 = 552",
         "92'şerli sayın: 92, 184, 276, 368, 460, 552, 644, 736, 828, 920",
         "4×23 ilişkisi: 23 tablosunu dörde katlayın",
         "En zor katları pratik edin: 92×7=644, 92×9=828",

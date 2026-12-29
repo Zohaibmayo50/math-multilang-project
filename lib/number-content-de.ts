@@ -1875,7 +1875,7 @@ const strategies: { [key: number]: string[] } = {
       // Rewritten 2026-07-30 — replaced Spanish contamination
       92: [
         "Nutze die 90+2-Strategie oder 100-8",
-        "Beispiel: 92×6 = 480+12 = 492, oder 600-48 = 552",
+        "Beispiel: 92×6 = 540+12 = 552, oder 600-48 = 552",
         "Zähle in Zweiundneunzigerschritten: 92, 184, 276, 368, 460, 552, 644, 736, 828, 920",
         "Beziehung 4×23: vervierfache die 23er-Tabelle",
         "Übe die schwierigsten Vielfachen: 92×7=644, 92×9=828",

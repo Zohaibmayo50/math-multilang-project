@@ -4,6 +4,7 @@
 import type { Locale } from '../../../lib/i18n-config'
 import type { PatternItem, MistakeItem, RealLifeItem, FunFactItem } from '../../../lib/number-content-types'
 import UniversalNumberPageClient from './UniversalNumberPageClient'
+import NumberMethods from './NumberMethods'
 
 // Number-specific content modules (one per locale, see lib/number-content-*.ts)
 import * as trContent from '../../../lib/number-content-tr'
@@ -60,6 +61,7 @@ export default function UniversalNumberPage({ lang, number, rangeStart, rangeEnd
       number={number}
       rangeStart={rangeStart}
       rangeEnd={rangeEnd}
+      methods={<NumberMethods lang={lang} number={number} />}
       content={{
         meaning: source.getNumberMeaning(number),
         whyImportant: source.getWhyImportant(number),
