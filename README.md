@@ -184,19 +184,54 @@ Custom Tailwind utilities in `globals.css`:
 - `.card`: Basic card styling
 - `.link-card`: Interactive card with hover effects
 
-## 📊 Future Enhancements
-
-- [ ] Individual number pages (1-100)
-- [ ] Interactive practice mode
-- [ ] Educational games
-- [ ] Progress tracking
-- [ ] Printable worksheets
-- [ ] Audio pronunciation (Turkish)
-- [ ] Visual multiplication representations
-
 ## 🌍 Localization
 
-Currently in Turkish (`tr-TR`), designed for the Turkish market (carpimtablosu.com.tr).
+The site serves 12 locales from one Next.js codebase at mathematives.com:
+`en, es, tr, de, fr, uk, id, cs, fi, pl, pt, sv`. Per-locale routing,
+number-page content, guide pages, and header/footer UI all live under
+`app/[lang]/...`, with locale-specific text sourced from `lib/*-translations.ts`
+and `lib/number-content-<locale>.ts`.
+
+## 📊 Content Completion Roadmap
+
+Per-number content (meaning, importance, patterns, common mistakes,
+practice strategies, real-life examples, fun facts) is tracked per locale
+in [CONTENT_DEBT.md](CONTENT_DEBT.md), which has the full status table.
+Work is organized into phases:
+
+- [x] **Phase 1 — English content gaps** *(done 2026-09-14)*
+  Added the missing `meanings` entries for numbers 21-100 (previously only
+  1-20 existed) and filled two accidentally-skipped entries
+  (`mistakes[3]`, `strategies[3]`) in the reference English content file.
+
+- [x] **Phase 2 — Ukrainian & Indonesian `realLifeExamples`/`funFacts`** *(done 2026-09-14)*
+  Backfilled 26 `realLifeExamples` + 76 `funFacts` entries for Ukrainian
+  and 32 `realLifeExamples` + 72 `funFacts` entries for Indonesian.
+  Both locales now match the shared 67/100 realLifeExamples pattern and
+  100/100 funFacts, same as the other complete locales.
+
+- [ ] **Phase 3 — Czech core content**
+  `importance`/`patterns`/`mistakes`/`strategies` exist for only numbers
+  1-3; `meanings` only goes to 20. ~390 entries needed.
+
+- [ ] **Phase 4 — Finnish core content** (same scope as Phase 3)
+
+- [ ] **Phase 5 — Polish core content**
+  Same scope as Phase 3, plus `meanings` is thinner still (only 1-12).
+
+- [ ] **Phase 6 — Portuguese core content** (same scope as Phase 3)
+
+- [ ] **Phase 7 — Swedish core content** (same scope as Phase 3)
+
+- [ ] **Phase 8 — Native-speaker review**
+  German, French, Ukrainian, and Indonesian content is AI-authored and has
+  never had a native-speaker sign-off (German/French were previously
+  found to have Spanish-language contamination, since fixed). Czech,
+  Finnish, Polish, Portuguese, and Swedish will need the same review once
+  Phases 3-7 land.
+
+Already fully complete, no known issues: **Spanish, Turkish**. Complete
+but pending native review: **German, French, Ukrainian, Indonesian**.
 
 ## 📜 License
 

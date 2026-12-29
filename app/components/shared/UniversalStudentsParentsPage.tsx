@@ -1,5 +1,4 @@
-'use client'
-
+// Server component: keeps the guide text of all 12 languages out of the browser bundle.
 import Link from 'next/link'
 import type { Locale } from '../../../lib/i18n-config'
 import { guides } from '../../../lib/i18n-config'

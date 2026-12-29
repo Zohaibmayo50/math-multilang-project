@@ -99,11 +99,6 @@ export default function LanguageSelector() {
     name: 'Mathematives',
     url: 'https://mathematives.com',
     description: 'Free multiplication tables learning platform in 12 languages',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: 'https://mathematives.com/{lang}/multiplication-tables/{search_term_string}',
-      'query-input': 'required name=search_term_string',
-    },
     inLanguage: ['en', 'tr', 'es', 'de', 'cs', 'uk', 'fi', 'fr', 'sv', 'pt', 'pl', 'id'],
   }
 

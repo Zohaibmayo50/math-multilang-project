@@ -386,12 +386,13 @@ export default function UniversalPrintableExercises({ lang, rangeStart: defaultR
               <div className="bg-white rounded-lg p-4 space-y-2">
                 <div className="text-sm font-semibold text-slate-700 mb-2">{t.sampleQuestionsLabel}</div>
                 {[...Array(3)].map((_, i) => {
+                  // Fixed samples: random values during render break hydration.
                   const num1 = exerciseType === 'single'
                     ? selectedTable
                     : exerciseType === 'range'
-                    ? Math.floor(Math.random() * (rangeEnd - rangeStart + 1)) + rangeStart
-                    : Math.floor(Math.random() * 10) + 1
-                  const num2 = Math.floor(Math.random() * 10) + 1
+                    ? Math.min(rangeStart + i, rangeEnd)
+                    : [4, 8, 6][i]
+                  const num2 = [3, 7, 5][i]
                   return (
                     <div key={i} className="flex items-center justify-between p-3 bg-slate-50 rounded-lg border border-slate-200">
                       <span className="text-slate-900 font-medium">{i + 1}. {num1} × {num2} = </span>

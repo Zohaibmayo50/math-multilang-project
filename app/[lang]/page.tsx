@@ -720,7 +720,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const config = siteConfig[lang]
 
   return {
-    title: meta.title,
+    // The title template in ./layout.tsx only applies to child routes, not this page.
+    title: { absolute: `${meta.title} | Mathematives` },
     description: meta.description,
     alternates: {
       canonical: `${config.domain}/${lang}`,
@@ -800,7 +801,7 @@ export default async function LanguageHub({ params }: PageProps) {
       url: 'https://mathematives.com',
     },
     about: {
-      '@type': 'EducationalOccupationalCredential',
+      '@type': 'Thing',
       name: 'Multiplication Tables',
       description: 'Mathematical multiplication learning resources',
     },
