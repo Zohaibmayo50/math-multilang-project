@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef } from 'react'
+import { useRef, type ReactNode } from 'react'
 import Link from 'next/link'
 import type { Locale } from '../../../lib/i18n-config'
 import { topicSlugs } from '../../../lib/i18n-config'
@@ -23,6 +23,8 @@ interface UniversalNumberPageClientProps {
   rangeStart: number
   rangeEnd: number
   content: NumberContent
+  /** Server-rendered NumberMethods section. */
+  methods: ReactNode
 }
 
 /** Curated text for one number in one language, selected on the server. */
@@ -60,7 +62,7 @@ function fillTemplate(template: string, vars: Record<string, string | number>): 
   )
 }
 
-export default function UniversalNumberPageClient({ lang, number, rangeStart, rangeEnd, content }: UniversalNumberPageClientProps) {
+export default function UniversalNumberPageClient({ lang, number, rangeStart, rangeEnd, content, methods }: UniversalNumberPageClientProps) {
   const tableRef = useRef<HTMLDivElement>(null)
 
   const t = numberPageTranslations[lang]
@@ -465,6 +467,8 @@ export default function UniversalNumberPageClient({ lang, number, rangeStart, ra
             </div>
           </section>
         )}
+
+        {methods}
 
         {/* Practice Section */}
         <div id="practice">
