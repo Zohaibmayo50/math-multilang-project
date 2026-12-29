@@ -2,7 +2,8 @@
 export const siteOwner = {
   name: 'Muhammad Farrukh',
   qualification: 'MPhil in Mathematics',
-  email: 'contact@mathematives.com',
+  // Temporary: change to contact@mathematives.com once that inbox receives mail.
+  email: 'zblogger183@gmail.com',
 }
 
 /** Written in English and linked from the footer of every page. */
