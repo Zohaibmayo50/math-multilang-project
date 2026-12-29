@@ -689,9 +689,24 @@ export default async function SlugPage({ params }: PageProps) {
 
   if (slugType === 'guide') {
     const Component = guideComponents[locale]?.[slug]
-    if (!Component) notFound()
+    const meta = guideMetadata[locale][slug]
+    if (!Component || !meta) notFound()
 
-    return <Component />
+    const schemas = generateSlugSchema(
+      'guide',
+      slug,
+      lang,
+      topic,
+      config,
+      { title: meta.title, description: meta.description }
+    )
+
+    return (
+      <>
+        {renderSchemas(schemas)}
+        <Component />
+      </>
+    )
   }
 
   notFound()

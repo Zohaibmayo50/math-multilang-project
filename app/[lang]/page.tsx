@@ -801,7 +801,7 @@ export default async function LanguageHub({ params }: PageProps) {
       url: 'https://mathematives.com',
     },
     about: {
-      '@type': 'EducationalOccupationalCredential',
+      '@type': 'Thing',
       name: 'Multiplication Tables',
       description: 'Mathematical multiplication learning resources',
     },
