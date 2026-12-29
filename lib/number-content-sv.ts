@@ -23,12 +23,38 @@ const meanings: { [key: number]: string } = {
       18: "Att multiplicera med 18 har många tillvägagångssätt. Eftersom 18 = 2 × 9 = 3 × 6, kan du lära dig denna tabell på många sätt. Att fördubbla 9-tabellen eller tredubbla 6-tabellen ger 18-tabellen. 18 är viktigt som myndighetsålder i många länder.",
       19: "Att multiplicera med 19 kan inte härledas från andra tabeller, eftersom 19 är ett primtal. Men det är mycket praktiskt att tänka på 19 som 20-1: multiplicera talet med 20 och subtrahera talet självt. Denna strategi gör beräkning av 19-tabellen i huvudet mycket lättare.",
       20: "Att multiplicera med 20 är en naturlig fortsättning på 10-tabellen. När du multiplicerar vilket tal som helst med 20, kan du multiplicera det med 10 och fördubbla resultatet. Eller lägg bara till en nolla i slutet och fördubbla. 20-tabellen används kontinuerligt i pengaräkningar (20 kronor) och mätningar (20 meter, 20 kilogram).",
+      26: "Talet 26 är hälften av 52, så två grupper om 26 blir 52 och fyra grupper blir 104.",
+      34: "Tre grupper om 34 blir 102, alltså lite mer än 100.",
+      38: "Talet 38 är 2 mindre än 40, så 38 × 6 = 228 är 12 mindre än 240.",
+      41: "Talet 41 är 40 + 1, så 41 × 3 är 120 + 3 = 123.",
+      43: "Tre grupper om 43 blir 129, alltså 1 mindre än 130.",
+      46: "Talet 46 är 4 mindre än 50, så 46 × 3 = 138 är 12 mindre än 150.",
+      51: "Talet 51 är 1 större än 50, så 51 × 8 = 408 är 8 större än 400.",
+      53: "Två grupper om 53 blir 106, så 53 × 4 = 212 och 53 × 8 = 424.",
+      59: "Talet 59 är 1 mindre än 60, så 59 × 8 = 472 är 8 mindre än 480.",
+      69: "Talet 69 är 1 mindre än 70, så 69 × 4 = 276 är 4 mindre än 280.",
+      73: "Fem grupper om 73 blir 365, lika många som dagarna på ett vanligt år.",
+      76: "Fyra grupper om 76 blir 304, alltså strax över 300.",
+      78: "Talet 78 är 2 mindre än 80, så 78 × 5 = 390 är 10 mindre än 400.",
+      79: "Talet 79 är 1 mindre än 80, så 79 × 3 = 237 är 3 mindre än 240.",
+      83: "Sex grupper om 83 blir 498, alltså nästan 500.",
+      86: "Talet 86 är 14 mindre än 100, så 86 × 3 = 258 är 42 mindre än 300.",
+      89: "Talet 89 är 11 mindre än 100, så 89 × 2 = 178 är 22 mindre än 200.",
+      91: "Talet 91 är 90 + 1, så 91 × 6 är 540 + 6 = 546.",
+      92: "Talet 92 är 8 mindre än 100, så 92 × 4 = 368 är 32 mindre än 400.",
+      93: "Talet 93 är 7 mindre än 100, så 93 × 2 = 186 är 14 mindre än 200.",
     }
 
 const importance: { [key: number]: string } = {
       1: "Multiplikationstabellen 1 är grunden för alla multiplikationsoperationer. Den lär eleverna att tal har en identitet: när de multipliceras med 1, förblir de oförändrade. Detta koncept är viktigt för att förstå senare algebraiska egenskaper. Även om det verkar enkelt, bygger inlärning av denna tabell självförtroende och etablerar mönstret att multiplikation är ordnad och förutsägbar.",
       2: "Multiplikationstabellen 2 är vanligtvis den första riktiga multiplikationstabellen som elever lär sig, och det finns en god anledning till detta. Dubblering är ett naturligt koncept som barn möter dagligen. Att lära sig denna tabell gör mental aritmetik mycket snabbare och förbereder eleverna för jämna tal, bråk (halvor) och grundläggande division. Många elever tycker att den är den enklaste tabellen, vilket bygger självförtroende för mer komplexa tabeller.",
       3: "Multiplikationstabellen 3 fyller gapet mellan enkla och komplexa tabeller. Den kräver att eleverna går bortom enkel dubblering och känner igen nya mönster. Denna tabell förekommer ständigt i verkliga sammanhang, som att räkna i grupper om tre, förstå triangelformer och arbeta med tid (tre tidsperioder per dag). Elever som lär sig 3-tabellen visar behärskning av abstrakt räkning.",
+      26: "Hälften av årets 52 veckor är 26 veckor. Med 26:ans tabell räknar du om ett veckobelopp till ett halvår: 5 kronor i veckan blir 26 × 5 = 130 kronor.",
+      59: "Om en vara kostar 59 kronor kostar sex varor 59 × 6 = 354 kronor.",
+      73: "Ett vanligt år går att dela i fem lika långa delar på 73 dagar var. Tre sådana delar är 73 × 3 = 219 dagar.",
+      79: "Om en vara kostar 79 kronor kostar fyra varor 79 × 4 = 316 kronor.",
+      89: "Om en vara kostar 89 kronor kostar tre varor 89 × 3 = 267 kronor.",
+      91: "Tretton veckor har 91 dagar. Fyra sådana perioder har 91 × 4 = 364 dagar, en dag mindre än ett vanligt år.",
     }
 
 const patterns: { [key: number]: PatternItem[] } = {
@@ -47,6 +73,86 @@ const patterns: { [key: number]: PatternItem[] } = {
         { title: "Räkna med Tre", description: "Varje svar ökar med 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30." },
         { title: "Udda-Jämn Växling", description: "Resultaten alternerar: udda (3), jämn (6), udda (9), jämn (12), vilket skapar en förutsägbar rytm." },
       ],
+      26: [
+        { title: "Vartannat svar finns i 52:ans tabell", description: "Svaren på 26 × 2, 26 × 4, 26 × 6 och 26 × 8 är 52, 104, 156 och 208." },
+        { title: "Dubbelt så mycket som i 13:ans tabell", description: "Svaret på 13 × 7 är 91 och svaret på 26 × 7 är 182. Svaret på 13 × 9 är 117 och svaret på 26 × 9 är 234." },
+      ],
+      34: [
+        { title: "Vart tredje svar ligger strax över ett helt hundratal", description: "Svaret 34 × 3 = 102 är 2 större än 100. Svaret 34 × 6 = 204 är 4 större än 200. Svaret 34 × 9 = 306 är 6 större än 300." },
+        { title: "Dubbelt så mycket som i 17:ans tabell", description: "Svaret på 17 × 5 är 85 och svaret på 34 × 5 är 170. Svaret på 17 × 8 är 136 och svaret på 34 × 8 är 272." },
+      ],
+      38: [
+        { title: "Fördubbla tre gånger", description: "Börja med 38. Dubbelt så mycket är 76, sedan 152 och sedan 304. Det är svaren när du multiplicerar med 1, 2, 4 och 8." },
+        { title: "Par av svar som blir 380 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 380: 38 × 3 + 38 × 7 = 114 + 266 = 380." },
+      ],
+      41: [
+        { title: "Sista siffran är talet du multiplicerar med", description: "Det gäller från 41 × 1 till 41 × 9: 41 × 4 = 164, 41 × 7 = 287 och 41 × 9 = 369." },
+        { title: "Före sista siffran står 4:ans tabell", description: "I svaret 246 står 24 före sexan, och 24 är 4 × 6. I svaret 369 står 36 före nian, och 36 är 4 × 9." },
+      ],
+      43: [
+        { title: "Kedjan 43, 86, 172, 344", description: "Varje tal är dubbelt så stort som det förra. Det är svaren när du multiplicerar med 1, 2, 4 och 8." },
+        { title: "Kedjan 129, 258, 387", description: "Varje tal är 129 större än det förra. Det är svaren när du multiplicerar med 3, 6 och 9." },
+      ],
+      46: [
+        { title: "Par av svar som blir 460 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 460: 46 × 2 + 46 × 8 = 92 + 368 = 460." },
+        { title: "De fem sista svaren är 230 större än de fem första", description: "Svaret på 46 × 1 är 46 och svaret på 46 × 6 är 276. Svaret på 46 × 3 är 138 och svaret på 46 × 8 är 368." },
+      ],
+      51: [
+        { title: "Jämna tal syns direkt i svaret", description: "I svaret 51 × 6 = 306 är hundratalssiffran 3 hälften av 6, och svaret slutar på 06. I svaret 51 × 8 = 408 är 4 hälften av 8, och svaret slutar på 08." },
+        { title: "Sista siffran är talet du multiplicerar med", description: "Det gäller från 51 × 1 till 51 × 9: 51 × 3 = 153, 51 × 7 = 357 och 51 × 9 = 459." },
+      ],
+      53: [
+        { title: "Svaren för jämna tal bygger på 106", description: "Svaren 106, 212, 318 och 424 har 1, 2, 3 och 4 hundratal. Resten är 6, 12, 18 och 24." },
+        { title: "Tiotalen ökar med 5, entalen med 3", description: "De tre första svaren är 53, 106 och 159. De har 5, 10 och 15 tiotal, och entalen är 3, 6 och 9." },
+      ],
+      59: [
+        { title: "Tiotalen ökar med 6, entalen minskar med 1", description: "Svaren 59, 118, 177, 236 och 295 har 5, 11, 17, 23 och 29 tiotal. Entalen är 9, 8, 7, 6 och 5." },
+        { title: "Par av svar som blir 590 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 590: 59 × 3 + 59 × 7 = 177 + 413 = 590." },
+      ],
+      69: [
+        { title: "Tiotalen ökar med 7, entalen minskar med 1", description: "Svaren 69, 138, 207, 276 och 345 har 6, 13, 20, 27 och 34 tiotal. Entalen är 9, 8, 7, 6 och 5." },
+        { title: "Tre gånger så mycket som i 23:ans tabell", description: "Svaret på 23 × 4 är 92 och svaret på 69 × 4 är 276. Svaret på 23 × 7 är 161 och svaret på 69 × 7 är 483." },
+      ],
+      73: [
+        { title: "Tio grupper om 73 motsvarar två vanliga år", description: "Svaret 73 × 10 = 730 är dubbelt så mycket som 365." },
+        { title: "Tiotalen ökar med 7, entalen med 3", description: "De tre första svaren är 73, 146 och 219. De har 7, 14 och 21 tiotal, och entalen är 3, 6 och 9." },
+      ],
+      76: [
+        { title: "Två svar strax över hundratalen", description: "Svaret 76 × 4 = 304 är 4 större än 300. Svaret 76 × 8 = 608 är 8 större än 600." },
+        { title: "Fördubbla två gånger från 19", description: "Dubbelt så mycket som 19 är 38, och dubbelt så mycket som 38 är 76. Därför ger 19 × 5 = 95 först 190 och sedan 380, som är 76 × 5." },
+      ],
+      78: [
+        { title: "Tiotalen ökar med 8, entalen minskar med 2", description: "Svaren 78, 156, 234, 312 och 390 har 7, 15, 23, 31 och 39 tiotal. Entalen är 8, 6, 4, 2 och 0." },
+        { title: "Tre gånger så mycket som i 26:ans tabell", description: "Svaret på 26 × 4 är 104 och svaret på 78 × 4 är 312. Svaret på 26 × 9 är 234 och svaret på 78 × 9 är 702." },
+      ],
+      79: [
+        { title: "80:ans tabell minus talet du multiplicerar med", description: "Svaret på 80 × 6 är 480 och svaret på 79 × 6 är 474. Svaret på 80 × 9 är 720 och svaret på 79 × 9 är 711." },
+        { title: "Par av svar som blir 790 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 790: 79 × 2 + 79 × 8 = 158 + 632 = 790." },
+      ],
+      83: [
+        { title: "Nära 250, 500 och 750", description: "Svaret 83 × 3 = 249 är 1 mindre än 250. Svaret 83 × 6 = 498 är 2 mindre än 500. Svaret 83 × 9 = 747 är 3 mindre än 750." },
+        { title: "Tiotalen ökar med 8, entalen med 3", description: "De tre första svaren är 83, 166 och 249. De har 8, 16 och 24 tiotal, och entalen är 3, 6 och 9." },
+      ],
+      86: [
+        { title: "Ett svar strax över 600", description: "Svaret 86 × 7 = 602 är bara 2 större än 600. Därför är 86 × 8 = 602 + 86 = 688 och 86 × 6 = 602 − 86 = 516." },
+        { title: "Par av svar som blir 860 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 860: 86 × 4 + 86 × 6 = 344 + 516 = 860." },
+      ],
+      89: [
+        { title: "100:ans tabell minus 11:ans tabell", description: "Räkna 89 × 4 som 400 − 44 = 356. Räkna 89 × 7 som 700 − 77 = 623." },
+        { title: "Par av svar som blir 890 tillsammans", description: "Om två tal har summan 10 blir deras svar tillsammans 890: 89 × 2 + 89 × 8 = 178 + 712 = 890." },
+      ],
+      91: [
+        { title: "Siffrorna ändras med 1 i varje steg", description: "I svaren 182, 273, 364, 455 och 546 ökar hundratalssiffran med 1, tiotalssiffran minskar med 1 och entalssiffran ökar med 1. Mönstret fortsätter till 819." },
+        { title: "Sista siffran är talet du multiplicerar med", description: "Det gäller från 91 × 1 till 91 × 9: 91 × 3 = 273, 91 × 7 = 637 och 91 × 8 = 728." },
+      ],
+      92: [
+        { title: "Fördubbla två gånger från 23", description: "Dubbelt så mycket som 23 är 46, och dubbelt så mycket som 46 är 92. Därför ger 23 × 6 = 138 först 276 och sedan 552, som är 92 × 6." },
+        { title: "De fem sista svaren är 460 större än de fem första", description: "Svaret på 92 × 1 är 92 och svaret på 92 × 6 är 552. Svaret på 92 × 4 är 368 och svaret på 92 × 9 är 828." },
+      ],
+      93: [
+        { title: "100:ans tabell minus 7:ans tabell", description: "Räkna 93 × 5 som 500 − 35 = 465. Räkna 93 × 8 som 800 − 56 = 744." },
+        { title: "Tiotalen ökar med 9, entalen med 3", description: "De tre första svaren är 93, 186 och 279. De har 9, 18 och 27 tiotal, och entalen är 3, 6 och 9." },
+      ],
     }
 
 const mistakes: { [key: number]: MistakeItem[] } = {
@@ -57,6 +163,86 @@ const mistakes: { [key: number]: MistakeItem[] } = {
       2: [
         { mistake: "Förväxla 2×6=12 med 2×7=14", solution: "Använd räkning med två: 2, 4, 6, 8, 10, 12, 14. Räkna noggrant utan att hoppa över." },
         { mistake: "Förvirring med stora tal", solution: "Bryt ner: 2×8 är BARA 8+8. Dubblering är enkel addition." },
+      ],
+      26: [
+        { mistake: "Att skriva 26 × 4 = 84", solution: "Fyra gånger 6 är 24, och de två tiotalen ska med: 80 + 24 = 104." },
+        { mistake: "Att blanda ihop 26 × 7 = 182 och 26 × 8 = 208", solution: "Åtta grupper om 26 är fyra grupper om 52, alltså 208. Sju grupper är 26 mindre, alltså 182." },
+      ],
+      34: [
+        { mistake: "Att skriva 34 × 6 = 24", solution: "Nollan på tiotalens plats saknas. Talet 204 har 2 hundratal, 0 tiotal och 4 ental." },
+        { mistake: "Att blanda ihop 34 × 7 = 238 och 34 × 8 = 272", solution: "Börja från 34 × 6 = 204. Addera 34 en gång så får du 238. Addera 34 igen så får du 272." },
+      ],
+      38: [
+        { mistake: "Att skriva 38 × 4 = 122", solution: "Fyra gånger 8 är 32, och de tre tiotalen ska med: 120 + 32 = 152." },
+        { mistake: "Att blanda ihop 38 × 6 = 228 och 38 × 7 = 266", solution: "Jämför med 40:ans tabell: 240 − 12 = 228 och 280 − 14 = 266." },
+      ],
+      41: [
+        { mistake: "Att skriva 41 × 5 = 25", solution: "Nollan på tiotalens plats saknas. Räkna 200 + 5 = 205." },
+        { mistake: "Att skriva 41 × 9 = 361", solution: "Till 360 ska hela nian adderas, inte bara 1: 360 + 9 = 369." },
+      ],
+      43: [
+        { mistake: "Att skriva 43 × 6 = 248", solution: "Till 240 ska 3 × 6 = 18 adderas: 240 + 18 = 258." },
+        { mistake: "Att skriva 43 × 8 = 324", solution: "Till 320 ska 3 × 8 = 24 adderas, inte bara 4: 320 + 24 = 344." },
+      ],
+      46: [
+        { mistake: "Att skriva 46 × 8 = 328", solution: "Till 320 ska 6 × 8 = 48 adderas, inte bara 8: 320 + 48 = 368." },
+        { mistake: "Att skriva 46 × 7 = 312", solution: "Till 280 ska 6 × 7 = 42 adderas: 280 + 42 = 322." },
+      ],
+      51: [
+        { mistake: "Att skriva 51 × 7 = 351", solution: "Till 350 ska hela sjuan adderas, inte bara 1: 350 + 7 = 357." },
+        { mistake: "Att skriva 51 × 4 = 24", solution: "Nollan på tiotalens plats saknas. Räkna 200 + 4 = 204." },
+      ],
+      53: [
+        { mistake: "Att skriva 53 × 7 = 351", solution: "Till 350 ska 3 × 7 = 21 adderas, inte bara 1: 350 + 21 = 371." },
+        { mistake: "Att skriva 53 × 2 = 16", solution: "Nollan på tiotalens plats saknas. Räkna 100 + 6 = 106." },
+      ],
+      59: [
+        { mistake: "Att skriva 59 × 7 = 419", solution: "Från 420 ska hela sjuan subtraheras, inte bara 1: 420 − 7 = 413." },
+        { mistake: "Att skriva 59 × 9 = 540", solution: "Talet 540 är svaret på 60 × 9. Subtrahera också 9: 540 − 9 = 531." },
+      ],
+      69: [
+        { mistake: "Att skriva 69 × 3 = 27", solution: "Nollan på tiotalens plats saknas. Räkna 210 − 3 = 207." },
+        { mistake: "Att skriva 69 × 8 = 559", solution: "Från 560 ska hela åttan subtraheras, inte bara 1: 560 − 8 = 552." },
+      ],
+      73: [
+        { mistake: "Att skriva 73 × 7 = 491", solution: "Till 490 ska 3 × 7 = 21 adderas, inte bara 1: 490 + 21 = 511." },
+        { mistake: "Att skriva 73 × 4 = 282", solution: "Till 280 ska 3 × 4 = 12 adderas, inte bara 2: 280 + 12 = 292." },
+      ],
+      76: [
+        { mistake: "Att skriva 76 × 4 = 284", solution: "Fyra gånger 6 är 24, och de två tiotalen ska med: 280 + 24 = 304." },
+        { mistake: "Att skriva 76 × 9 = 694", solution: "Från 760 ska hela 76 subtraheras: 760 − 76 = 684." },
+      ],
+      78: [
+        { mistake: "Att skriva 78 × 9 = 72", solution: "Nollan på tiotalens plats saknas. Talet 702 har 7 hundratal, 0 tiotal och 2 ental." },
+        { mistake: "Att skriva 78 × 7 = 553", solution: "Från 560 ska 2 × 7 = 14 subtraheras: 560 − 14 = 546. Talet 553 är svaret på 79 × 7." },
+      ],
+      79: [
+        { mistake: "Att skriva 79 × 7 = 567", solution: "Talet 79 är mindre än 80. Sjuan ska därför subtraheras, inte adderas: 560 − 7 = 553." },
+        { mistake: "Att skriva 79 × 5 = 400", solution: "Talet 400 är svaret på 80 × 5. Subtrahera också 5: 400 − 5 = 395." },
+      ],
+      83: [
+        { mistake: "Att skriva 83 × 7 = 561", solution: "Till 560 ska 3 × 7 = 21 adderas, inte bara 1: 560 + 21 = 581." },
+        { mistake: "Att blanda ihop 83 × 8 = 664 och 83 × 9 = 747", solution: "Jämför med 80:ans tabell. Svaret på 80 × 8 är 640 och svaret på 80 × 9 är 720. Rätt svar ligger lite högre." },
+      ],
+      86: [
+        { mistake: "Att skriva 86 × 7 = 62", solution: "Nollan på tiotalens plats saknas. Räkna 560 + 42 = 602." },
+        { mistake: "Att skriva 86 × 4 = 324", solution: "Fyra gånger 6 är 24, och de två tiotalen ska med: 320 + 24 = 344." },
+      ],
+      89: [
+        { mistake: "Att skriva 89 × 9 = 81", solution: "Nollan på tiotalens plats saknas. Räkna 810 − 9 = 801." },
+        { mistake: "Att skriva 89 × 7 = 637", solution: "Talet 89 är mindre än 90. Sjuan ska därför subtraheras, inte adderas: 630 − 7 = 623." },
+      ],
+      91: [
+        { mistake: "Att skriva 91 × 7 = 631", solution: "Till 630 ska hela sjuan adderas, inte bara 1: 630 + 7 = 637." },
+        { mistake: "Att skriva 91 × 5 = 465", solution: "Talet 465 är svaret på 93 × 5. Räkna 450 + 5 = 455." },
+      ],
+      92: [
+        { mistake: "Att skriva 92 × 7 = 634", solution: "Till 630 ska 2 × 7 = 14 adderas, inte bara 4: 630 + 14 = 644." },
+        { mistake: "Att skriva 92 × 9 = 818", solution: "Från 920 ska hela 92 subtraheras: 920 − 92 = 828." },
+      ],
+      93: [
+        { mistake: "Att skriva 93 × 7 = 631", solution: "Till 630 ska 3 × 7 = 21 adderas, inte bara 1: 630 + 21 = 651." },
+        { mistake: "Att skriva 93 × 8 = 724", solution: "Till 720 ska 3 × 8 = 24 adderas, inte bara 4: 720 + 24 = 744." },
       ],
     }
 
@@ -72,6 +258,86 @@ const strategies: { [key: number]: string[] } = {
         "Använd dina fingrar: håll fingrarna i par och räkna med två",
         "Öva att dubbla tal i huvudet under dagen",
         "Säg högt: '2 gånger 5 är 5 plus 5, vilket är 10'",
+      ],
+      26: [
+        "Börja med 25:ans tabell och addera talet du multiplicerar med: 25 × 6 = 150, 26 × 6 = 156.",
+        "Lär dig 52, 104, 156, 208 och 260 först. De andra svaren får du genom att addera eller subtrahera 26.",
+      ],
+      34: [
+        "Lär dig 102, 204 och 306 först. De övriga svaren från 34 × 2 till 34 × 10 får du genom att addera eller subtrahera 34 en gång.",
+        "Räkna ut 34 × 9 som 102 × 3 = 306. Jämför sedan med 340 − 34 = 306.",
+      ],
+      38: [
+        "Uppskatta först med 40. Svaret på 38 × 9 ska vara 18 mindre än 360, alltså 342.",
+        "Räkna ut 38 × 3 = 114. Dubbelt så mycket är 38 × 6 = 228, och tre gånger så mycket är 38 × 9 = 342.",
+      ],
+      41: [
+        "Skriv 4:ans tabell och sätt talet du multiplicerar med efter varje svar. Skriv 3 efter 12 så får du 123. Skriv 8 efter 32 så får du 328.",
+        "Räkna ut 41 × 6 på två sätt. Både 240 + 6 och 123 + 123 blir 246.",
+      ],
+      43: [
+        "Lär dig de två kedjorna 43, 86, 172, 344 och 129, 258, 387. De ger sju av tabellens tio svar.",
+        "Räkna ut de tre svar som är kvar. Tio gånger 43 är 430, hälften av 430 är 215, och 258 + 43 = 301.",
+      ],
+      46: [
+        "Lär dig 46 × 5 = 230 som hållpunkt. Addera 46 så får du 276. Subtrahera 46 så får du 184.",
+        "Kontrollera svaren parvis. Talen 138 och 322 blir 460 tillsammans. Det blir också 184 och 276.",
+      ],
+      51: [
+        "Säg svaret i 50:ans tabell och addera talet du multiplicerar med: 50 × 9 = 450, 51 × 9 = 459.",
+        "Öva på 102, 204, 306 och 408 som en talföljd. Varje steg är 102.",
+      ],
+      53: [
+        "Lär dig 106, 212, 318 och 424 först. Addera 53 till varje svar så får du 159, 265, 371 och 477.",
+        "Uppskatta först med 50. Svaret på 53 × 9 ska vara lite större än 450. Det är 477.",
+      ],
+      59: [
+        "Tänk i minuter. Åtta timmar är 480 minuter. Åtta gånger 59 minuter är 8 minuter mindre, alltså 472 minuter.",
+        "Skriv 60:ans tabell från 60 till 600. Subtrahera 1 från det första svaret, 2 från det andra och fortsätt så till 600 − 10 = 590.",
+      ],
+      69: [
+        "Kontrollera sista siffran. Från 69 × 1 till 69 × 9 blir den 10 tillsammans med talet du multiplicerar med: 69 × 7 = 483 slutar på 3, och 3 + 7 = 10.",
+        "Räkna ut 69 × 2 = 138. Fördubbla svaret så får du 69 × 4 = 276, och fördubbla igen så får du 69 × 8 = 552.",
+      ],
+      73: [
+        "Använd 365 som hållpunkt. Addera 73 så får du 73 × 6 = 438. Subtrahera 73 så får du 73 × 4 = 292.",
+        "Räkna ut 73 × 3 = 219. Tre gånger så mycket är 73 × 9 = 657.",
+      ],
+      76: [
+        "Räkna ut svaret i 75:ans tabell och addera talet du multiplicerar med: 75 × 6 = 450, 76 × 6 = 456.",
+        "Använd 304 som hållpunkt. Subtrahera 76 så får du 76 × 3 = 228. Addera 76 så får du 76 × 5 = 380.",
+      ],
+      78: [
+        "Lär dig de fem första svaren: 78, 156, 234, 312 och 390. Addera 390 till vart och ett så får du de fem sista.",
+        "Uppskatta först med 80. Svaret på 78 × 8 ska vara 16 mindre än 640, alltså 624.",
+      ],
+      79: [
+        "Räkna ut priset för flera varor som kostar 79 kronor styck: två kostar 158 kronor, tre kostar 237 kronor och fem kostar 395 kronor.",
+        "Addera svarets sista siffra och talet du multiplicerar med. Från 79 × 1 till 79 × 9 ska summan bli 10: 79 × 8 = 632 ger 2 + 8 = 10.",
+      ],
+      83: [
+        "Lär dig 249, 498 och 747 först. De övriga svaren från 83 × 2 till 83 × 10 får du genom att addera eller subtrahera 83 en gång.",
+        "Uppskatta först med 80. Svaret på 83 × 4 ska vara lite större än 320. Det är 332.",
+      ],
+      86: [
+        "Fördubbla tre gånger: 86, 172, 344, 688. Det är svaren när du multiplicerar med 1, 2, 4 och 8.",
+        "Räkna ut 86 × 9 från två håll. Både 860 − 86 och 688 + 86 blir 774.",
+      ],
+      89: [
+        "Räkna ut 89 × 6 på två sätt. Både 540 − 6 och 600 − 66 blir 534.",
+        "Räkna ut priset för flera varor som kostar 89 kronor styck: två kostar 178 kronor, fyra kostar 356 kronor och fem kostar 445 kronor.",
+      ],
+      91: [
+        "Skriv 9:ans tabell och sätt talet du multiplicerar med efter varje svar. Skriv 2 efter 18 så får du 182. Skriv 9 efter 81 så får du 819.",
+        "Räkna dagar i perioder om 13 veckor: en period har 91 dagar, två har 182 dagar och tre har 273 dagar.",
+      ],
+      92: [
+        "Börja med hela hundratal och subtrahera 8 för varje grupp: 92 × 2 = 200 − 16 = 184 och 92 × 3 = 300 − 24 = 276.",
+        "Lär dig 92 × 5 = 460 som hållpunkt. Addera 92 så får du 552. Subtrahera 92 så får du 368.",
+      ],
+      93: [
+        "Räkna ut 93 × 3 = 279. Dubbelt så mycket är 93 × 6 = 558, och tre gånger så mycket är 93 × 9 = 837.",
+        "Räkna ut 93 × 4 på två sätt. Både 360 + 12 och 400 − 28 blir 372.",
       ],
     }
 
