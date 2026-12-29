@@ -487,7 +487,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Silverbröllop", detail: "Den 25:e bröllopsdagen kallas traditionellt 'silverbröllop'." },
       ],
       26: [
-        { context: "Bokstäver i det engelska alfabetet", detail: "Det engelska alfabetet har 26 bokstäver, från A till Ö i den engelska versionen." },
+        { context: "Bokstäver i det engelska alfabetet", detail: "Det engelska alfabetet har 26 bokstäver, från A till Z." },
         { context: "Ett maratons längd", detail: "Ett maraton är exakt 42,195 km, vilket motsvarar ungefär 26,2 miles." },
         { context: "Ben i en mänsklig fot", detail: "Enligt vedertagna anatomiska källor innehåller varje mänsklig fot 26 ben." },
       ],
@@ -754,7 +754,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, så dess tabell är helt enkelt dubbelt så stor som 13:ans tabell." },
-        { fact: "Alfabetets 26 bokstäver gör 26 till ett av de tal som förekommer oftast i vardagligt skriftspråk." },
+        { fact: "26 ligger mellan kvadrattalet 25 = 5² och kubiktalet 27 = 3³." },
       ],
       27: [
         { fact: "27 är en kub: 27 = 3 × 3 × 3, alltså 3³." },
