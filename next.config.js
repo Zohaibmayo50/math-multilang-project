@@ -186,6 +186,17 @@ const nextConfig = {
     ];
   },
   async headers() {
+    // Google hosts used by AdSense (app/components/shared/AdSenseScript.tsx)
+    const adHosts = [
+      'https://*.googlesyndication.com',
+      'https://*.doubleclick.net',
+      'https://*.googleadservices.com',
+      'https://*.googletagservices.com',
+      'https://*.adtrafficquality.google',
+      'https://*.google.com',
+      'https://*.gstatic.com',
+    ].join(' ');
+
     return [
       // -----------------------------------------------------------------------
       // 1. Security headers — applied to every response
@@ -198,7 +209,7 @@ const nextConfig = {
           { key: 'Referrer-Policy',         value: 'strict-origin-when-cross-origin' },
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-ancestors 'self';",
+            value: `default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ${adHosts}; frame-src 'self' ${adHosts}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https:; frame-ancestors 'self';`,
           },
         ],
       },

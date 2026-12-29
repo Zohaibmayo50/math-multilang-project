@@ -1,5 +1,6 @@
 import { i18n, type Locale } from '@/lib/i18n-config'
 import { rootMetadata } from '@/lib/root-metadata'
+import AdSenseScript from '@/app/components/shared/AdSenseScript'
 import '../globals.css'
 
 export const metadata = rootMetadata
@@ -18,6 +19,9 @@ export default async function LangLayout({
   return (
     // pt content is Brazilian Portuguese (matches Content-Language in next.config.js)
     <html lang={locale === 'pt' ? 'pt-BR' : locale}>
+      <head>
+        <AdSenseScript />
+      </head>
       <body className="antialiased bg-gray-50">
         {children}
       </body>
