@@ -10,6 +10,8 @@ interface UniversalPrintableExercisesProps {
   rangeEnd?: number
 }
 
+const TABLES = Array.from({ length: 100 }, (_, i) => i + 1)
+
 /** Replace {token} placeholders in a translation pattern string. */
 function fillTemplate(template: string, vars: Record<string, string | number>): string {
   return Object.entries(vars).reduce(
@@ -24,7 +26,9 @@ export default function UniversalPrintableExercises({ lang, rangeStart: defaultR
   const [selectedTable, setSelectedTable] = useState<number>(defaultRangeStart)
   const [questionCount, setQuestionCount] = useState<number>(20)
   const [includeAnswers, setIncludeAnswers] = useState<boolean>(false)
-  const [exerciseType, setExerciseType] = useState<'single' | 'mixed' | 'range'>('range')
+  const [exerciseType, setExerciseType] = useState<'single' | 'mixed' | 'range'>(
+    defaultRangeStart === defaultRangeEnd ? 'single' : 'range'
+  )
   const [rangeStart, setRangeStart] = useState<number>(defaultRangeStart)
   const [rangeEnd, setRangeEnd] = useState<number>(defaultRangeEnd)
   const printRef = useRef<HTMLDivElement>(null)
@@ -274,9 +278,9 @@ export default function UniversalPrintableExercises({ lang, rangeStart: defaultR
                     onChange={(e) => setSelectedTable(Number(e.target.value))}
                     className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none"
                   >
-                    {[...Array(11)].map((_, i) => (
-                      <option key={i + 2} value={i + 2}>
-                        {fillTemplate(t.singleTableOptionTemplate, { n: i + 2 })}
+                    {TABLES.map(n => (
+                      <option key={n} value={n}>
+                        {fillTemplate(t.singleTableOptionTemplate, { n })}
                       </option>
                     ))}
                   </select>
@@ -291,11 +295,16 @@ export default function UniversalPrintableExercises({ lang, rangeStart: defaultR
                     </label>
                     <select
                       value={rangeStart}
-                      onChange={(e) => setRangeStart(Number(e.target.value))}
+                      onChange={(e) => {
+                        const start = Number(e.target.value)
+                        setRangeStart(start)
+                        // The range must not end before it starts.
+                        setRangeEnd(end => Math.max(start, end))
+                      }}
                       className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none"
                     >
-                      {[...Array(11)].map((_, i) => (
-                        <option key={i + 2} value={i + 2}>{i + 2}</option>
+                      {TABLES.map(n => (
+                        <option key={n} value={n}>{n}</option>
                       ))}
                     </select>
                   </div>
@@ -308,9 +317,9 @@ export default function UniversalPrintableExercises({ lang, rangeStart: defaultR
                       onChange={(e) => setRangeEnd(Number(e.target.value))}
                       className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none"
                     >
-                      {[...Array(11)].map((_, i) => (
-                        <option key={i + 2} value={i + 2} disabled={i + 2 < rangeStart}>
-                          {i + 2}
+                      {TABLES.map(n => (
+                        <option key={n} value={n} disabled={n < rangeStart}>
+                          {n}
                         </option>
                       ))}
                     </select>

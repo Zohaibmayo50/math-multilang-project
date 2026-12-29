@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { shareImage } from './share-image'
 
 // Site-wide metadata defaults, shared by both root layouts:
 // app/(root)/layout.tsx (language selector) and app/[lang]/layout.tsx.
@@ -8,10 +9,19 @@ export const rootMetadata: Metadata = {
     template: '%s | Mathematives',
     default: 'Mathematives | Learn Multiplication Tables in Your Language'
   },
-  description: 'Learn multiplication tables in multiple languages. Interactive exercises, educational games, and printable worksheets for children.',
+  description: 'Learn multiplication tables in multiple languages. Interactive exercises, educational games, and printable worksheets for teachers, parents and children.',
   keywords: 'multiplication tables, çarpım tablosu, tablas de multiplicar, einmaleins, math learning',
   alternates: {
     canonical: '/',
+  },
+  openGraph: {
+    siteName: 'Mathematives',
+    type: 'website',
+    images: [shareImage],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [shareImage],
   },
   robots: {
     index: true,

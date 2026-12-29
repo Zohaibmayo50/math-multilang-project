@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { shareImage } from '@/lib/share-image'
 import { Metadata } from 'next'
 import type { ComponentType } from 'react'
 import UniversalHeader from '@/app/components/shared/UniversalHeader'
@@ -200,9 +201,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       locale: ogLocaleMap[locale],
       url: baseUrl,
       siteName: config.name,
+      images: [shareImage],
     },
     twitter: {
       card: 'summary_large_image',
+      images: [shareImage],
       title: meta.twitterTitle,
       description: meta.twitterDescription,
     },

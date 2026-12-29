@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import InfoLinks from '@/app/components/shared/InfoLinks'
 import { notFound } from 'next/navigation'
+import { shareImage } from '@/lib/share-image'
 import { Metadata } from 'next'
 import { i18n, Locale, topicSlugs, languageNames, siteConfig } from '@/lib/i18n-config'
 import { buildAlternatesMetadata } from '@/lib/url-helpers'
@@ -739,9 +740,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: 'Mathematives',
       locale: lang,
       type: 'website',
+      images: [shareImage],
     },
     twitter: {
       card: 'summary_large_image',
+      images: [shareImage],
       title: meta.title,
       description: meta.description,
     }
