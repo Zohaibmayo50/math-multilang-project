@@ -71,6 +71,7 @@ import LearningPathsId from '@/app/components/id/LearningPaths'
 import UniversalPracticePreview from '@/app/components/shared/UniversalPracticePreview'
 import UniversalGamesSection from '@/app/components/shared/UniversalGamesSection'
 import UniversalPrintableExercises from '@/app/components/shared/UniversalPrintableExercises'
+import AllTablesIndex from '@/app/components/shared/AllTablesIndex'
 
 import AudienceSection from '@/app/components/AudienceSection'
 import AudienceSectionEs from '@/app/components/es/AudienceSection'
@@ -329,6 +330,7 @@ export default async function TopicHomePage({ params }: PageProps) {
         <UniversalPracticePreview lang={locale} rangeStart={1} rangeEnd={100} />
         <UniversalGamesSection lang={locale} />
         <UniversalPrintableExercises lang={locale} />
+        <AllTablesIndex lang={locale} heading={collectionSchema.name} />
         <DefinitionSection />
         <WhyItMatters />
         <HowToLearn />

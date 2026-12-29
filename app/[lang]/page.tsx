@@ -765,6 +765,11 @@ export default async function LanguageHub({ params }: PageProps) {
   const topics = topicMetadata[lang]
   const hub = hubContent[lang]
   const availableTopics = topics.filter(t => t.status === 'available')
+  // popularLabels covers 1-10; 11-20 follow the same wording as the label for 10.
+  const tableLabels = [
+    ...hub.popularLabels,
+    ...Array.from({ length: 10 }, (_, i) => hub.popularLabels[9].replace('10', String(i + 11))),
+  ]
 
   const config = siteConfig[lang]
   
@@ -949,7 +954,7 @@ export default async function LanguageHub({ params }: PageProps) {
             {hub.popularDesc}
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
-            {hub.popularLabels.map((label, index) => (
+            {tableLabels.map((label, index) => (
               <Link
                 key={index}
                 href={`/${lang}/${topicSlugs[lang]}/${index + 1}`}
