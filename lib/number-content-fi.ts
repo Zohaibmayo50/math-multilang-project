@@ -24,6 +24,26 @@ const meanings: { [key: number]: string } = {
       19: "Luvulla 19 kertomista ei voi johtaa muista tauluista, koska 19 on alkuluku. On kuitenkin erittäin käytännöllistä ajatella 19 muodossa 20-1: kerro luku 20:llä ja vähennä itse luku. Tämä strategia tekee 19-taulun laskemisesta mielessä paljon helpompaa.",
       20: "Luvulla 20 kertominen on luonnollinen jatke 10-taululle. Kun kerrot minkä tahansa luvun 20:llä, voit kertoa sen 10:llä ja kaksinkertaistaa tuloksen. Tai lisää vain nolla loppuun ja kaksinkertaista. 20-taulua käytetään jatkuvasti rahalaskuissa (20 euroa) ja mittauksissa (20 metriä, 20 kilogrammaa).",
       // Continues for numbers 21-100...
+      26: "Luku 26 on puolet luvusta 52. Siksi kaksi 26 alkion ryhmää on 52 ja neljä ryhmää on 104.",
+      32: "Luvun 32 saat, kun kaksinkertaistat luvun 2 neljä kertaa: 4, 8, 16, 32.",
+      35: "Kaksi 35 alkion ryhmää on 70. Siksi 35 × 6 on sama kuin 70 × 3 = 210.",
+      38: "Luku 38 on 2 pienempi kuin 40. Siksi 38 × 5 = 190 on 10 pienempi kuin 200.",
+      47: "Luku 47 on 3 pienempi kuin 50. Siksi 47 × 2 = 94 on 6 pienempi kuin 100.",
+      52: "Neljä 52 alkion ryhmää on 208, siis hieman yli 200.",
+      60: "Luku 60 on 6 kymmentä. Siksi 60 × 7 on 42 kymmentä eli 420.",
+      64: "Luku 64 on 8 × 8. Shakkilaudalla on 64 ruutua: 8 riviä ja jokaisella rivillä 8 ruutua.",
+      66: "Luku 66 on 6 × 11. Siksi 66 × 2 on 12 × 11 = 132.",
+      72: "Viisi 72 alkion ryhmää on 360 ja kymmenen ryhmää on 720.",
+      76: "Luku 76 on 4 × 19. Kun kaksinkertaistat luvun 19, saat 38. Kun kaksinkertaistat sen, saat 76.",
+      78: "Luku 78 on 3 × 26. Siksi 78 × 3 on 9 × 26 = 234.",
+      85: "Kaksi 85 alkion ryhmää on 170. Siksi 85 × 4 = 340 ja 85 × 8 = 680.",
+      86: "Luku 86 on kaksi kertaa 43. Siksi 86 × 3 on kaksi kertaa 129 eli 258.",
+      90: "Luku 90 on 9 kymmentä. Siksi 90 × 6 on 54 kymmentä eli 540.",
+      91: "Luku 91 on 90 + 1. Siksi 91 × 3 on 270 + 3 = 273.",
+      92: "Luku 92 on 8 pienempi kuin 100. Siksi 92 × 3 = 276 on 24 pienempi kuin 300.",
+      97: "Luku 97 on 3 pienempi kuin 100. Siksi 97 × 4 = 388 on 12 pienempi kuin 400.",
+      99: "Luku 99 on 1 pienempi kuin 100. Siksi 99 × 6 = 594 on 6 pienempi kuin 600.",
+      100: "Luku 100 on 10 × 10. Laskun 100 × 7 tulos on 7 sataa eli 700.",
     }
 
 const importance: { [key: number]: string } = {
@@ -31,6 +51,15 @@ const importance: { [key: number]: string } = {
       2: "Kertotaulu 2 on yleensä ensimmäinen todellinen kertotaulu, jonka oppilaat oppivat, ja tällä on hyvä syy. Kaksinkertaistaminen on luonnollinen käsite, jonka lapset kohtaavat päivittäin. Tämän taulun oppiminen tekee mielen aritmetiikasta paljon nopeampaa ja valmistaa oppilaita parillisiin lukuihin, murtolukuihin (puolikkaat) ja perusjakoon. Monet oppilaat pitävät sitä helpoimpana tauluna, mikä luo luottamusta monimutkaisempiin tauluihin.",
       3: "Kertotaulu 3 täyttää aukon yksinkertaisten ja monimutkaisten taulujen välillä. Se vaatii oppilaita menemään yksinkertaisen kaksinkertaistamisen yli ja tunnistamaan uusia kuvioita. Tämä taulu esiintyy jatkuvasti tosielämän yhteyksissä, kuten laskeminen kolmen ryhmissä, kolmiomuotojen ymmärtäminen ja ajan kanssa työskentely (kolme ajanjaksoa päivässä). Oppilaat, jotka oppivat 3-taulun, osoittavat hallitsevansa abstraktin laskemisen.",
       // Additional importance entries for other numbers...
+      26: "Puolessa vuodessa on noin 26 viikkoa. Jos säästät 5 euroa viikossa, 26 viikossa kertyy 26 × 5 = 130 euroa.",
+      35: "Viidessä viikossa on 35 päivää. Kolme tällaista jaksoa on 35 × 3 = 105 päivää.",
+      52: "Vuodessa on 52 viikkoa ja yksi päivä, karkausvuonna 52 viikkoa ja kaksi päivää. Jos säästät 4 euroa viikossa, 52 viikossa kertyy 52 × 4 = 208 euroa.",
+      60: "Tunnissa on 60 minuuttia ja minuutissa 60 sekuntia. Kahdeksan tuntia on 60 × 8 = 480 minuuttia.",
+      72: "Kolmessa vuorokaudessa on 72 tuntia. Neljä tällaista jaksoa on 72 × 4 = 288 tuntia eli 12 vuorokautta.",
+      90: "Suora kulma on 90 astetta. Neljä suoraa kulmaa on 90 × 4 = 360 astetta eli täysi kierros.",
+      91: "Kolmessatoista viikossa on 91 päivää. Kaksi tällaista jaksoa on 91 × 2 = 182 päivää eli noin puoli vuotta.",
+      99: "Jos yksi tuote maksaa 99 euroa, neljä tuotetta maksaa 99 × 4 = 396 euroa.",
+      100: "Metrissä on 100 senttimetriä ja eurossa 100 senttiä. Kuusi metriä on 100 × 6 = 600 senttimetriä.",
     }
 
 const patterns: { [key: number]: PatternItem[] } = {
@@ -50,6 +79,86 @@ const patterns: { [key: number]: PatternItem[] } = {
         { title: "Pariton-Parillinen Vuorottelu", description: "Tulokset vuorottelevat: pariton (3), parillinen (6), pariton (9), parillinen (12), luoden ennustettavan rytmin." },
       ],
       // Additional patterns for other numbers follow the same structure...
+      26: [
+        { title: "Joka toinen tulos on myös kertotaulussa 52", description: "Laskujen 26 × 2, 26 × 4, 26 × 6 ja 26 × 8 tulokset ovat 52, 104, 156 ja 208." },
+        { title: "Kolme tulosta 78:n välein", description: "Laskujen 26 × 3, 26 × 6 ja 26 × 9 tulokset ovat 78, 156 ja 234. Jokainen on 78 suurempi kuin edellinen." },
+      ],
+      32: [
+        { title: "Ketju 32, 64, 128, 256", description: "Jokainen luku on kaksi kertaa niin suuri kuin edellinen. Ne ovat laskujen 32 × 1, 32 × 2, 32 × 4 ja 32 × 8 tulokset." },
+        { title: "Joka kolmas tulos jää hieman alle täysien satojen", description: "Tulos 32 × 3 = 96 on 4 pienempi kuin 100. Tulos 32 × 6 = 192 on 8 pienempi kuin 200. Tulos 32 × 9 = 288 on 12 pienempi kuin 300." },
+      ],
+      35: [
+        { title: "Viimeinen numero on 0 tai 5", description: "Kun kerrot parillisella luvulla, tulos päättyy numeroon 0. Kun kerrot parittomalla luvulla, tulos päättyy numeroon 5: 35 × 4 = 140 ja 35 × 7 = 245." },
+        { title: "Viisi kertaa kertotaulun 7 tulos", description: "Tulos 7 × 6 = 42 viisi kertaa on 35 × 6 = 210. Tulos 7 × 8 = 56 viisi kertaa on 35 × 8 = 280." },
+      ],
+      38: [
+        { title: "Kymmenet kasvavat neljällä, ykköset pienenevät kahdella", description: "Tuloksissa 38, 76, 114, 152 ja 190 on 3, 7, 11, 15 ja 19 kymmentä. Ykköset ovat 8, 6, 4, 2 ja 0." },
+        { title: "Kaksi kertaa kertotaulun 19 tulos", description: "Tulos 19 × 4 = 76 kaksinkertaistettuna on 38 × 4 = 152. Tulos 19 × 7 = 133 kaksinkertaistettuna on 38 × 7 = 266." },
+      ],
+      47: [
+        { title: "Parillisella luvulla kerrottaessa tulos jää hieman alle täysien satojen", description: "Laskujen 47 × 2, 47 × 4, 47 × 6 ja 47 × 8 tulokset ovat 94, 188, 282 ja 376. Täysiin satoihin puuttuu 6, 12, 18 ja 24." },
+        { title: "Tulosparit, joiden summa on 470", description: "Jos kahden luvun summa on 10, niiden tulosten summa on 470: 47 × 3 + 47 × 7 = 141 + 329 = 470." },
+      ],
+      52: [
+        { title: "Parillisissa laskuissa loppuosa kasvaa neljällä", description: "Laskujen 52 × 2, 52 × 4, 52 × 6 ja 52 × 8 tulokset ovat 104, 208, 312 ja 416. Satoja on 1, 2, 3 ja 4, ja loppuosa on 4, 8, 12 ja 16." },
+        { title: "Kortit useassa korttipakassa", description: "Tavallisessa korttipakassa on 52 korttia ilman jokereita. Kolmessa pakassa on 52 × 3 = 156 korttia." },
+      ],
+      60: [
+        { title: "Kertotaulun 6 tulos ja nolla perään", description: "Tuloksesta 6 × 4 = 24 saat 60 × 4 = 240. Tuloksesta 6 × 9 = 54 saat 60 × 9 = 540." },
+        { title: "Joka viides tulos on täysiä satoja", description: "Laskun 60 × 5 tulos on 300 ja laskun 60 × 10 tulos on 600." },
+      ],
+      64: [
+        { title: "Ketju 64, 128, 256, 512", description: "Jokainen luku on kaksi kertaa niin suuri kuin edellinen. Ne ovat laskujen 64 × 1, 64 × 2, 64 × 4 ja 64 × 8 tulokset." },
+        { title: "Kaksi kertaa kertotaulun 32 tulos", description: "Tulos 32 × 3 = 96 kaksinkertaistettuna on 64 × 3 = 192. Tulos 32 × 9 = 288 kaksinkertaistettuna on 64 × 9 = 576." },
+      ],
+      66: [
+        { title: "Joka kolmas tulos jää hieman alle täysien satojen", description: "Tulos 66 × 3 = 198 on 2 pienempi kuin 200. Tulos 66 × 6 = 396 on 4 pienempi kuin 400. Tulos 66 × 9 = 594 on 6 pienempi kuin 600." },
+        { title: "Tulosparit, joiden summa on 660", description: "Jos kahden luvun summa on 10, niiden tulosten summa on 660: 66 × 2 + 66 × 8 = 132 + 528 = 660." },
+      ],
+      72: [
+        { title: "Kymmenet kasvavat seitsemällä, ykköset kahdella", description: "Tuloksissa 72, 144, 216 ja 288 on 7, 14, 21 ja 28 kymmentä. Ykköset ovat 2, 4, 6 ja 8." },
+        { title: "Kuusi kertaa kertotaulun 12 tulos", description: "Tulos 12 × 3 = 36 kuusi kertaa on 72 × 3 = 216. Tulos 12 × 7 = 84 kuusi kertaa on 72 × 7 = 504." },
+      ],
+      76: [
+        { title: "Kertotaulun 75 tulos plus luku, jolla kerrot", description: "Laskusta 75 × 4 = 300 saat 76 × 4 = 304. Laskusta 75 × 8 = 600 saat 76 × 8 = 608." },
+        { title: "Tulosparit, joiden summa on 760", description: "Jos kahden luvun summa on 10, niiden tulosten summa on 760: 76 × 3 + 76 × 7 = 228 + 532 = 760." },
+      ],
+      78: [
+        { title: "Kaksi kertaa kertotaulun 39 tulos", description: "Tulos 39 × 5 = 195 kaksinkertaistettuna on 78 × 5 = 390. Tulos 39 × 8 = 312 kaksinkertaistettuna on 78 × 8 = 624." },
+        { title: "Viisi viimeistä tulosta ovat 390 suurempia kuin viisi ensimmäistä", description: "Tulokseen 78 × 2 = 156 lisätään 390, niin saadaan 78 × 7 = 546. Tulokseen 78 × 4 = 312 lisätään 390, niin saadaan 78 × 9 = 702." },
+      ],
+      85: [
+        { title: "Viisi kertaa kertotaulun 17 tulos", description: "Tulos 17 × 3 = 51 viisi kertaa on 85 × 3 = 255. Tulos 17 × 9 = 153 viisi kertaa on 85 × 9 = 765." },
+        { title: "Kaksi tulosta lähellä täysiä satoja", description: "Tulos 85 × 6 = 510 on 10 suurempi kuin 500. Tulos 85 × 7 = 595 on 5 pienempi kuin 600." },
+      ],
+      86: [
+        { title: "Kaksi kertaa kertotaulun 43 tulos", description: "Tulos 43 × 5 = 215 kaksinkertaistettuna on 86 × 5 = 430. Tulos 43 × 7 = 301 kaksinkertaistettuna on 86 × 7 = 602." },
+        { title: "Tulosparit, joiden summa on 860", description: "Jos kahden luvun summa on 10, niiden tulosten summa on 860: 86 × 2 + 86 × 8 = 172 + 688 = 860." },
+      ],
+      90: [
+        { title: "Sadat kasvavat yhdellä, kymmenet pienenevät yhdellä", description: "Tuloksissa 180, 270, 360 ja 450 satojen numero on 1, 2, 3 ja 4. Kymmenien numero on 8, 7, 6 ja 5. Kuvio jatkuu lukuun 810 asti." },
+        { title: "Kertotaulun 100 tulos miinus kertotaulun 10 tulos", description: "Laske 90 × 3 = 300 − 30 = 270. Laske 90 × 8 = 800 − 80 = 720." },
+      ],
+      91: [
+        { title: "Viimeinen numero on luku, jolla kerrot", description: "Tämä pätee laskuissa 91 × 1 – 91 × 9: 91 × 4 = 364, 91 × 6 = 546 ja 91 × 9 = 819." },
+        { title: "Alkuosa on kertotaulun 9 tulos", description: "Tuloksessa 455 viimeisen numeron edessä on 45, joka on 9 × 5. Tuloksessa 728 viimeisen numeron edessä on 72, joka on 9 × 8." },
+      ],
+      92: [
+        { title: "Neljä kertaa kertotaulun 23 tulos", description: "Tulos 23 × 3 = 69 neljä kertaa on 92 × 3 = 276. Tulos 23 × 8 = 184 neljä kertaa on 92 × 8 = 736." },
+        { title: "Kymmenet kasvavat yhdeksällä, ykköset kahdella", description: "Tuloksissa 92, 184, 276 ja 368 on 9, 18, 27 ja 36 kymmentä. Ykköset ovat 2, 4, 6 ja 8." },
+      ],
+      97: [
+        { title: "Ero täysiin satoihin kasvaa kolmella", description: "Tuloksista 97, 194, 291 ja 388 puuttuu 3, 6, 9 ja 12 täysiin satoihin." },
+        { title: "Ensimmäinen numero on 1 pienempi kuin luku, jolla kerrot", description: "Tulos 97 × 6 = 582 alkaa numerolla 5. Tulos 97 × 9 = 873 alkaa numerolla 8. Tämä pätee laskuissa 97 × 2 – 97 × 10." },
+      ],
+      99: [
+        { title: "Kymmenien numero on 9", description: "Tämä pätee laskuissa 99 × 2 – 99 × 10. Esimerkiksi tuloksissa 198, 297, 396 ja 495 keskimmäinen numero on 9." },
+        { title: "Ensimmäisen ja viimeisen numeron summa on 9", description: "Tuloksessa 297 summa on 2 + 7 = 9. Tuloksessa 693 summa on 6 + 3 = 9. Tämä pätee laskuissa 99 × 2 – 99 × 10." },
+      ],
+      100: [
+        { title: "Kaksi nollaa luvun perään", description: "Kirjoita kaksi nollaa sen luvun perään, jolla kerrot: 100 × 4 = 400, 100 × 9 = 900 ja 100 × 10 = 1000." },
+        { title: "Apu kertotauluihin 99 ja 101", description: "Tuloksesta 100 × 8 = 800 saat 99 × 8 = 800 − 8 = 792 ja 101 × 8 = 800 + 8 = 808." },
+      ],
     }
 
 const mistakes: { [key: number]: MistakeItem[] } = {
@@ -62,6 +171,86 @@ const mistakes: { [key: number]: MistakeItem[] } = {
         { mistake: "Sekaannus suurilla luvuilla", solution: "Hajota: 2×8 on VAIN 8+8. Kaksinkertaistaminen on yksinkertainen yhteenlasku." },
       ],
       // Additional mistakes for other numbers follow the same pattern...
+      26: [
+        { mistake: "Virheellinen tulos: 26 × 6 = 126", solution: "Lukuun 120 lisätään 6 × 6 = 36, ei vain 6. Oikein on 120 + 36 = 156." },
+        { mistake: "Tulokset 26 × 7 = 182 ja 26 × 8 = 208 menevät sekaisin", solution: "Vertaa kertotauluun 25: 25 × 7 = 175 ja 25 × 8 = 200. Oikea tulos on hieman suurempi." },
+      ],
+      32: [
+        { mistake: "Virheellinen tulos: 32 × 7 = 214", solution: "Lukuun 210 lisätään 2 × 7 = 14, ei vain 4. Oikein on 210 + 14 = 224." },
+        { mistake: "Virheellinen tulos: 32 × 9 = 278", solution: "Lukuun 270 lisätään 2 × 9 = 18, ei vain 8. Oikein on 270 + 18 = 288." },
+      ],
+      35: [
+        { mistake: "Virheellinen tulos: 35 × 3 = 95", solution: "Lukuun 90 lisätään 5 × 3 = 15, ei vain 5. Oikein on 90 + 15 = 105." },
+        { mistake: "Virheellinen tulos: 35 × 9 = 325", solution: "Luvusta 350 vähennetään koko 35. Oikein on 350 − 35 = 315." },
+      ],
+      38: [
+        { mistake: "Virheellinen tulos: 38 × 8 = 312", solution: "Luvusta 320 vähennetään 2 × 8 = 16, ei vain 8. Oikein on 320 − 16 = 304." },
+        { mistake: "Virheellinen tulos: 38 × 9 = 332", solution: "Luvusta 380 vähennetään 38. Oikein on 380 − 38 = 342." },
+      ],
+      47: [
+        { mistake: "Virheellinen tulos: 47 × 7 = 289", solution: "Lukuun 280 lisätään 7 × 7 = 49, ei vain 9. Oikein on 280 + 49 = 329." },
+        { mistake: "Virheellinen tulos: 47 × 9 = 433", solution: "Luvusta 470 vähennetään 47. Oikein on 470 − 47 = 423." },
+      ],
+      52: [
+        { mistake: "Virheellinen tulos: 52 × 9 = 458", solution: "Lukuun 450 lisätään 2 × 9 = 18, ei vain 8. Oikein on 450 + 18 = 468." },
+        { mistake: "Virheellinen tulos: 52 × 6 = 302", solution: "Lukuun 300 lisätään 2 × 6 = 12, ei vain 2. Oikein on 300 + 12 = 312." },
+      ],
+      60: [
+        { mistake: "Virheellinen tulos: 60 × 5 = 30", solution: "Luku 30 on kymmenien määrä. Kolmekymmentä kymmentä on 300." },
+        { mistake: "Virheellinen tulos: 60 × 10 = 6000", solution: "Luvussa 60 on yksi nolla ja luvussa 10 on yksi nolla. Numeron 6 perään tulee siis kaksi nollaa: 600." },
+      ],
+      64: [
+        { mistake: "Virheellinen tulos: 64 × 7 = 428", solution: "Lukuun 420 lisätään 4 × 7 = 28, ei vain 8. Oikein on 420 + 28 = 448." },
+        { mistake: "Virheellinen tulos: 64 × 6 = 364", solution: "Lukuun 360 lisätään 4 × 6 = 24, ei vain 4. Oikein on 360 + 24 = 384." },
+      ],
+      66: [
+        { mistake: "Virheellinen tulos: 66 × 7 = 426", solution: "Lukuun 420 lisätään 6 × 7 = 42, ei vain 6. Oikein on 420 + 42 = 462." },
+        { mistake: "Virheellinen tulos: 66 × 8 = 582", solution: "Kaksi viimeistä numeroa ovat vaihtaneet paikkaa. Oikein on 480 + 48 = 528." },
+      ],
+      72: [
+        { mistake: "Virheellinen tulos: 72 × 7 = 54", solution: "Kymmenien paikalta puuttuu nolla. Oikein on 490 + 14 = 504." },
+        { mistake: "Virheellinen tulos: 72 × 9 = 638", solution: "Luvusta 720 vähennetään 72. Oikein on 720 − 72 = 648." },
+      ],
+      76: [
+        { mistake: "Virheellinen tulos: 76 × 6 = 426", solution: "Lukuun 420 lisätään 6 × 6 = 36, ei vain 6. Oikein on 420 + 36 = 456." },
+        { mistake: "Virheellinen tulos: 76 × 8 = 68", solution: "Kymmenien paikalta puuttuu nolla. Luvussa 608 on 6 sataa, 0 kymmentä ja 8 ykköstä." },
+      ],
+      78: [
+        { mistake: "Virheellinen tulos: 78 × 6 = 474", solution: "Luvusta 480 vähennetään 2 × 6 = 12, ei vain 6. Oikein on 480 − 12 = 468." },
+        { mistake: "Virheellinen tulos: 78 × 3 = 214", solution: "Lukuun 210 lisätään 8 × 3 = 24, ei vain 4. Oikein on 210 + 24 = 234." },
+      ],
+      85: [
+        { mistake: "Virheellinen tulos: 85 × 5 = 405", solution: "Lukuun 400 lisätään 5 × 5 = 25, ei vain 5. Oikein on 400 + 25 = 425." },
+        { mistake: "Virheellinen tulos: 85 × 8 = 645", solution: "Lukuun 640 lisätään 5 × 8 = 40, ei vain 5. Oikein on 640 + 40 = 680." },
+      ],
+      86: [
+        { mistake: "Virheellinen tulos: 86 × 6 = 486", solution: "Lukuun 480 lisätään 6 × 6 = 36, ei vain 6. Oikein on 480 + 36 = 516." },
+        { mistake: "Virheellinen tulos: 86 × 9 = 784", solution: "Luvusta 860 vähennetään 86. Oikein on 860 − 86 = 774." },
+      ],
+      90: [
+        { mistake: "Virheellinen tulos: 90 × 7 = 63", solution: "Luku 63 on kymmenien määrä. Tulos on 630." },
+        { mistake: "Tulokset 90 × 8 = 720 ja 90 × 9 = 810 menevät sekaisin", solution: "Vertaa täysiin satoihin: 800 − 80 = 720 ja 900 − 90 = 810." },
+      ],
+      91: [
+        { mistake: "Virheellinen tulos: 91 × 6 = 541", solution: "Lukuun 540 lisätään 6, ei 1. Oikein on 540 + 6 = 546." },
+        { mistake: "Virheellinen tulos: 91 × 8 = 782", solution: "Viimeisen numeron pitää olla 8. Oikein on 720 + 8 = 728." },
+      ],
+      92: [
+        { mistake: "Virheellinen tulos: 92 × 6 = 542", solution: "Lukuun 540 lisätään 2 × 6 = 12, ei vain 2. Oikein on 540 + 12 = 552." },
+        { mistake: "Virheellinen tulos: 92 × 8 = 726", solution: "Lukuun 720 lisätään 2 × 8 = 16, ei vain 6. Oikein on 720 + 16 = 736." },
+      ],
+      97: [
+        { mistake: "Virheellinen tulos: 97 × 7 = 693", solution: "Luku 693 on laskun 99 × 7 tulos. Luvusta 700 vähennetään 3 × 7 = 21. Oikein on 700 − 21 = 679." },
+        { mistake: "Virheellinen tulos: 97 × 5 = 495", solution: "Luku 495 on laskun 99 × 5 tulos. Luvusta 500 vähennetään 3 × 5 = 15. Oikein on 500 − 15 = 485." },
+      ],
+      99: [
+        { mistake: "Virheellinen tulos: 99 × 5 = 499", solution: "Luvusta 500 vähennetään 5, ei 1. Oikein on 500 − 5 = 495." },
+        { mistake: "Virheellinen tulos: 99 × 8 = 892", solution: "Tuloksen pitää olla hieman pienempi kuin 800. Oikein on 800 − 8 = 792." },
+      ],
+      100: [
+        { mistake: "Virheellinen tulos: 100 × 10 = 10000", solution: "Luvussa 100 on kaksi nollaa ja luvussa 10 on yksi. Numeron 1 perään tulee siis kolme nollaa: 1000." },
+        { mistake: "Virheellinen tulos: 100 × 5 = 50", solution: "Luku 50 on laskun 10 × 5 tulos. Luvussa 100 on kaksi nollaa, joten tulos on 500." },
+      ],
     }
 
 const strategies: { [key: number]: string[] } = {
@@ -78,6 +267,86 @@ const strategies: { [key: number]: string[] } = {
         "Sano ääneen: '2 kertaa 5 on 5 plus 5, mikä on 10'",
       ],
       // Additional strategies for other numbers...
+      26: [
+        "Laske ensin luvulla 25 ja lisää luku, jolla kerrot: 25 × 4 = 100, 26 × 4 = 104.",
+        "Kaksinkertaista kertotaulun 13 tulos: 13 × 8 = 104, 26 × 8 = 208.",
+      ],
+      32: [
+        "Opettele ketju 32, 64, 128, 256. Laske sen avulla muita tuloksia: 32 × 5 = 128 + 32 = 160.",
+        "Arvioi ensin luvulla 30. Laskun 32 × 6 tuloksen pitää olla hieman suurempi kuin 180. Se on 192.",
+      ],
+      35: [
+        "Opettele ensin tulokset 70, 140, 210, 280 ja 350. Muut tulokset saat lisäämällä tai vähentämällä 35.",
+        "Kerro luvulla 70 ja puolita tulos: 70 × 9 = 630, 35 × 9 = 315.",
+      ],
+      38: [
+        "Laske ensin luvulla 40 ja vähennä kaksi kertaa luku, jolla kerrot: 38 × 3 = 120 − 6 = 114.",
+        "Tarkista laskut 38 × 4 ja 38 × 6 yhdessä. Niiden tulosten summa on 152 + 228 = 380.",
+      ],
+      47: [
+        "Opettele 47 × 5 = 235. Lisää 47, niin saat 282. Vähennä 47, niin saat 188.",
+        "Laske 47 × 8 kaksinkertaistamalla luku 47 kolme kertaa: 94, 188, 376.",
+      ],
+      52: [
+        "Kerro ensin luvulla 50 ja lisää kaksi kertaa luku, jolla kerrot: 52 × 7 = 350 + 14 = 364.",
+        "Laske, paljonko viikkosumma on 52 viikossa: 3 euroa viikossa on 156 euroa ja 10 euroa viikossa on 520 euroa.",
+      ],
+      60: [
+        "Muunna tunteja minuuteiksi: 2 tuntia on 120 minuuttia, 5 tuntia on 300 minuuttia ja 9 tuntia on 540 minuuttia.",
+        "Sano tulos ensin kymmeninä: 60 × 3 on 18 kymmentä eli 180.",
+      ],
+      64: [
+        "Laske ketjun luvuista muita tuloksia: 64 × 3 = 128 + 64 = 192 ja 64 × 6 = 256 + 128 = 384.",
+        "Tarkista 64 × 5 puolittamalla luku 640. Tulos on 320.",
+      ],
+      66: [
+        "Kerro ensin luvulla 6 ja sitten luvulla 11: 4 × 6 = 24, 24 × 11 = 264.",
+        "Opettele ensin 198, 396 ja 594. Lisää tai vähennä 66, niin saat viereiset tulokset.",
+      ],
+      72: [
+        "Käytä apuna tulosta 72 × 5 = 360. Lisää 72, niin saat 432. Vähennä 72, niin saat 288.",
+        "Kerro ensin luvulla 70 ja lisää kaksi kertaa luku, jolla kerrot: 72 × 8 = 560 + 16 = 576.",
+      ],
+      76: [
+        "Arvioi ensin luvulla 80. Tulos 76 × 5 = 380 on 20 pienempi kuin 400.",
+        "Laske taaksepäin luvusta 760: 760 − 76 = 684 on laskun 76 × 9 tulos, ja 684 − 76 = 608 on laskun 76 × 8 tulos.",
+      ],
+      78: [
+        "Kerro ensin luvulla 80 ja vähennä kaksi kertaa luku, jolla kerrot: 78 × 4 = 320 − 8 = 312.",
+        "Opettele viisi ensimmäistä tulosta: 78, 156, 234, 312 ja 390. Lisää jokaiseen 390, niin saat viisi viimeistä.",
+      ],
+      85: [
+        "Opettele ensin tulokset 170, 340, 510, 680 ja 850. Muut tulokset saat lisäämällä tai vähentämällä 85.",
+        "Tarkista viimeinen numero. Kun kerrot parittomalla luvulla, sen pitää olla 5. Kun kerrot parillisella luvulla, sen pitää olla 0.",
+      ],
+      86: [
+        "Opettele 86 × 7 = 602. Vähennä 86, niin saat 516. Lisää 86, niin saat 688.",
+        "Arvioi ensin luvulla 90. Tulos 86 × 5 = 430 on 20 pienempi kuin 450.",
+      ],
+      90: [
+        "Laske peliaikoja. Jalkapallo-ottelun varsinainen peliaika on 90 minuuttia, joten kolme ottelua on 270 minuuttia.",
+        "Tarkista tulos laskemalla satojen ja kymmenien numerot yhteen. Summan pitää olla 9: tuloksessa 540 se on 5 + 4 = 9.",
+      ],
+      91: [
+        "Kirjoita kertotaulun 9 tulokset ja lisää jokaisen perään luku, jolla kerrot. Kirjoita luvun 27 perään 3, niin saat 273.",
+        "Laske 91 × 7 kahdella tavalla: 630 + 7 = 637 ja 700 − 63 = 637.",
+      ],
+      92: [
+        "Kerro ensin luvulla 100 ja vähennä kahdeksan kertaa luku, jolla kerrot: 92 × 5 = 500 − 40 = 460.",
+        "Tarkista laskut 92 × 3 ja 92 × 7 yhdessä. Niiden tulosten summa on 276 + 644 = 920.",
+      ],
+      97: [
+        "Laske sadat ja loppuosa erikseen. Laskussa 97 × 8 satoja on 7 ja loppuosa on 100 − 24 = 76, joten tulos on 776.",
+        "Kirjoita täydet sadat luvusta 100 lukuun 1000. Vähennä ensimmäisestä 3, toisesta 6 ja jatka näin, kunnes saat 1000 − 30 = 970.",
+      ],
+      99: [
+        "Kirjoita laskun 99 × 7 tulos numero kerrallaan. Ensimmäinen numero on 7 − 1 = 6, keskimmäinen on 9 ja viimeinen on 10 − 7 = 3. Tulos on 693.",
+        "Laske ostoksia, kun yksi tuote maksaa 99 euroa: kaksi maksaa 198 euroa ja viisi maksaa 495 euroa.",
+      ],
+      100: [
+        "Muunna euroja senteiksi: 3 euroa on 300 senttiä ja 8 euroa on 800 senttiä.",
+        "Laske kertotaulua 50 puolittamalla: 100 × 6 = 600, 50 × 6 = 300.",
+      ],
     }
 
 export function getNumberMeaning(n: number): string | null {
@@ -227,7 +496,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Hopeahäät", detail: "25-vuotishäitä kutsutaan perinteisesti 'hopeahäiksi'." },
       ],
       26: [
-        { context: "Kirjaimet englannin aakkosissa", detail: "Englannin aakkosissa on 26 kirjainta, A:sta Ö:hön asti englanninkielisessä versiossa." },
+        { context: "Kirjaimet englannin aakkosissa", detail: "Englannin aakkosissa on 26 kirjainta, A:sta Z:aan." },
         { context: "Maratonin pituus", detail: "Maraton on täsmälleen 42,195 km, mikä vastaa noin 26,2 mailia." },
         { context: "Luut ihmisen jalkaterässä", detail: "Vakioanatomian mukaan jokaisessa ihmisen jalkaterässä on 26 luuta." },
       ],
@@ -494,7 +763,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, joten sen taulu on yksinkertaisesti 13-taulun kaksinkertainen." },
-        { fact: "Aakkosten 26 kirjainta tekevät 26:sta yhden arjen kirjoitetun kielen useimmin esiintyvistä luvuista." },
+        { fact: "26 on neliöluvun 25 = 5² ja kuutioluvun 27 = 3³ välissä." },
       ],
       27: [
         { fact: "27 on kuutioluku: 27 = 3 × 3 × 3, eli 3³." },
