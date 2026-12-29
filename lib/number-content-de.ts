@@ -135,7 +135,7 @@ const importance: { [key: number]: string } = {
       23: "Die 23er-Einmaleins-Tabelle entwickelt Fähigkeiten zum Arbeiten mit Primzahlen. Da sie nicht von anderen Tabellen abgeleitet werden kann, müssen Schüler neue Strategien entwickeln. Die 23 ist eine wichtige Zahl in der Biologie (Chromosomenpaare). Das Lernen dieser Tabelle erhöht mentale Flexibilität und Problemlösungsfähigkeiten.",
       24: "Die 24er-Einmaleins-Tabelle ist eine der nützlichsten im Alltag. Sie wird ständig aufgrund der Tag-Stunden-Beziehung verwendet (24 Stunden). Dass 24 viele Teiler hat (1,2,3,4,6,8,12,24), macht es ideal für Brüche und Verhältnisse. Diese Tabelle entwickelt Zeitmanagement- und Planungsfähigkeiten.",
       25: "Die 25er-Einmaleins-Tabelle ist grundlegend zum Verständnis quadratischer Zahlen (5²). Sie spielt eine zentrale Rolle in Währungssystemen (25 Cent). Das regelmäßige Muster der 25 (25,50,75,00) erleichtert Berechnungen erheblich. Diese Tabelle wird häufig bei Prozentberechnungen (25%=1/4) und Brüchen verwendet.",
-      26: "Die 26er-Einmaleins-Tabelle hilft, die 13er-Tabelle zu verstärken. Sie ist wichtig in alphabetischen Systemen (26 Buchstaben). Die Beziehung 26=2×13 zeigt die Verbindung zwischen Primzahlen und geraden Zahlen. Das Lernen dieser Tabelle entwickelt die Fähigkeit, mathematische Beziehungen zu erkennen.",
+      26: "Die 26er-Einmaleins-Tabelle hilft, die 13er-Tabelle zu verstärken. Die Beziehung 26=2×13 zeigt die Verbindung zwischen Primzahlen und geraden Zahlen. Das Lernen dieser Tabelle entwickelt die Fähigkeit, mathematische Beziehungen zu erkennen.",
       27: "Die 27er-Einmaleins-Tabelle ist kritisch zum Verständnis von Exponentialzahlen (3³). Sie ist wichtig in der Geometrie (3×3×3 Würfel im 3D-Raum) und Volumenberechnungen. Die Beziehung 27=3×9 stärkt die Verbindung zwischen der 3er- und 9er-Tabelle. Diese Tabelle bildet eine Grundlage im mathematischen Denken und Exponentialzahlen.",
       28: "Die 28er-Einmaleins-Tabelle ist wichtig für Kalenderwissen (Februar-Monat). Dass 28 eine perfekte Zahl ist (Summe der Teiler gleich sich selbst), zeigt spezielle mathematische Eigenschaften. Die Beziehung 28=4×7 vertieft das Verständnis von Faktorisierung. Diese Tabelle wird in Zeitberechnungen und Wochenplanung verwendet.",
       29: "Die 29er-Einmaleins-Tabelle ist perfekt zur Perfektionierung von Primzahlstrategien. Die Beziehung 30-1 lehrt, komplementäre Zahlen zu verwenden. Sie ist notwendig für Kalenderwissen (Februar im Schaltjahr). Das Lernen dieser Tabelle maximiert mentale Rechenfähigkeiten.",
@@ -2340,7 +2340,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, also ist ihre Reihe einfach die verdoppelte 13er-Reihe." },
-        { fact: "Die 26 Buchstaben des Alphabets machen die 26 zu einer der im Alltagsschrift häufigsten Zahlen." },
+        { fact: "Die 26 liegt zwischen der Quadratzahl 25 = 5² und der Kubikzahl 27 = 3³." },
       ],
       27: [
         { fact: "27 ist eine Kubikzahl: 27 = 3 × 3 × 3, also 3³." },

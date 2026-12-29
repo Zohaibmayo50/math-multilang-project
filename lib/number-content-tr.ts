@@ -131,7 +131,7 @@ const importance: { [key: number]: string } = {
       23: "23 çarpım tablosu, asal sayılarla çalışma becerilerini geliştirir. Diğer tablolardan türetilemediği için, öğrenciler yeni stratejiler geliştirmek zorunda kalır. 23, biyolojide (kromozom çiftleri) önemli bir sayıdır. Bu tabloyu öğrenmek, zihinsel esneklik ve problem çözme yeteneklerini artırır.",
       24: "24 çarpım tablosu, günlük hayatta en kullanışlı tablolardan biridir. Gün-saat ilişkisi (24 saat) nedeniyle sürekli karşılaşılır. 24'ün birçok böleni olması (1,2,3,4,6,8,12,24), onu kesirler ve oranlar için ideal yapar. Bu tablo, zaman yönetimi ve planlama becerilerini geliştirir.",
       25: "25 çarpım tablosu, kare sayıları (5²) anlamak için temeldir. Para sistemlerinde (25 kuruş/sent) merkezi role sahiptir. 25'in düzenli deseni (25,50,75,00), hesaplamaları çok kolaylaştırır. Bu tablo, yüzde hesaplamalarında (25%=1/4) ve kesirlerde sıkça kullanılır.",
-      26: "26 çarpım tablosu, 13 tablosunu pekiştirmeye yardımcı olur. Alfabetik sistemlerde (26 harf) önemlidir. 26=2×13 ilişkisi, asal sayılarla çift sayılar arasındaki bağlantıyı gösterir. Bu tabloyu öğrenmek, matematiksel ilişkileri görme yeteneğini geliştirir.",
+      26: "26 çarpım tablosu, 13 tablosunu pekiştirmeye yardımcı olur. 26=2×13 ilişkisi, asal sayılarla çift sayılar arasındaki bağlantıyı gösterir. Bu tabloyu öğrenmek, matematiksel ilişkileri görme yeteneğini geliştirir.",
       27: "27 çarpım tablosu, üslü sayıları (3³) anlamak için kritiktir. Geometride (3D uzayda 3×3×3 küp) ve hacim hesaplamalarında önemlidir. 27=3×9 ilişkisi, 3 ve 9 tabloları arasındaki bağlantıyı güçlendirir. Bu tablo, matematiksel düşünme ve üslü sayılar konusunda temel oluşturur.",
       28: "28 çarpım tablosu, takvim bilgisi (Şubat ayı) için önemlidir. 28'in mükemmel sayı olması (bölenler toplamı kendisine eşit), özel matematiksel özellikler gösterir. 28=4×7 ilişkisi, çarpanlara ayırmayı anlamayı derinleştirir. Bu tablo, zaman hesaplamaları ve haftalık planlamada kullanılır.",
       29: "29 çarpım tablosu, asal sayı stratejilerini mükemmelleştirmek için mükemmeldir. 30-1 ilişkisi, tamamlayıcı sayıları kullanmayı öğretir. Takvim bilgisi (artık yıl Şubat'ı) için gereklidir. Bu tabloyu öğrenmek, zihinsel hesaplama becerilerini en üst düzeye çıkarır.",
@@ -2218,7 +2218,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13 olduğundan, 13 tablosunun doğrudan ikiye katlanmış halidir." },
-        { fact: "İngiliz alfabesindeki 26 harf, 26 sayısını günlük yazılı dilde en sık karşılaşılan sayılardan biri yapar." },
+        { fact: "26, kare sayı 25 = 5² ile küp sayı 27 = 3³ arasındadır." },
       ],
       27: [
         { fact: "27 tam bir küptür: 27 = 3 × 3 × 3, yani 3³." },

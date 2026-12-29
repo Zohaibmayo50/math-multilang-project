@@ -131,7 +131,7 @@ const importance: { [key: number]: string } = {
       23: "La tabla del 23 desarrolla habilidades para trabajar con números primos. Como no se puede derivar de otras tablas, los estudiantes deben desarrollar nuevas estrategias. El 23 es un número importante en biología (pares de cromosomas). Aprender esta tabla aumenta la flexibilidad mental y capacidades de resolución de problemas.",
       24: "La tabla del 24 es una de las más útiles en la vida diaria. Se encuentra constantemente debido a la relación día-hora (24 horas). Que el 24 tenga muchos divisores (1,2,3,4,6,8,12,24) lo hace ideal para fracciones y proporciones. Esta tabla desarrolla habilidades de gestión del tiempo y planificación.",
       25: "La tabla del 25 es fundamental para entender números cuadrados (5²). Tiene un papel central en sistemas monetarios (25 centavos). El patrón regular del 25 (25,50,75,00) facilita mucho los cálculos. Esta tabla se usa frecuentemente en cálculos de porcentaje (25%=1/4) y fracciones.",
-      26: "La tabla del 26 ayuda a reforzar la tabla del 13. Es importante en sistemas alfabéticos (26 letras). La relación 26=2×13 muestra la conexión entre números primos y pares. Aprender esta tabla desarrolla la capacidad de ver relaciones matemáticas.",
+      26: "La tabla del 26 ayuda a reforzar la tabla del 13. La relación 26=2×13 muestra la conexión entre números primos y pares. Aprender esta tabla desarrolla la capacidad de ver relaciones matemáticas.",
       27: "La tabla del 27 es crítica para entender números exponenciales (3³). Es importante en geometría (cubo 3×3×3 en espacio 3D) y cálculos de volumen. La relación 27=3×9 fortalece la conexión entre las tablas del 3 y 9. Esta tabla forma una base en pensamiento matemático y números exponenciales.",
       28: "La tabla del 28 es importante para conocimiento de calendario (mes de febrero). Que el 28 sea un número perfecto (suma de divisores igual a sí mismo) muestra propiedades matemáticas especiales. La relación 28=4×7 profundiza la comprensión de factorización. Esta tabla se usa en cálculos de tiempo y planificación semanal.",
       29: "La tabla del 29 es perfecta para perfeccionar estrategias de números primos. La relación 30-1 enseña a usar números complementarios. Es necesaria para conocimiento de calendario (febrero en año bisiesto). Aprender esta tabla maximiza las habilidades de cálculo mental.",
@@ -1946,7 +1946,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Las bodas de plata", detail: "El 25º aniversario de boda se conoce tradicionalmente como 'bodas de plata'." },
       ],
       26: [
-        { context: "Letras del alfabeto español", detail: "El alfabeto español tiene 26 letras si se incluye la ñ pero no los dígrafos ch y ll, que dejaron de considerarse letras independientes en 2010." },
+        { context: "Letras del alfabeto inglés", detail: "El alfabeto inglés tiene 26 letras, de la A a la Z. El español tiene 27 porque incluye la ñ." },
         { context: "Un maratón", detail: "Un maratón mide exactamente 42,195 km, lo que equivale aproximadamente a 26,2 millas." },
         { context: "Huesos en un pie humano", detail: "Cada pie humano contiene 26 huesos, según las referencias anatómicas estándar." },
       ],
@@ -2213,7 +2213,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, así que su tabla es simplemente el doble de la tabla del 13." },
-        { fact: "Las 26 letras del alfabeto hacen del 26 uno de los números que más aparecen en el lenguaje escrito cotidiano." },
+        { fact: "El 26 está entre el cuadrado perfecto 25 = 5² y el cubo perfecto 27 = 3³." },
       ],
       27: [
         { fact: "27 es un cubo perfecto: 27 = 3 × 3 × 3, es decir, 3³." },

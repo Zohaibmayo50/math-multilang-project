@@ -489,7 +489,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, então sua tabuada é simplesmente o dobro da tabuada do 13." },
-        { fact: "As 26 letras do alfabeto fazem do 26 um dos números mais frequentes na linguagem escrita cotidiana." },
+        { fact: "O 26 fica entre o quadrado perfeito 25 = 5² e o cubo perfeito 27 = 3³." },
       ],
       27: [
         { fact: "27 é um cubo perfeito: 27 = 3 × 3 × 3, ou seja, 3³." },

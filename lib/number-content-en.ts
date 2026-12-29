@@ -1768,7 +1768,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       26: [
         { context: "Letters in the English alphabet", detail: "The English alphabet has 26 letters, from A to Z." },
-        { context: "A marathon", detail: "A marathon covers exactly 26.2 miles (26 miles and 385 yards)." },
+        { context: "A marathon", detail: "A marathon is 26 miles and 385 yards long, or about 26.2 miles." },
         { context: "Bones in a human foot", detail: "Each human foot contains 26 bones, according to standard anatomy references." },
       ],
       27: [
@@ -2037,7 +2037,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       26: [
         { fact: "26 = 2 × 13, so its times table is a direct doubling of the 13 times table." },
-        { fact: "The 26 letters of the English alphabet make 26 one of the most frequently encountered numbers in everyday written language." },
+        { fact: "26 lies between the square number 25 = 5² and the cube number 27 = 3³." },
       ],
       27: [
         { fact: "27 is a perfect cube: 27 = 3 × 3 × 3, or 3³." },
