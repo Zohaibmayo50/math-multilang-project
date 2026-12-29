@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import InfoLinks from '@/app/components/shared/InfoLinks'
 import { Metadata } from 'next'
 import { i18n, languageNames, topicSlugs, siteConfig } from '@/lib/i18n-config'
 import { buildAlternatesMetadata } from '@/lib/url-helpers'
@@ -344,6 +345,9 @@ export default function LanguageSelector() {
 
       {/* Footer */}
       <footer className="py-8 px-4 text-center">
+        <div className="mb-3 text-sm text-slate-600">
+          <InfoLinks lang="en" />
+        </div>
         <p className="text-sm text-slate-500">
           © {new Date().getFullYear()} Mathematives — Free multiplication tables practice for students, parents, and teachers in 12 languages.
         </p>

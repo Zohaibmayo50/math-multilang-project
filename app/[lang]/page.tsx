@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import InfoLinks from '@/app/components/shared/InfoLinks'
 import { notFound } from 'next/navigation'
 import { Metadata } from 'next'
 import { i18n, Locale, topicSlugs, languageNames, siteConfig } from '@/lib/i18n-config'
@@ -987,6 +988,9 @@ export default async function LanguageHub({ params }: PageProps) {
 
       {/* Footer */}
       <footer className="py-8 px-4 text-center">
+        <div className="mb-3 text-sm text-slate-600">
+          <InfoLinks lang={lang as Locale} />
+        </div>
         <p className="text-sm text-slate-500">
           © {new Date().getFullYear()} Mathematives — {hub.footerText}
         </p>

@@ -3,6 +3,7 @@ import type { Locale } from '../../../lib/i18n-config'
 import { guides } from '../../../lib/i18n-config'
 import { getLocalizedPath, getAllRanges } from '../../../lib/url-helpers'
 import { footerTranslations } from '../../../lib/footer-translations'
+import InfoLinks from './InfoLinks'
 
 interface UniversalFooterProps {
   lang: Locale
@@ -133,6 +134,9 @@ export default function UniversalFooter({ lang }: UniversalFooterProps) {
             <p className="text-slate-400 text-sm text-center md:text-left">
               {fillTemplate(t.copyrightText, { year: currentYear })}
             </p>
+            <div className="text-sm text-slate-300">
+              <InfoLinks lang={lang} />
+            </div>
             <div className="flex items-center gap-4 text-sm text-slate-400">
               <span>{t.footerTagline}</span>
             </div>
