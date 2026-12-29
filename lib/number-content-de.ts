@@ -2007,7 +2007,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Geld in 10er-Einheiten", detail: "Viele Währungen sind um 10er-Einheiten aufgebaut, etwa der 10-Euro-Schein." },
       ],
       11: [
-        { context: "Spieler einer Fußballmannschaft", detail: "Jede Mannschaft stellt bei einem regulären Fußballspiel 11 Spieler auf dem Feld." },
+        { context: "Spieler einer Fußballmannschaft", detail: "Jede Mannschaft stellt bei einem regulären Fußballspiel 11 Spieler auf das Feld." },
         { context: "Zweistellige Zahlen mit gleichen Ziffern", detail: "Die 11 ist die kleinste zweistellige Zahl, die aus einer einzigen wiederholten Ziffer besteht — ein Muster, das sich direkt im Einmaleins zeigt." },
       ],
       12: [
@@ -2036,10 +2036,10 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Unzen in einem Pfund", detail: "Im US-amerikanischen Maßsystem entspricht 1 Pfund 16 Unzen." },
         { context: "Das Hexadezimalsystem in der Informatik", detail: "Informatiker nutzen die Basis 16 (hexadezimal) als kompakte Darstellung binärer Daten." },
         { context: "Bauern auf dem Schachbrett", detail: "Ein Schachspiel enthält insgesamt 16 Bauern — 8 für jeden Spieler." },
-        { context: "'Süße Sechzehn'", detail: "Der 16. Geburtstag gilt in mehreren Kulturen als besonderer Meilenstein." },
+        { context: "'Sweet Sixteen'", detail: "Der 16. Geburtstag gilt in mehreren Kulturen als besonderer Meilenstein." },
       ],
       17: [
-        { context: "Die 'zufällig wirkendste' Zahl", detail: "Bittet man Menschen, in einem kleinen Bereich eine 'zufällige' Zahl zu nennen, wählen sie die 17 überdurchschnittlich oft — eine Eigenart der menschlichen Psychologie, nicht echter Zufälligkeit." },
+        { context: "Die am zufälligsten wirkende Zahl", detail: "Bittet man Menschen, in einem kleinen Bereich eine 'zufällige' Zahl zu nennen, wählen sie die 17 überdurchschnittlich oft — eine Eigenart der menschlichen Psychologie, nicht echter Zufälligkeit." },
       ],
       18: [
         { context: "Volljährigkeit in Deutschland", detail: "In Deutschland und vielen anderen Ländern ist man mit 18 Jahren volljährig." },
@@ -2081,7 +2081,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Der '27er-Club'", detail: "Mehrere einflussreiche Musiker — darunter Jimi Hendrix, Janis Joplin und Kurt Cobain — starben im Alter von 27 Jahren, ein Muster, das die Popkultur '27er-Club' getauft hat." },
       ],
       28: [
-        { context: "Die Tage im Februar", detail: "Der Februar hat in jedem nicht-Schaltjahr 28 Tage." },
+        { context: "Die Tage im Februar", detail: "Der Februar hat in jedem Nicht-Schaltjahr 28 Tage." },
         { context: "Der Mondzyklus", detail: "Der Mondphasenzyklus wird oft grob mit etwa 28 Tagen angegeben, obwohl der genaue synodische Monat eher bei 29,5 Tagen liegt." },
       ],
       29: [
@@ -2103,7 +2103,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Das Alter Jesu bei der Kreuzigung", detail: "Der christlichen Überlieferung nach war Jesus bei der Kreuzigung 33 Jahre alt." },
       ],
       35: [
-        { context: "Das 35mm-Filmformat", detail: "35mm war lange Zeit der Standard sowohl in der Fotografie als auch im Kino." },
+        { context: "Das 35-mm-Filmformat", detail: "35 mm war lange Zeit der Standard sowohl in der Fotografie als auch im Kino." },
       ],
       36: [
         { context: "Zoll in einem Yard", detail: "Im US-amerikanischen Maßsystem entspricht 1 Yard 36 Zoll." },
@@ -2117,10 +2117,10 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       40: [
         { context: "'Vierzig Tage und vierzig Nächte'", detail: "Die Zahl 40 kommt in der Bibel immer wieder vor, unter anderem in der Sintflutgeschichte im Buch Genesis." },
         { context: "Die klassische Arbeitswoche", detail: "Eine 40-Stunden-Woche ist in vielen Ländern ein verbreiteter Standard." },
-        { context: "Der Ursprung des Wortes 'Quarantäne'", detail: "'Quarantäne' stammt vom italienischen 'quaranta giorni' ('vierzig Tage') — der historisch vorgeschriebenen Isolationszeit für Schiffe während Pestausbrüchen." },
+        { context: "Der Ursprung des Wortes 'Quarantäne'", detail: "'Quarantäne' kommt vom französischen 'quarantaine', einer Anzahl von 40 Tagen. So lange durften Schiffe früher bei Seuchengefahr nicht in den Hafen." },
       ],
       42: [
-        { context: "'Die Antwort auf die letzte Frage aller Fragen'", detail: "In Douglas Adams' Roman Per Anhalter durch die Galaxis berechnet ein gewaltiger Supercomputer die Antwort auf die ultimative Frage als 42." },
+        { context: "'Die Antwort auf die Frage nach dem Leben, dem Universum und dem ganzen Rest'", detail: "In Douglas Adams' Roman Per Anhalter durch die Galaxis berechnet ein gewaltiger Supercomputer die Antwort auf die ultimative Frage als 42." },
         { context: "Augenzahlen auf einem Würfelpaar", detail: "Ein normaler Würfel hat insgesamt 21 Augen (1+2+3+4+5+6), ein Würfelpaar also 42." },
       ],
       44: [
@@ -2165,7 +2165,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
       ],
       64: [
         { context: "Felder auf dem Schachbrett", detail: "Ein normales Schachbrett ist ein 8×8-Raster und enthält genau 64 Felder." },
-        { context: "Eine klassische Crayola-Box", detail: "Die ikonische Crayola-'Big Box' enthält seit Langem 64 Buntstiftfarben." },
+        { context: "Eine klassische Crayola-Box", detail: "Die ikonische Crayola-'Big Box' enthält seit Langem 64 Wachsmalstifte in verschiedenen Farben." },
         { context: "Nintendo 64", detail: "Die Nintendo 64 war eine legendäre Spielkonsole der 1990er, benannt nach ihrem 64-Bit-Prozessor." },
       ],
       65: [
@@ -2179,7 +2179,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "'Siebzig Jahre' — eine biblische Lebensspanne", detail: "Diese traditionelle Redewendung für eine Lebensspanne von 70 Jahren stammt aus der Bibel (Psalm 90,10)." },
       ],
       72: [
-        { context: "Die '72er-Regel'", detail: "In der Finanzwelt liefert die Division von 72 durch einen Zinssatz eine grobe Schätzung, wie viele Jahre sich eine Investition verdoppelt." },
+        { context: "Die '72er-Regel'", detail: "In der Finanzwelt liefert die Division von 72 durch einen Zinssatz eine grobe Schätzung, in wie vielen Jahren sich eine Investition verdoppelt." },
         { context: "72 Stunden", detail: "72 Stunden entsprechen genau drei vollen Tagen." },
       ],
       75: [
@@ -2212,11 +2212,11 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
         { context: "Windows 95", detail: "Windows 95 war ein bahnbrechendes Microsoft-Betriebssystem von 1995, das zur Verbreitung von Heimcomputern erheblich beitrug." },
       ],
       99: [
-        { context: "Die Preispsychologie der '.99'", detail: "Händler versehen Produkte oft mit Preisen, die auf .99 enden (wie 19,99 €), weil sie im Vergleich zur nächsten runden Zahl deutlich niedriger wirken." },
+        { context: "Die Preispsychologie der ',99'", detail: "Händler versehen Produkte oft mit Preisen, die auf ,99 enden (wie 19,99 €), weil sie im Vergleich zur nächsten runden Zahl deutlich niedriger wirken." },
       ],
       100: [
         { context: "Ein Jahrhundert", detail: "Ein Zeitraum von 100 Jahren wird Jahrhundert genannt." },
-        { context: "100% als 'das Ganze'", detail: "Prozente basieren auf der 100 als Bezugspunkt für ein vollständiges Ganzes." },
+        { context: "100 % als 'das Ganze'", detail: "Prozente basieren auf der 100 als Bezugspunkt für ein vollständiges Ganzes." },
         { context: "Der US-Senat", detail: "Der US-Senat hat 100 Mitglieder — zwei aus jedem der 50 Bundesstaaten." },
         { context: "Der Siedepunkt von Wasser", detail: "Bei Normaldruck siedet Wasser auf der Celsius-Skala bei 100°C." },
       ],
@@ -2225,7 +2225,7 @@ const realLifeExamples: { [key: number]: RealLifeItem[] } = {
 const funFacts: { [key: number]: FunFactItem[] } = {
       1: [
         { fact: "Die 1 ist weder Primzahl noch zusammengesetzte Zahl — eine Primzahl muss per Definition genau zwei verschiedene positive Teiler haben, die 1 hat aber nur einen (sich selbst)." },
-        { fact: "Jede Zahl mit 1 zu multiplizieren nennt man das Identitätsgesetz der Multiplikation — eine der ersten festen Regeln, die man in der Arithmetik lernt." },
+        { fact: "Multipliziert man eine Zahl mit 1, bleibt sie unverändert. Die 1 heißt deshalb neutrales Element der Multiplikation." },
         { fact: "In römischen Zahlen wird die 1 mit einem einzigen Strich geschrieben: I — das einfachste Symbol im gesamten Zahlensystem." },
       ],
       2: [
@@ -2261,12 +2261,12 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       8: [
         { fact: "8 = 2³, damit ist sie die erste Kubikzahl größer als 1 (2 × 2 × 2 = 8)." },
-        { fact: "Das Wort 'Oktopus' und der Musikbegriff 'Oktave' haben beide dieselbe griechische Wurzel, die acht bedeutet." },
+        { fact: "Der Musikbegriff 'Oktave' geht auf das lateinische Wort 'octava' zurück, das 'die achte' bedeutet." },
         { fact: "Von der 1 aus führen drei Verdopplungen zur 8: 1 → 2 → 4 → 8." },
       ],
       9: [
         { fact: "Die 9 ist eine Quadratzahl: 9 = 3 × 3, also 3²." },
-        { fact: "Egal wie groß ein Vielfaches von 9 ist — addiert man wiederholt seine Ziffern, landet man am Ende immer bei 9. Mathematiker nennen das die 'Quersummenwurzel'." },
+        { fact: "Egal wie groß ein Vielfaches von 9 ist — addiert man wiederholt seine Ziffern, landet man am Ende immer bei 9. Das Ergebnis nennt man einstellige Quersumme." },
         { fact: "Die 9 ist die größte einstellige Zahl, direkt bevor mit der 10 der Stellenwert beginnt." },
       ],
       10: [
@@ -2286,8 +2286,8 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       13: [
         { fact: "13 ist eine Primzahl — ihre einzigen Teiler sind 1 und sie selbst." },
-        { fact: "Die Angst vor der Zahl 13 hat einen offiziellen Namen: Triskaidekaphobie." },
-        { fact: "Viele Gebäude verzichten wegen des Aberglaubens rund um diese Zahl auf ein 13. Stockwerk." },
+        { fact: "Die Angst vor der Zahl 13 heißt Triskaidekaphobie." },
+        { fact: "In vielen Gebäuden wird die 13 bei der Nummerierung der Stockwerke wegen des Aberglaubens übersprungen." },
       ],
       14: [
         { fact: "14 = 2 × 7, also ist jedes Ergebnis des 14er-Einmaleins genau das Doppelte des entsprechenden 7er-Ergebnisses." },
@@ -2324,7 +2324,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       22: [
         { fact: "22 = 2 × 11, also ist ihre Reihe einfach die verdoppelte 11er-Reihe." },
-        { fact: "Der Titel von Joseph Hellers Roman 'Catch-22' ist im Englischen zu einer eigenständigen Redewendung für ein ausweglose Dilemma geworden." },
+        { fact: "Der Titel von Joseph Hellers Roman 'Catch-22' ist im Englischen zu einer eigenständigen Redewendung für ein auswegloses Dilemma geworden." },
       ],
       23: [
         { fact: "23 ist eine Primzahl — ihre einzigen Teiler sind 1 und sie selbst." },
@@ -2418,11 +2418,11 @@ const funFacts: { [key: number]: FunFactItem[] } = {
         { fact: "47 ist ein berühmter Insider-Scherz unter Star-Trek-Fans und -Autoren, die die Zahl angeblich absichtlich im Hintergrund vieler Episoden platzierten." },
       ],
       48: [
-        { fact: "48 ist für ihre Größe eine stark zusammengesetzte Zahl — ihre Teiler (1, 2, 3, 4, 6, 8, 12, 16, 24, 48) übertreffen die jeder kleineren positiven Zahl." },
+        { fact: "48 ist eine hochzusammengesetzte Zahl — ihre Teiler (1, 2, 3, 4, 6, 8, 12, 16, 24, 48) übertreffen die jeder kleineren positiven Zahl." },
       ],
       49: [
         { fact: "49 ist eine Quadratzahl: 49 = 7 × 7." },
-        { fact: "7×7=49 ist eine der am häufigsten auswendig gelernten Einzelfakten im gesamten Standard-Einmaleins." },
+        { fact: "49 hat nur drei positive Teiler: 1, 7 und 49." },
       ],
       50: [
         { fact: "50 = 2 × 5², kombiniert einen einzelnen Faktor 2 mit dem Quadrat von 5." },
@@ -2444,7 +2444,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       56: [
         { fact: "56 = 2³ × 7, kombiniert eine Potenz von 2 mit einem Faktor 7." },
-        { fact: "7×8=56 ist eine der im gesamten Standard-Einmaleins am häufigsten verwechselten Einzelfakten." },
+        { fact: "56 ist das Produkt zweier aufeinanderfolgender Zahlen: 7 × 8 = 56." },
       ],
       57: [
         { fact: "57 = 3 × 19, das Produkt zweier kleinerer Primzahlen." },
@@ -2521,7 +2521,7 @@ const funFacts: { [key: number]: FunFactItem[] } = {
       ],
       80: [
         { fact: "80 = 2⁴ × 5, kombiniert eine Potenz von 2 mit einem Faktor 5." },
-        { fact: "80% entsprechen vier Fünfteln (4/5) eines Ganzen." },
+        { fact: "80 % entsprechen vier Fünfteln (4/5) eines Ganzen." },
       ],
       81: [
         { fact: "81 ist eine Quadratzahl (9×9) und zugleich gleich 3⁴ (3 hoch 4)." },
