@@ -141,14 +141,14 @@ export default function UniversalNumberGames({ lang, number }: UniversalNumberGa
   const generateRaceQuestion = () => {
     const multiplier = Math.floor(Math.random() * 10) + 1
     const correctAnswer = number * multiplier
-    const options = [correctAnswer]
-
-    while (options.length < 4) {
-      const wrong = correctAnswer + (Math.floor(Math.random() * 6) - 3)
-      if (!options.includes(wrong) && wrong > 0) {
-        options.push(wrong)
-      }
-    }
+    // Pick from a fixed pool instead of retrying at random: even for 1 × 1 the pool
+    // holds three positive wrong answers (2, 3, 4), so this can never loop forever.
+    const wrongAnswers = [-3, -2, -1, 1, 2, 3]
+      .map(offset => correctAnswer + offset)
+      .filter(wrong => wrong > 0)
+      .sort(() => Math.random() - 0.5)
+      .slice(0, 3)
+    const options = [correctAnswer, ...wrongAnswers]
 
     setRaceCar(prev => ({
       position: prev.position,

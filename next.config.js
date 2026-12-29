@@ -221,8 +221,7 @@ const nextConfig = {
       // -----------------------------------------------------------------------
       // 3a. Content-Language per locale — tells crawlers the human language of
       //     each page at the HTTP response level. Supplements hreflang & og:locale.
-      //     Root layout cannot set <html lang> per-locale, so this header is the
-      //     reliable server-side language signal for Google and other crawlers.
+      //     Matches the <html lang> set in app/[lang]/layout.tsx.
       // -----------------------------------------------------------------------
       { source: '/tr(.*)', headers: [{ key: 'Content-Language', value: 'tr' }] },
       { source: '/es(.*)', headers: [{ key: 'Content-Language', value: 'es' }] },

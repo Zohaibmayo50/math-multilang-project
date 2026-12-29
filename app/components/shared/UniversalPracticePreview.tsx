@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import type { Locale } from '../../../lib/i18n-config'
 import { practicePreviewTranslations } from '../../../lib/practice-preview-translations'
 
@@ -24,10 +24,8 @@ export default function UniversalPracticePreview({ lang, rangeStart = 1, rangeEn
   const t = practicePreviewTranslations[lang]
 
   const [activeTab, setActiveTab] = useState<'quick' | 'exercises'>('quick')
-  const [question, setQuestion] = useState({
-    num1: Math.floor(Math.random() * (rangeEnd - rangeStart + 1)) + rangeStart,
-    num2: Math.floor(Math.random() * 10) + 1
-  })
+  // Fixed first question so server and browser HTML match; randomized on mount below.
+  const [question, setQuestion] = useState({ num1: rangeStart, num2: 2 })
   const [userAnswer, setUserAnswer] = useState('')
   const [score, setScore] = useState({ correct: 0, total: 0 })
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null)
@@ -46,6 +44,10 @@ export default function UniversalPracticePreview({ lang, rangeStart = 1, rangeEn
     setUserAnswer('')
     setFeedback(null)
   }
+
+  useEffect(() => {
+    generateQuestion()
+  }, [rangeStart, rangeEnd])
 
   const checkAnswer = () => {
     const correctAnswer = question.num1 * question.num2

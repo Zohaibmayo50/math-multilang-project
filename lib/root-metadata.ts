@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
-import './globals.css'
 
-export const metadata: Metadata = {
+// Site-wide metadata defaults, shared by both root layouts:
+// app/(root)/layout.tsx (language selector) and app/[lang]/layout.tsx.
+export const rootMetadata: Metadata = {
   metadataBase: new URL('https://mathematives.com'),
   title: {
     template: '%s | Mathematives',
@@ -26,21 +27,4 @@ export const metadata: Metadata = {
   other: {
     'p:domain_verify': '5b1310b368ac436e1ae39b05d264fe6f',
   },
-}
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
-  return (
-    // lang attribute is intentionally omitted here: this root layout serves
-    // all 12 locales. Correct per-locale language is signalled via Content-Language
-    // HTTP headers (set in next.config.js) and hreflang / og:locale metadata.
-    <html>
-      <body className="antialiased bg-gray-50">
-        {children}
-      </body>
-    </html>
-  )
 }
