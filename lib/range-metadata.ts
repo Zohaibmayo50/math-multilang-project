@@ -911,7 +911,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'para-profesores': {
     title: 'Guía de Tablas de Multiplicar para Profesores',
-    description: 'Recursos completos para profesores sobre cómo enseñar tablas de multiplicar de manera efectiva. Incluye estrategias pedagógicas, actividades de aula, instrucción diferenciada y métodos de evaluación.',
+    description: 'Recursos completos para profesores sobre cómo enseñar tablas de multiplicar de manera efectiva. Incluye actividades de aula y métodos de evaluación.',
     keywords: 'enseñar tablas de multiplicar, estrategias pedagógicas, actividades de matemáticas, instrucción diferenciada, recursos para profesores',
   },
   'para-padres': {
@@ -923,12 +923,12 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   de: {
   'fuer-schueler': {
     title: 'Einmaleins-Leitfaden für Schüler',
-    description: 'Schritt-für-Schritt-Leitfaden zum einfachen Lernen des Einmaleins. Visuelle Materialien, praktische Aktivitäten und unterhaltsame Spiele zum Lernen in deinem eigenen Tempo.',
+    description: 'Schritt-für-Schritt-Leitfaden zum Lernen des Einmaleins. Mit Bildern, praktischen Übungen und Spielen zum Lernen in deinem eigenen Tempo.',
     keywords: 'einmaleins lernen, mathematik für schüler, lernhilfe, multiplikation schritt für schritt',
   },
   'fuer-lehrer': {
     title: 'Einmaleins-Leitfaden für Lehrer',
-    description: 'Umfassende Ressourcen für Lehrer zum effektiven Unterrichten des Einmaleins. Enthält pädagogische Strategien, Klassenaktivitäten, differenzierte Anleitung und Bewertungsmethoden.',
+    description: 'Umfassende Ressourcen für Lehrer zum effektiven Unterrichten des Einmaleins. Enthält Klassenaktivitäten und Bewertungsmethoden.',
     keywords: 'einmaleins unterrichten, pädagogische strategien, mathematik aktivitäten, differenzierter unterricht, lehrerressourcen',
   },
   'fuer-eltern': {
@@ -962,7 +962,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'dlya-vchyteliv': {
     title: 'Посібник з Таблиці Множення для Вчителів',
-    description: 'Комплексні ресурси для вчителів про ефективне викладання таблиці множення. Включає педагогічні стратегії, класні активності, диференційоване навчання та методи оцінювання.',
+    description: 'Комплексні ресурси для вчителів про ефективне викладання таблиці множення. Включає вправи для класу та методи оцінювання.',
     keywords: 'викладати таблицю множення, педагогічні стратегії, математичні активності, диференційоване навчання, ресурси для вчителів',
   },
   'dlya-batkiv': {
@@ -979,7 +979,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'opettajille': {
     title: 'Kertotauluopas Opettajille',
-    description: 'Kattavat resurssit opettajille kertotaulun tehokkaasta opettamisesta. Sisältää pedagogisia strategioita, luokkahuoneen toimintoja, eriyttävää opetusta ja arviointimenetelmiä.',
+    description: 'Kattavat resurssit opettajille kertotaulun tehokkaasta opettamisesta. Sisältää tehtäviä luokalle ja arviointimenetelmiä.',
     keywords: 'opettaa kertotaulu, pedagogiset strategiat, matematiikan toiminnot, eriyttävä opetus, opettajan resurssit',
   },
   'vanhemmille': {
@@ -996,7 +996,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'pour-les-enseignants': {
     title: 'Tables de Multiplication pour Enseignants',
-    description: 'Ressources complètes pour les enseignants sur l\'enseignement efficace des tables de multiplication. Comprend des stratégies pédagogiques, activités en classe, enseignement différencié et méthodes d\'évaluation.',
+    description: 'Ressources complètes pour les enseignants sur l\'enseignement efficace des tables de multiplication. Comprend des activités en classe et des méthodes d\'évaluation.',
     keywords: 'enseigner les tables de multiplication, stratégies pédagogiques, activités mathématiques, enseignement différencié, ressources pour enseignants',
   },
   'pour-les-parents': {
@@ -1013,7 +1013,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'for-larare': {
     title: 'Multiplikationstabellguide för Lärare',
-    description: 'Omfattande resurser för lärare om effektiv undervisning av multiplikationstabeller. Inkluderar pedagogiska strategier, klassrumsaktiviteter, differentierad undervisning och utvärderingsmetoder.',
+    description: 'Omfattande resurser för lärare om effektiv undervisning av multiplikationstabeller. Innehåller klassrumsaktiviteter och bedömningsmetoder.',
     keywords: 'undervisa multiplikationstabeller, pedagogiska strategier, matematikaktiviteter, differentierad undervisning, lärarresurser',
   },
   'for-foraldrar': {
@@ -1030,7 +1030,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'para-professores': {
     title: 'Guia de Tabuada para Professores',
-    description: 'Recursos abrangentes para professores sobre como ensinar a tabuada de forma eficaz. Inclui estratégias pedagógicas, atividades em sala de aula, ensino diferenciado e métodos de avaliação.',
+    description: 'Recursos abrangentes para professores sobre como ensinar a tabuada de forma eficaz. Inclui atividades em sala de aula e métodos de avaliação.',
     keywords: 'ensinar tabuada, estratégias pedagógicas, atividades de matemática, ensino diferenciado, recursos para professores',
   },
   'para-pais': {
@@ -1064,7 +1064,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'dla-nauczycieli': {
     title: 'Tabliczka Mnożenia dla Nauczycieli',
-    description: 'Kompleksowe zasoby dla nauczycieli dotyczące efektywnego nauczania tabliczki mnożenia. Zawiera strategie pedagogiczne, zajęcia klasowe, nauczanie zróżnicowane i metody oceny.',
+    description: 'Kompleksowe zasoby dla nauczycieli dotyczące efektywnego nauczania tabliczki mnożenia. Zawiera zajęcia klasowe i metody oceny.',
     keywords: 'nauczanie tabliczki mnożenia, strategie pedagogiczne, zajęcia matematyczne, nauczanie zróżnicowane, zasoby dla nauczycieli',
   },
   'dla-rodzicow': {
@@ -1081,7 +1081,7 @@ export const guideMetadata: Record<Locale, Record<string, GuideMetaEntry>> = {
   },
   'untuk-guru': {
     title: 'Panduan Tabel Perkalian untuk Guru',
-    description: 'Sumber daya lengkap untuk guru tentang cara mengajar tabel perkalian secara efektif. Termasuk strategi pedagogis, aktivitas kelas, instruksi diferensial, dan metode penilaian.',
+    description: 'Sumber daya lengkap untuk guru tentang cara mengajar tabel perkalian secara efektif. Termasuk aktivitas kelas dan metode penilaian.',
     keywords: 'mengajar tabel perkalian, strategi pedagogis, aktivitas matematika, instruksi diferensial, sumber daya guru',
   },
   'untuk-orang-tua': {

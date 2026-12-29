@@ -9,9 +9,26 @@ export const metadata: Metadata = {
   alternates: { canonical: '/about' },
 }
 
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: 'About Mathematives',
+  url: 'https://mathematives.com/about',
+  inLanguage: 'en',
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'Mathematives',
+    url: 'https://mathematives.com',
+    logo: 'https://mathematives.com/logo.png',
+    contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: siteOwner.email },
+    member: { '@type': 'Person', name: siteOwner.name, jobTitle: 'Mathematics teacher' },
+  },
+}
+
 export default function AboutPage() {
   return (
     <InfoPage title="About Mathematives">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <p>
         Mathematives is a free website for learning the multiplication tables from 1 to 100. It is written for children,
         parents and teachers, and it is available in 12 languages.
@@ -21,7 +38,7 @@ export default function AboutPage() {
       <p>
         {siteOwner.name} runs Mathematives. {siteOwner.name} holds an {siteOwner.qualification} and works as a
         mathematics teacher, mentor and career counsellor. The aim of the site is to teach children mathematics with
-        modern technology.
+        modern technology. Teachers can use the printable worksheets in class.
       </p>
 
       <h2>What you can do here</h2>
@@ -29,7 +46,7 @@ export default function AboutPage() {
       <ul>
         <li>interactive exercises that check your answers;</li>
         <li>short games;</li>
-        <li>worksheets you can print.</li>
+        <li>worksheets with an optional answer key, which teachers and parents can print or save as a PDF.</li>
       </ul>
       <p>You do not need an account, and there is nothing to pay.</p>
 

@@ -1938,7 +1938,7 @@ for (let i = 11; i <= 100; i++) {
   titles[i] = `${i} Multiplikationstabell`
 }
   const descriptions: Record<number, string> = {
-  1: 'Bemästra 1-multiplikationstabellen. Förstå identitetsegenskapen med tydliga förklaringar, mönster och praktiska strategier för att bygga grunden för alla multiplikationsoperationer.',
+  1: 'Multiplikationstabell 1: varje tal gånger 1 är talet självt. Se förklaringar och mönster och öva med spel och arbetsblad.',
   2: '2-multiplikationstabellen. Lär dig multiplicera med 2 enkelt med fördubblingsteknik, mönster och praktiska strategier.',
   3: '3-multiplikationstabellen. Lär dig multiplicera med 3 enkelt med trippelgruppering, mönster och praktiska övningar.',
   4: '4-multiplikationstabellen. Lär dig multiplicera med 4 enkelt med dubbel fördubblingsteknik och praktiska strategier.',
@@ -1990,7 +1990,7 @@ for (let i = 11; i <= 100; i++) {
   titles[i] = `Tabuada do ${i} - Aprenda a Multiplicar`
 }
   const descriptions: Record<number, string> = {
-  1: 'Domine a tabuada do 1. Entenda a propriedade de identidade com explicações claras, padrões e estratégias práticas para construir a base de todas as operações de multiplicação.',
+  1: 'Tabuada do 1: todo número vezes 1 é igual a ele mesmo. Veja explicações e padrões e pratique com jogos e folhas para imprimir.',
   2: 'Tabuada do 2. Aprenda a multiplicar por 2 facilmente com a técnica de dobrar, padrões e estratégias práticas.',
   3: 'Tabuada do 3. Aprenda a multiplicar por 3 facilmente com agrupamento triplo, padrões e exercícios práticos.',
   4: 'Tabuada do 4. Aprenda a multiplicar por 4 facilmente com a técnica de dobrar duas vezes e estratégias práticas.',
@@ -2042,7 +2042,7 @@ for (let i = 11; i <= 100; i++) {
   titles[i] = `${i} Multiplication Table`
 }
   const descriptions: Record<number, string> = {
-  1: 'Master the 1 multiplication table. Understand the identity property with clear explanations, patterns, and practice strategies to build a foundation for all multiplication operations.',
+  1: 'The 1 times table: any number multiplied by 1 stays the same. See the explanation and patterns, then practise with games and printable worksheets.',
   2: 'Master the 2 multiplication table. Learn to multiply by 2 easily with doubling techniques, patterns, and practical strategies.',
   3: 'Master the 3 multiplication table. Learn to multiply by 3 easily with grouping by threes, patterns, and practical exercises.',
   4: 'Master the 4 multiplication table. Learn to multiply by 4 easily with double-doubling techniques and practical strategies.',
@@ -2197,7 +2197,7 @@ function build_pl(): NumberLocaleMeta {
 }
   // Add generic descriptions for numbers 11-100
 for (let i = 11; i <= 100; i++) {
-  descriptions[i] = `Tabliczka mnożenia ${i}: Ucz się mnożyć przez ${i} z interaktywnymi ćwiczeniami, grami i materiałami do druku. Opanuj tabliczkę ${i} dzięki regularnej praktyce i zabawnym metodom nauki.`
+  descriptions[i] = `Tabliczka mnożenia przez ${i}: wyniki od ${i} × 1 = ${i} do ${i} × 10 = ${i * 10}, sposoby liczenia, ćwiczenia, gry i karty pracy do druku.`
 }
   const specialProperties: Record<number, string> = {
   1: "Właściwość tożsamości",
@@ -2318,7 +2318,7 @@ function build_id(): NumberLocaleMeta {
   100: "Tabel Perkalian 100",
 }
   const descriptions: Record<number, string> = {
-  1: "Pelajari tabel perkalian 1 dengan penjelasan mudah dipahami, contoh visual, dan latihan interaktif. Dasar dari semua tabel perkalian - setiap angka dikalikan 1 tetap sama.",
+  1: "Tabel perkalian 1: setiap bilangan dikalikan 1 hasilnya tetap sama. Lihat penjelasan, lalu berlatih dengan permainan dan lembar kerja.",
   2: "Kuasai tabel perkalian 2 dengan latihan yang menyenangkan. Belajar menggandakan angka dengan mudah - fondasi penting untuk matematika mental yang cepat.",
   3: "Temukan pola dalam tabel perkalian 3. Pelajari cara menghitung dengan 3 dan kenali trik yang membuat perkalian 3 mudah diingat.",
   4: "Tabel perkalian 4 menjadi mudah dengan panduan langkah demi langkah kami. Pelajari cara menggandakan dua kali untuk hasil yang cepat.",

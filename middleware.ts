@@ -60,6 +60,13 @@ export function middleware(request: NextRequest) {
   // Must be a recognised locale
   if (!locales.includes(lang)) return NextResponse.next()
 
+  // /007 shows the same table as /7, so send it to the one real address
+  if (/^0+[1-9]\d*$/.test(slug)) {
+    const url = request.nextUrl.clone()
+    url.pathname = `/${lang}/${segments[1]}/${Number(slug)}`
+    return NextResponse.redirect(url, { status: 301 })
+  }
+
   const correctGuides = guides[lang]
 
   // Slug already belongs to this locale → no action needed

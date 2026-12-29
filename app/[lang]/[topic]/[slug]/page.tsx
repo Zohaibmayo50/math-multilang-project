@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { shareImage } from '@/lib/share-image'
 import { Metadata } from 'next'
 import type { ComponentType } from 'react'
 import RangePage from '@/app/components/RangePage'
@@ -205,7 +206,8 @@ const guideComponents: Record<Locale, Record<string, ComponentType>> = {
 // Determine slug type
 function getSlugType(slug: string, locale: Locale): 'range' | 'number' | 'guide' | null {
   if (/^\d+-\d+$/.test(slug)) return 'range'
-  if (/^\d+$/.test(slug)) return 'number'
+  // No leading zeros: middleware.ts redirects /007 to /7.
+  if (/^[1-9]\d*$/.test(slug)) return 'number'
   const localeGuides = guides[locale]
   if (localeGuides && Object.values(localeGuides).includes(slug)) return 'guide'
   return null
@@ -286,9 +288,11 @@ function enrichMetadata(
       locale: localeMap[lang] || 'en_US',
       url: fullUrl,
       siteName: config.name,
+      images: [shareImage],
     },
     twitter: {
       card: 'summary_large_image',
+      images: [shareImage],
       title,
       description,
     },
