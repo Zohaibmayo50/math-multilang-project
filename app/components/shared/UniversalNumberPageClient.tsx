@@ -6,6 +6,7 @@ import type { Locale } from '../../../lib/i18n-config'
 import { topicSlugs } from '../../../lib/i18n-config'
 import { numberPageTranslations } from '../../../lib/number-page-translations'
 import { getLocalizedPath } from '../../../lib/url-helpers'
+import { getRelatedNumbers } from '../../../lib/related-numbers'
 import type { PatternItem, MistakeItem, RealLifeItem, FunFactItem } from '../../../lib/number-content-types'
 import UniversalHeader from './UniversalHeader'
 import UniversalFooter from './UniversalFooter'
@@ -657,6 +658,19 @@ export default function UniversalNumberPageClient({ lang, number, rangeStart, ra
                 </div>
               </Link>
             </div>
+
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {getRelatedNumbers(number).map(related => (
+                <li key={related}>
+                  <Link
+                    href={getLocalizedPath(lang, String(related))}
+                    className="block rounded-lg border-2 border-slate-200 px-4 py-2 font-semibold text-slate-700 hover:border-blue-400 hover:text-blue-700 transition-colors"
+                  >
+                    {fill(t.pageTitle, { number: related })}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
